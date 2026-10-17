@@ -1,0 +1,85 @@
+430|o2|AI 驱动的全栈实时可观测性监控工具 Netdata。
+431|o2|配置灵活的自研监控系统阿修罗监控。
+432|o2|基于 Python+Django+Vue 的 Oracle/MySQL/Redis 数据库监控平台。
+433|o12|免费安全的一站式在线图片处理与 GitHub 图床平台 PicX。
+434|o12|利用 GitHub 存储加 jsDelivr CDN 搭建免费图床。
+435|o2|Kuboard v4 官方文档，基于 Kubernetes 的多集群容器管理平台。
+436|o13|数据科学学习手札系列文章的代码与数据。
+437|a1|基于深度学习生成线条艺术肖像的 ArtLine。
+438|o5|使用真正的 React 构建跨平台小程序的框架 Remax。
+439|o7|支持主题设计的 Markdown 编辑器，适合公众号排版。
+440|o11|Twilio API 的 Python SDK。
+441|o11|Twilio 可编程视频 JavaScript SDK。
+442|o5|Semantic UI 组件框架的 Fork。
+443|o5|基于自然语言原则设计的 UI 组件框架 Semantic UI。
+444|o5|Semantic UI 的官方社区分支 Fomantic UI。
+445|o1|基于 Flask 与 Material Design 的博客。
+446|o1|基于 WordPress 的多端旅游主题小程序。
+447|o11|最好的 Python 中文分词组件结巴分词。
+448|o6|人人影视 Docker 版，带 h5ai 视频播放。
+449|o2|按需云开发环境平台 Gitpod（现更名 Ona）。
+450|o8|免费、安全、稳定的自动发卡系统 ZFAKA。
+451|o1|快速简洁的无后端评论系统 Valine。
+452|o4|Trojan 多用户管理部署程序，支持 Web 管理。
+453|o9|用 Cloudflare Worker 自助创建 Office 账号。
+454|o12|零散实用脚本集合。
+455|o12|将文件切分为 base64 存入 Google Docs 以获得无限云盘空间。
+456|o9|基于 Vue、运行于 Cloudflare Workers 的 Google Drive 目录索引。
+457|o12|纯前端浏览器端图片压缩工具。
+458|o1|功能丰富的 Hexo 主题 Volantis。
+459|o3|分享 Python 笔记的个人技术博客。
+460|o2|免费、快速、可靠的开源 CDN jsDelivr。
+461|o1|移植到 Hugo 的 Maupassant 简洁主题。
+462|o3|Flask by Example 系列教程代码。
+463|o2|CentOS/Debian/Ubuntu 上的 LNMP/LAMP 一键安装脚本。
+464|o1|Hexo 樱花主题 Sakura 的 Fork。
+465|o1|樱花庄的白猫 WordPress 博客主题 Sakura。
+466|o3|使用 Docker 部署 Django 的示例。
+467|o2|开源可信的云原生镜像仓库 Harbor。
+468|o1|杂志风格的 Hexo 博客主题 Hiero。
+469|o1|开源建站程序 Z-BlogPHP。
+470|o1|简洁而不简单的 Hexo 主题 Snippet。
+471|o1|超级简洁的 Hexo 主题 Even。
+472|o1|专注阅读体验的 WordPress 主题 Kratos。
+473|o1|基于 Flask 的个人博客 YuBlog，带完整管理后台。
+474|o1|基于 Django 的功能强大的博客系统。
+475|o1|开源博客内容管理系统 DeerU。
+476|o8|基于 Rails 的开源论坛社区系统 Homeland。
+477|a8|用 Keras 模型将手绘网页草图生成 HTML 代码。
+478|o5|美团开源的基于 Vue.js 的小程序开发框架 mpvue。
+479|o2|基于 psutil 与 Flask 的 Linux 系统信息 Web 仪表盘。
+480|o5|易于定制的响应式垂直时间轴组件。
+481|o5|CSS 与 JS 实现的水平时间轴组件。
+482|o3|Django 优秀资源中文大全。
+483|o5|Django 后台的现代化主题 Django Suit。
+484|o13|面向命令行用户的 A 股辅助分析工具。
+485|o13|基于机器学习的选股模型。
+486|o13|FMZ 量化平台的多语言交易策略合集。
+487|o1|基于 Flask 的 Pure 风格博客主题。
+488|o3|使用 Django 和 Pure 开发博客的示例教程。
+489|o3|编程派：Python 新闻、教程与资源分享站点源码。
+490|o3|基于 Python3 与 Django 的博客开发教程项目。
+491|o16|UWP 常用控件与代码集合。
+492|o11|华为云 Python SDK。
+493|o16|星云链 Nebulas 协议的官方 Go 实现。
+494|o16|NEO 智能经济区块链的 C# 实现。
+495|o16|面向以太坊的开源移动客户端 Status（已归档）。
+496|o5|开源 Web 富文本编辑器 wangEditor。
+497|o5|有赞出品的 React UI 组件库 Zent。
+498|o13|利用 Python 进行财务分析的学习笔记。
+499|o16|根据照片地理信息在地图上展示人生足迹。
+500|o14|爬虫代理 IP 池 ProxyPool。
+501|o14|为爬虫自动切换代理 IP 的工具。
+502|o7|Web 版个人时间管理与 GTD 工具。
+503|o16|基于 Rails 与 Semantic UI 的音乐社交项目。
+504|o5|基于 Bootstrap Calendar 的 Django 日历应用。
+505|o16|基于 Vue 和 Flask 的免准考证四六级成绩查询。
+506|o14|使用 Scrapy 爬取知乎用户数据。
+507|o16|仿微票的微信小程序示例。
+508|o12|简单强大的模板化脚手架工具 caz。
+509|o13|灵活强大的 Python 数据分析库 pandas。
+510|o3|Python 优秀资源权威大全 Awesome Python。
+511|o11|电子表格数据处理工具包 SheetJS。
+512|o11|Python FFmpeg 封装库 PyFFmpeg。
+513|o11|纯 Python 实现的 Exif 读写库 Piexif。
+514|o3|freeCodeCamp 开源代码与免费编程课程。

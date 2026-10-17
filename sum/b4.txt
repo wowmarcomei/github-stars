@@ -1,0 +1,100 @@
+230|a6|自主编程 Agent Cline，可作为 IDE 扩展、CLI 或 SDK 使用。
+231|a6|开源 AI 结对编程助手 Devon。
+232|o2|NGINX 官方开源仓库，高性能 Web 服务器与反向代理。
+233|o8|在 Docker 容器中运行可通过浏览器访问的 Firefox。
+234|o7|Typora 的十二种主题风格，包括 Material、JetBrains、Vue 等。
+235|a6|终端里的 AI 结对编程工具 Aider，直接编辑本地 Git 仓库。
+236|a3|斯坦福推出的 LLM 知识整理系统，自动调研主题并生成维基式长文报告。
+237|a3|让 Claude Opus 智能编排子 Agent 完成复杂任务的框架。
+238|a4|thinkany.ai 开源的 RAG 搜索 API。
+239|o7|基于 Web 的 EPUB 电子书阅读器。
+240|a7|高效的大模型 API 转发服务，支持 OpenAI 反向代理、缓存与限流。
+241|a1|在 Python 中调用微软 Edge 在线文本转语音服务。
+242|a8|面向日常对话场景的生成式语音合成模型 ChatTTS。
+243|a1|ComfyUI 的 Layer Diffuse 节点，生成透明图层图像。
+244|o3|极客时间电子书合集。
+245|a1|借助 ChatGPT 秒级生成 Excel 公式的工具。
+246|o1|100% 免费的现代 JS SaaS 模板，集成认证、支付与管理后台。
+247|o1|基于 Next.js 与 Tailwind CSS 的免费启动模板 Nextplate。
+248|o1|面向开发者的开源数字花园博客模板。
+249|o1|极简 Next.js + Tailwind CSS 博客模板 Bookworm。
+250|o1|基于 Next.js 14 App Router 与 Tailwind 的免费模板 TailNext。
+251|o1|基于 Tailwind CSS 的开源 Next.js 博客模板 Blogify。
+252|o1|基于 TypeScript、Tailwind、DaisyUI 的 Next.js 博客模板。
+253|a2|为 GPT/GLM 等大模型提供实用交互界面，特别优化论文阅读、润色与写作。
+254|o3|为英语学习者打造的视频播放器，通过看剧沉浸式提升听力。
+255|o8|免费开源、可自托管的“互联网计算机”网页桌面系统 Puter。
+256|o14|把微信读书书籍导出为 EPUB、PDF、MOBI 等格式。
+257|a6|基于 GitHub 的 AI 开发工具，开源的 v0.dev 替代品。
+258|o3|独立开发者出海技术栈与工具合集。
+259|o3|跟着教程用 Next.js 开发 Threads 克隆应用。
+260|o3|用 Next.js 开发企业级视频会议应用（Zoom 克隆）的教程项目。
+261|o3|构建带 AI 功能和支付积分系统的真实 SaaS 应用教程。
+262|o15|霞鹜文楷的 Webfont 包，方便网页直接引用。
+263|a6|自动根据 GitHub Issue 修复代码的 SWE-agent。
+264|a7|Poe.com 的 Python API 封装，免费调用 GPT-4、Claude 等模型。
+265|a7|为国内用户解决无法访问 OpenAI API 的代理方案。
+266|o4|使用 Vercel 模板搭建自己的网站代理。
+267|a7|利用 Vercel 加速访问 OpenAI/ChatGPT（已停止维护）。
+268|o1|开箱即用的 Next.js + Tailwind CSS 博客模板。
+269|o3|通过连词造句方法学习英语的应用 Earthworm。
+270|o2|轻量级带缓存的镜像服务器，支持 Docker、PyPI 等源加速。
+271|a1|开源 Sora 网页客户端，可通过文本轻松生成视频。
+272|o4|支持多协议多用户的 xray 面板 x-ui。
+273|a2|川虎 Chat，支持多种大模型、Agent 与文件问答的 Web 界面。
+274|a8|Meta 推出的语音与文本翻译基础模型 Seamless。
+275|o4|新一代整站镜像反向代理 zmirror。
+276|o4|稳定运行多年的翻墙代理工具 XX-Net。
+277|o4|简单强大的 OpenWrt LuCI 代理插件 PassWall2。
+278|o4|OpenWrt 上的代理插件 PassWall。
+279|a1|基于音频的说话人视频唇形同步编辑（SIGGRAPH Asia 2022）。
+280|a1|零样本文本引导的视频风格转换（SIGGRAPH Asia 2023）。
+281|a8|Meta CodeLlama 代码大模型的推理代码。
+282|a1|AI 艺术二维码生成器。
+283|o8|自托管个人音乐流媒体服务 Navidrome。
+284|o3|旋元佑《语法俱乐部》电子化在线阅读版。
+285|o3|通过从零复刻各种技术来掌握编程的经典教程合集。
+286|o12|强大的 NGINX 配置在线生成器。
+287|a7|LLM API 管理与分发系统，统一以 OpenAI 格式调用各家大模型。
+288|o10|集截图、划词、OCR、AI 与翻译于一体的桌面软件。
+289|a8|在 Colab 上运行大模型的 Gradio Web UI。
+290|o4|基于 SagerNet 的 Android 通用代理工具 Matsuri。
+291|o4|Hysteria 多功能一键安装脚本。
+292|o10|专业跨平台 SSH/SFTP/Telnet/串口终端 WindTerm。
+293|o15|霞鹜文楷屏幕阅读版，优化屏幕显示效果。
+294|o10|开源的 Windows 与 Office 激活脚本 MAS。
+295|o16|开源四足机器人宠物框架 OpenCat。
+296|o7|将网页选中内容剪藏到 Obsidian 的 Chrome 扩展（已归档）。
+297|a1|通过拖拽关键点交互式编辑图像的 DragGAN（SIGGRAPH 2023）。
+298|a4|AI Agent 的记忆层 Mem0，即插即用的长期记忆基础设施。
+299|a9|免费的提示词工程在线课程，含 ChatGPT 与 Midjourney 教程。
+300|o15|Ysabeau 与霞鹜文楷合并的字体 LxgwBright。
+301|o15|基于 Klee One 的开源中文字体霞鹜文楷。
+302|o1|苹果风格的 Hugo 主题 iTheme。
+303|o8|Rust 编写的轻量 Bitwarden 兼容密码管理服务器。
+304|a8|将任意开源大模型自托管为 OpenAI 兼容 API 的 OpenLLM。
+305|o3|国光的黑苹果 OpenCore 安装配置教程。
+306|o6|功能齐全的现代下载管理器 Motrix。
+307|a8|RWKV 模型管理与一键启动工具，提供 OpenAI 兼容接口。
+308|a2|将 ChatGPT 深度集成到浏览器中的扩展。
+309|o4|在 Doprax 上部署 V2Ray（VMess/VLess）的工具。
+310|a7|通过 Cookie 获取 Google Bard 回复的非官方 Python 包。
+311|o4|Cloudflare WARP 一键安装脚本。
+312|a7|基于 Cloudflare Worker / Vercel Edge 的 OpenAI 代理。
+313|o4|强大、快速、抗审查的开源代理软件 Hysteria。
+314|a8|SoftVC VITS 歌声转换模型 so-vits-svc。
+315|a1|借助 AI 辅助技术面试的 macOS 应用。
+316|a7|将 OpenAI 请求代理到 Azure OpenAI 服务的 Cloudflare Worker 脚本。
+317|a2|强大的跨平台 AI 桌面客户端 Chatbox。
+318|a6|开源的类 Cursor VS Code AI 编程 Agent，支持多家模型。
+319|a7|基于 Next.js 一键部署的 ChatGPT 私有代理。
+320|a8|Suno 开源的文本提示生成式音频模型 Bark。
+321|o3|骆昊的《Python 100 天从新手到大师》教程。
+322|a4|基于法律文件知识库的 AI 法律助手。
+323|a1|跨平台 AI 语言口语练习应用。
+324|a3|微软 JARVIS（HuggingGPT），用 LLM 连接机器学习社区模型完成任务。
+325|o10|把任意网页打包成轻量快速的桌面应用 Pake。
+326|a3|AutoGPT 的图形界面（已停更）。
+327|a2|通过 Telegram 与语音和 ChatGPT 交互的机器人。
+328|a8|高性能浏览器内大模型推理引擎 WebLLM。
+329|a3|任务驱动自主 Agent 的先驱项目 BabyAGI。

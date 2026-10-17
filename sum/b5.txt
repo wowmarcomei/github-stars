@@ -1,0 +1,100 @@
+330|a3|在浏览器中组装、配置并部署自主 AI Agent 的 AgentGPT。
+331|a3|面向所有人的自主 AI Agent 平台 AutoGPT，可构建并运行持续执行任务的 Agent。
+332|a1|基于 ChatGPT API 的划词翻译浏览器插件与跨平台桌面应用。
+333|o2|将目录同步到远程 S3 存储桶的 GitHub Action。
+334|a1|最流行的 Stable Diffusion Web 界面。
+335|a4|支持多文件的文档问答机器人，基于 GPT 与 Embedding。
+336|o7|解决 Windows 下 Typora 粘贴图片自动上传图床的插件。
+337|a1|用 ChatGPT 优化提示词后调用 Replicate 生成图片。
+338|a1|在 Mac 上原生运行 Stable Diffusion 的应用。
+339|o2|基于 GitHub Actions 的自动化工作流集合。
+340|o2|快速安装 Hugo 并构建站点的 GitHub Action。
+341|a1|使用 GPT 翻译电子书的工具，按喜欢的风格阅读外文书。
+342|a2|支持语音对话的 ChatGPT 网页应用 SpeechGPT。
+343|a2|适用于任意模型的开源 AI 聊天界面 Chatbot UI。
+344|a2|跨平台 ChatGPT 桌面应用（Mac、Windows、Linux）。
+345|a8|大规模人脸文本-视频数据集 CelebV-Text（CVPR 2023）。
+346|a2|轻快的零配置 AI 聊天助手 NextChat，一键部署私人 ChatGPT 网页。
+347|a2|Chat 酱独立部署版，Docker 方案自带代理。
+348|a4|面向 Agent、助手与企业搜索的私有 AI 平台 DocsGPT。
+349|a7|一行 Docker 命令部署的 OpenAI API 代理，支持 SSE 流式返回。
+350|o10|跨平台局域网文件与消息互传工具 Portal。
+351|a4|基于大模型的知识库平台 FastGPT，提供开箱即用的数据处理与可视化工作流。
+352|a2|基于 gpt-3.5-turbo 的 ChatGPT 镜像站（已归档）。
+353|a7|Go 语言的 OpenAI ChatGPT/GPT-4 SDK 客户端。
+354|o8|全网广告与追踪拦截 DNS 服务器 AdGuard Home。
+355|a8|Databricks 训练的指令跟随大模型 Dolly。
+356|a2|PHP 版 DeepSeek 问答与画图演示站源码。
+357|o4|左耳朵耗子的科学上网指南。
+358|a1|专业级 Stable Diffusion 创意引擎 InvokeAI。
+359|a2|部署在 Vercel 上的 Python Flask 版 ChatGPT LINE 机器人。
+360|a2|社区驱动的 AI 阅读机器人，可与网页、文档、视频对话。
+361|a2|基于 Django 的简易 ChatGPT 克隆。
+362|a1|一键 AI 总结 B 站、YouTube 音视频内容的 BibiGPT v1。
+363|a2|基于 laf 开发的免费免登录 ChatGPT 网页。
+364|a2|基于 ChatGPT 3.5 API 的私有化 Web 程序。
+365|a2|带聊天界面的 OpenAI GPT 模型管理面板。
+366|o11|集云函数、云数据库、云存储于一体的开源云开发平台 laf。
+367|o1|功能丰富的 Hugo 博客主题 Zzo。
+368|a3|连接 ChatGPT 与视觉基础模型的 TaskMatrix（Visual ChatGPT）。
+369|a7|免费访问 OpenAI ChatGPT API 的开源代理。
+370|a2|精美的 ChatGPT 网页及桌面客户端 BetterChatGPT。
+371|o7|手绘风格的虚拟白板 Excalidraw。
+372|o7|draw.io 官方 Electron 桌面版绘图工具。
+373|a1|在 Colab 上运行的 Stable Diffusion WebUI。
+374|o1|简洁优雅的 Hugo 通用主题 Universal。
+375|a5|把你的 API 即时变成付费 MCP 服务的工具。
+376|o2|KubeSphere 官网与文档仓库。
+377|o2|通过 API 自动为腾讯云 CDN 更换 Let's Encrypt 证书。
+378|o8|独角数卡，开源的站长自动化售货系统。
+379|a3|开源个人 AI 助手与 Agent 框架，可接入微信、飞书等渠道并自主规划执行任务。
+380|a1|基于 LLM 的 Bob 翻译、润色与语法纠错插件。
+381|a2|基于 Express 和 Vue3 的 ChatGPT 网页。
+382|a2|用官方 API 实现的简易 HTML 版 ChatGPT 网页聊天。
+383|a2|基于 Python 的 ChatGPT 与 Claude Telegram 机器人。
+384|a7|简洁、依赖少的 Go 语言 OpenAI API 客户端库。
+385|a2|基于 OpenAI API 的 ChatGPT 微信小程序。
+386|a2|ChatGPT Web 聊天部署项目。
+387|o1|描述需求即可由 AI 构建 Hugo 站点的 HugoBlox 建站套件。
+388|o2|将证书部署到腾讯云 CDN 的 GitHub Action。
+389|o2|Kubernetes 集群的云资源分析与成本优化 FinOps 平台 Crane。
+390|o1|面向文档站点的 Hugo 主题 Compose。
+391|o1|App 落地页 Hugo 主题 Apsho。
+392|o2|面向 Kubernetes 业务层的工具集 k8z。
+393|o12|以代码绘制云系统架构图的 Diagrams。
+394|a1|微软的老照片修复模型（CVPR 2020）。
+395|o3|用 Go 实现的算法与数据结构合集。
+396|o3|用 Python 实现的各类算法合集。
+397|o8|支持多种存储的文件列表与 WebDAV 程序 AList。
+398|o2|为 Kubernetes 多云、数据中心与边缘管理定制的容器平台 KubeSphere。
+399|o11|基于 Vite+Vue3+Gin 的全栈开发基础平台，内置 AI 辅助、权限管理与代码生成。
+400|o4|跨平台 V2Ray 客户端 Qv2ray，支持多种协议。
+401|o11|用于创建 Python 包的 Cookiecutter 模板。
+402|o6|解析并下载各大视频站视频的工具。
+403|o11|注重灵活性与用户体验的 Django CMS Wagtail。
+404|o1|纯静态、支持 SEO 与在线编辑的导航网站。
+405|o6|通过命令行上传视频到 YouTube 的脚本。
+406|o7|Typora 主题“橙心”。
+407|o7|注重隐私、支持同步的开源笔记应用 Joplin。
+408|o4|一条命令用 now.sh 搭建谷歌、维基百科镜像。
+409|o3|关注容器、Kubernetes、DevOps 等技术的个人博客源码。
+410|o7|导出 Kindle 英文笔记并自动翻译解释。
+411|o14|一键同步文章到知乎、掘金、CSDN 等多个内容平台的浏览器插件。
+412|o14|文章同步助手 Wechatsync 的 Fork，一次发布多平台同步。
+413|o2|Kubernetes 存储编排系统 Rook。
+414|o7|简洁优雅的跨平台 Markdown 编辑器 MarkText。
+415|o1|基于 VMware Clarity 的 Hugo 主题。
+416|o2|使用 Ansible 快速部署高可用 K8S 集群，不受国内网络限制。
+417|o1|基于 Flask 的简洁博客系统。
+418|o2|生产级容器调度与管理系统 Kubernetes。
+419|o8|基于 Beego 的在线文档管理系统，类似 GitBook。
+420|o10|Windows 与 Office KMS 激活工具。
+421|o8|轻量级企业 Wiki 与团队知识分享平台。
+422|o8|开源、隐私优先、无 Cookie 的轻量网站分析工具 Plausible。
+423|o3|寻找与构建开源替代品的导航站。
+424|o8|开源网站分析工具 Open Web Analytics。
+425|o2|在 GitHub、Gitee、GitLab 之间同步仓库的 GitHub Action。
+426|o3|Kubernetes 架构与生态中文手册，从云原生到 AI 原生基础设施。
+427|o3|一步步二进制部署 Kubernetes 集群的教程。
+428|o3|Grafana 最佳实践中文教程。
+429|o2|使用 Prometheus、Grafana 等监控 Docker 主机与容器的方案。

@@ -1,0 +1,100 @@
+130|o9|基于 Cloudflare 的无服务器超级代理，支持 GitHub 加速和在线网页代理。
+131|a1|每日 AI 资讯通讯 AGI News，自动聚合并生成 AI 新闻摘要。
+132|o9|基于 Cloudflare Worker 的 AI 图片生成脚本。
+133|a3|基于 Roo Code 扩展的实验性网络调研 Agent，模拟人类行为精准收集信息。
+134|a1|隐私优先的 AI 会议助手，本地实时转写并生成会议纪要。
+135|o1|基于 Next.js、Supabase、Stripe 和 shadcn/ui 的高质量 SaaS 启动模板。
+136|o1|Next.js 官方 SaaS 启动模板，集成 Postgres、Stripe 与 shadcn/ui。
+137|a8|字节跳动开源的 MegaTTS 3 语音合成模型 PyTorch 实现。
+138|o1|带用户角色、组织与后台管理的开源 Next.js SaaS 启动模板。
+139|o1|集成 Auth.js v5、用户角色和后台的 Next.js 模板。
+140|a9|网页 UI 主题提示词与设计系统合集，可视化浏览各种界面风格。
+141|a5|自托管 MCP 网关与控制平面，统一连接、管理和运维多个 MCP 服务器。
+142|o1|基于 SvelteKit、Supabase 和 shadcn-svelte 的免费 SaaS 模板。
+143|a6|将任意 GitHub 代码库可视化为交互式架构图，并生成一分钟讲解。
+144|o8|自托管仪表盘 Glance，把各种信息流汇聚在一个页面。
+145|o12|基于 pngquant 的高质量 GIF 编码器 gifski。
+146|o9|完全运行在 Cloudflare 上的无服务器短链接服务，带访问分析。
+147|a1|轻量高效的 AI 证件照制作工具。
+148|o12|免费直观的在线数据库 ER 图编辑器与 SQL 生成器。
+149|o9|基于 Cloudflare Pages 和 Telegraph 的免费图床方案。
+150|o13|面向分析师、量化与 AI Agent 的开放金融数据平台 OpenBB。
+151|o10|使用 Flutter 开发的 B 站第三方客户端。
+152|o8|高性能自托管照片与视频管理方案，Google Photos 替代品。
+153|o6|TVBox 开源版及电视盒子软件分享。
+154|o6|IPTV 直播源自动采集、测速与更新工具，支持 M3U/TXT 输出。
+155|o8|免费可自托管的 Airtable 替代品，把数据库变成智能表格。
+156|o10|基于 SwiftUI 的 macOS 原生 AI 图片超分辨率应用。
+157|o5|新一代浏览器扩展开发框架 WXT。
+158|o5|面向大规模静态站点的低带宽全文搜索库。
+159|o1|把 Notion 变成快速、可定制的独立站或博客的 Next.js 项目。
+160|o5|基于 shadcn 与 Vite 构建的后台管理 UI 模板。
+161|o1|基于 Astro 与 Tailwind CSS 的热门免费建站模板。
+162|o14|纯 Python 的 X.com 协议工具与研究笔记，附推特账号数据集。
+163|o7|安静、本地优先的 Mac Markdown 写作应用妙言。
+164|o3|Tw93 的潮流周刊，记录有趣的工具、文章与生活。
+165|o6|免费开源的直播与录屏软件 OBS Studio。
+166|o10|开源的键盘按键可视化工具，适合录屏演示。
+167|o14|面向 LLM 与 AI Agent 的开源网页爬虫，把网站转为干净的 Markdown。
+168|a8|Spark-TTS 语音合成模型的推理代码。
+169|o9|基于 NextJS + Cloudflare 的消息推送服务，支持多种推送渠道。
+170|o6|一分钟搭建的免费在线影视聚合搜索与观看平台。
+171|o1|Nexty.dev SaaS 模板精简版，多语言 Next.js 启动项目。
+172|o7|开源一体化白板工具，包含思维导图、流程图和自由画。
+173|o6|基于 FFmpeg 的多平台直播流自动录制客户端。
+174|a5|GitHub 官方 MCP 服务器，让 AI 操作仓库、Issue 和 PR。
+175|a2|连接强大 AI 与个人世界的开源本地优先 AI 桌面助手 DeepChat。
+176|a4|微软开源的 Python 工具，把各类文件和 Office 文档转为 Markdown。
+177|o6|B 站资源下载工具箱（已停止维护）。
+178|o5|字节跳动开源的跨平台 UI 框架 Lynx，用 Web 技术构建原生应用。
+179|o1|Ladder 主题的 Next.js 博客模板。
+180|o9|基于 Cloudflare Workers、D1 和 R2 的边缘原生博客系统。
+181|o3|精选的 Cloudflare 工具、开源项目、指南与资源列表。
+182|o13|在线营销与 SEO 数据分析的 Python 工具集。
+183|o14|从 Twitter(X) 网页端导出推文、书签和列表的工具。
+184|o14|无需 API Key 的 Twitter 内部 API 爬虫库。
+185|o14|经典的 Twitter API Python 库 Tweepy。
+186|o14|强类型、功能完备的 Node.js Twitter API v1.1/v2 客户端。
+187|a8|为 Diffusion Transformer 添加高效灵活控制的 EasyControl 实现。
+188|o9|基于 Cloudflare 生成随机转发邮箱以隐藏真实邮箱的浏览器扩展。
+189|a1|开源 AI 创作者工作台，提供视频翻译、配音等技能（原 KrillinAI）。
+190|o6|哔哩哔哩视频下载工具（已停止维护）。
+191|o3|Next.js 相关优秀资源精选列表。
+192|a7|统一的 AI 模型聚合与分发网关，支持多种 LLM 格式互转。
+193|a3|在协作画布上构建 Agent 工作流与 RAG 流水线的开源平台 Dify。
+194|a1|基于 LLM 的视频字幕助手，一站式完成识别、断句、校正和翻译。
+195|o10|Windows Vista 至 11 的激活与评估扩展方法集合。
+196|o8|可自部署的网盘资源搜索与转存工具。
+197|o7|现代、功能丰富的跨平台开源电子书阅读器。
+198|a6|可用任意 LLM 生成、运行、编辑并部署全栈网页应用的 bolt.diy。
+199|o12|基于浏览器的批量图片压缩工具。
+200|o7|把网页内容剪藏保存到本地的浏览器扩展。
+201|o12|为 YouTube 订阅生成 RSS 订阅 OPML 文件的脚本。
+202|o6|把 YouTube 或 Vimeo 频道转换为播客订阅源。
+203|a6|一键修改 Cursor 设备 ID，解除设备锁定。
+204|a9|LangChain 推出的实验性提示词自动优化工具。
+205|o1|带用户角色与后台的 Next.js 14 SaaS 启动模板。
+206|o6|简洁无广告的多平台媒体下载工具 cobalt。
+207|a1|AI 驱动的短视频生成工具，一键生成营销视频。
+208|o1|AI 扩图网站源码，可作为 AI 图片工具站模板。
+209|a1|仅需一张图片即可实时换脸与视频深度合成。
+210|a6|上传截图即可转换为干净的 HTML/Tailwind/React/Vue 代码。
+211|a8|MIT 与 MyShell 推出的即时声音克隆模型 OpenVoice。
+212|o7|开源完整的稍后阅读方案 Omnivore。
+213|o7|将 Omnivore 文章与高亮导入 Obsidian 的插件。
+214|a1|混合 AI 搜索引擎与 AI 网页生成器 MemFree。
+215|o5|基于 Plasmo 与 Next.js 的浏览器扩展启动模板。
+216|o14|在线批量下载微信公众号文章，支持导出阅读量与评论数据。
+217|o5|50 天前端设计挑战作品集。
+218|o7|AI 驱动的 RSS 阅读器 Folo。
+219|a1|将电子书生成有声书，支持声音克隆与 1158+ 种语言。
+220|a6|StackBlitz 的 AI 全栈网页开发工具 bolt.new。
+221|a1|选择人像后通过点击拖动控制头部姿态的 AI 工具。
+222|a7|使用官方 SDK 将 Anthropic Claude 请求转发至 Vertex AI。
+223|a7|将标准 Anthropic Claude 请求转发到 Vertex AI 的代理。
+224|o8|NAS 媒体库自动化管理工具 MoviePilot。
+225|o4|基于 WireGuard 的零配置安全组网工具 Tailscale。
+226|o9|基于 Cloudflare Worker 的多国真实地址生成器。
+227|o2|简单安全的堡垒机与会话审计系统，支持 RDP、SSH、VNC。
+228|o8|LinuxServer 维护的 code-server Docker 镜像，浏览器中运行 VS Code。
+229|o11|基于 Web 的云端数据库管理工具 CloudBeaver。
