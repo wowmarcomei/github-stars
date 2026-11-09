@@ -79,8 +79,8 @@
    "self-hosted",
    "vue"
   ],
-  "stargazers_count": 6239,
-  "updated_at": "2026-11-09T07:48:37Z",
+  "stargazers_count": 6240,
+  "updated_at": "2026-11-09T10:07:26Z",
   "summary": "自托管数字图书馆 BookOrbit：电子书与有声书阅读、OPDS、元数据管理，支持 Docker 部署。",
   "category": "自托管服务",
   "group": "其他"
@@ -259,8 +259,8 @@
    "windows",
    "word"
   ],
-  "stargazers_count": 4829,
-  "updated_at": "2026-11-09T09:39:38Z",
+  "stargazers_count": 4830,
+  "updated_at": "2026-11-09T10:08:37Z",
   "summary": "一键下载、安装并激活正版 Windows 与 Office 的免费绿色工具。",
   "category": "桌面/移动/系统工具",
   "group": "其他"
@@ -321,8 +321,8 @@
    "slide",
    "slides"
   ],
-  "stargazers_count": 75094,
-  "updated_at": "2026-11-09T10:02:35Z",
+  "stargazers_count": 75095,
+  "updated_at": "2026-11-09T10:08:44Z",
   "summary": "AI 将文档或主题转成原生 PowerPoint，支持原生图形、动画、图表和表格。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -451,8 +451,8 @@
    "dsh",
    "dsh-plugin"
   ],
-  "stargazers_count": 277031,
-  "updated_at": "2026-11-09T10:05:31Z",
+  "stargazers_count": 277035,
+  "updated_at": "2026-11-09T10:08:19Z",
   "summary": "DeepSeek 开源的 Agent 运行框架，一切皆插件。",
   "category": "AI智能体/Agent平台",
   "group": "AI"
@@ -805,8 +805,8 @@
    "pdf-to-text",
    "preprocessing"
   ],
-  "stargazers_count": 15702,
-  "updated_at": "2026-11-09T07:22:09Z",
+  "stargazers_count": 15703,
+  "updated_at": "2026-11-09T10:08:51Z",
   "summary": "开源文档 ETL 工具，将 PDF、Word 等复杂文档转为适合 LLM 的结构化数据。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -1128,8 +1128,8 @@
    "skills",
    "tree-sitter"
   ],
-  "stargazers_count": 144693,
-  "updated_at": "2026-11-09T09:58:02Z",
+  "stargazers_count": 144695,
+  "updated_at": "2026-11-09T10:07:39Z",
   "summary": "把代码库及其文档、SQL、配置和 PDF 转成可查询的知识图谱。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -1220,8 +1220,8 @@
    "subagent-driven-development",
    "superpowers"
   ],
-  "stargazers_count": 314778,
-  "updated_at": "2026-11-09T10:05:38Z",
+  "stargazers_count": 314779,
+  "updated_at": "2026-11-09T10:07:58Z",
   "summary": "行之有效的 Agent 技能框架与软件开发方法论 Superpowers。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -1367,8 +1367,8 @@
   "description": "The open source coding agent.",
   "language": "TypeScript",
   "topics": [],
-  "stargazers_count": 225629,
-  "updated_at": "2026-11-09T10:02:32Z",
+  "stargazers_count": 225631,
+  "updated_at": "2026-11-09T10:08:02Z",
   "summary": "开源 AI 编程 Agent OpenCode，终端优先、支持多模型。",
   "category": "AI编程工具",
   "group": "AI"
@@ -1405,8 +1405,8 @@
    "mcp",
    "productivity"
   ],
-  "stargazers_count": 299875,
-  "updated_at": "2026-11-09T10:06:30Z",
+  "stargazers_count": 299876,
+  "updated_at": "2026-11-09T10:08:40Z",
   "summary": "Agent 运行性能优化系统，提供技能、记忆、安全等增强配置。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -2159,8 +2159,8 @@
    "xray",
    "xtls"
   ],
-  "stargazers_count": 120242,
-  "updated_at": "2026-11-09T10:04:38Z",
+  "stargazers_count": 120243,
+  "updated_at": "2026-11-09T10:08:17Z",
   "summary": "Windows/Linux/macOS 代理 GUI 客户端，支持 Xray 和 sing-box。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -2675,7 +2675,7 @@
    "vercel-serverless"
   ],
   "stargazers_count": 3129,
-  "updated_at": "2026-11-09T09:52:30Z",
+  "updated_at": "2026-11-09T10:08:37Z",
   "summary": "提升部署在 Cloudflare、Vercel、Netlify 的网站在中国大陆的访问速度。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -3056,7 +3056,7 @@
    "video"
   ],
   "stargazers_count": 18821,
-  "updated_at": "2026-11-09T10:04:54Z",
+  "updated_at": "2026-11-09T10:08:12Z",
   "summary": "将任意 GitHub 代码库可视化为交互式架构图，并生成一分钟讲解。",
   "category": "AI编程工具",
   "group": "AI"
@@ -3640,8 +3640,8 @@
    "nextjs",
    "tv"
   ],
-  "stargazers_count": 23990,
-  "updated_at": "2026-11-09T10:03:09Z",
+  "stargazers_count": 23991,
+  "updated_at": "2026-11-09T10:08:33Z",
   "summary": "一分钟搭建的免费在线影视聚合搜索与观看平台。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -3776,8 +3776,8 @@
    "openai",
    "pdf"
   ],
-  "stargazers_count": 194515,
-  "updated_at": "2026-11-09T09:51:41Z",
+  "stargazers_count": 194516,
+  "updated_at": "2026-11-09T10:08:08Z",
   "summary": "微软开源的 Python 工具，把各类文件和 Office 文档转为 Markdown。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -4340,8 +4340,8 @@
    "youtube",
    "youtube-downloader"
   ],
-  "stargazers_count": 45936,
-  "updated_at": "2026-11-09T09:06:14Z",
+  "stargazers_count": 45937,
+  "updated_at": "2026-11-09T10:08:18Z",
   "summary": "简洁无广告的多平台媒体下载工具 cobalt。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -4399,8 +4399,8 @@
    "webcam",
    "webcamera"
   ],
-  "stargazers_count": 97856,
-  "updated_at": "2026-11-09T09:55:49Z",
+  "stargazers_count": 97858,
+  "updated_at": "2026-11-09T10:08:18Z",
   "summary": "仅需一张图片即可实时换脸与视频深度合成。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -4861,8 +4861,8 @@
    "openai",
    "sonnet"
   ],
-  "stargazers_count": 50028,
-  "updated_at": "2026-11-09T09:42:00Z",
+  "stargazers_count": 50029,
+  "updated_at": "2026-11-09T10:07:41Z",
   "summary": "终端里的 AI 结对编程工具 Aider，直接编辑本地 Git 仓库。",
   "category": "AI编程工具",
   "group": "AI"
@@ -6186,8 +6186,8 @@
    "rust",
    "vaultwarden"
   ],
-  "stargazers_count": 70462,
-  "updated_at": "2026-11-09T10:02:20Z",
+  "stargazers_count": 70463,
+  "updated_at": "2026-11-09T10:07:51Z",
   "summary": "Rust 编写的轻量 Bitwarden 兼容密码管理服务器。",
   "category": "自托管服务",
   "group": "其他"
@@ -7191,8 +7191,8 @@
    "open-source",
    "privacy"
   ],
-  "stargazers_count": 38270,
-  "updated_at": "2026-11-09T09:32:37Z",
+  "stargazers_count": 38271,
+  "updated_at": "2026-11-09T10:07:26Z",
   "summary": "全网广告与追踪拦截 DNS 服务器 AdGuard Home。",
   "category": "自托管服务",
   "group": "其他"
@@ -10031,8 +10031,8 @@
    "react",
    "teachers"
   ],
-  "stargazers_count": 458788,
-  "updated_at": "2026-11-09T09:58:39Z",
+  "stargazers_count": 458790,
+  "updated_at": "2026-11-09T10:08:17Z",
   "summary": "freeCodeCamp 开源代码与免费编程课程。",
   "category": "学习资源/教程",
   "group": "其他"
