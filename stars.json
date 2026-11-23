@@ -1,5 +1,60 @@
 [
  {
+  "full_name": "hefengxian/my-ielts",
+  "html_url": "https://github.com/hefengxian/my-ielts",
+  "description": "雅思词汇真经、雅思语法、听力 179、阅读 538  同义替换等。Everything during preparing for my IELTS exam. ",
+  "language": "Vue",
+  "topics": [
+   "ielts",
+   "ielts-exam",
+   "ielts-listening",
+   "ielts-notes",
+   "ielts-reading",
+   "ielts-speaking",
+   "ielts-writing"
+  ],
+  "stargazers_count": 4337,
+  "updated_at": "2026-11-23T09:49:16Z",
+  "summary": "雅思备考资料站：收录词汇真经、语法、听力与阅读同义替换等，基于 Vue 的在线学习页面。",
+  "category": "学习资源/教程",
+  "group": "其他"
+ },
+ {
+  "full_name": "joeseesun/subcast",
+  "html_url": "https://github.com/joeseesun/subcast",
+  "description": "海外播客与 YouTube 的双语字幕、精读和 AI 问答桌面 App | Bilingual subtitles, deep reads and AI Q&A for overseas podcasts and YouTube",
+  "language": "TypeScript",
+  "topics": [
+   "ai-assistant",
+   "bilingual",
+   "desktop-app",
+   "language-learning",
+   "podcast",
+   "speech-to-text",
+   "subtitles",
+   "tauri",
+   "whisper",
+   "youtube"
+  ],
+  "stargazers_count": 281,
+  "updated_at": "2026-11-23T09:30:19Z",
+  "summary": "面向海外播客与 YouTube 的桌面 App，提供双语字幕、精读与 AI 问答。",
+  "category": "AI内容生成应用",
+  "group": "AI"
+ },
+ {
+  "full_name": "vllm-project/router",
+  "html_url": "https://github.com/vllm-project/router",
+  "description": "A high-performance and light-weight router for vLLM large scale deployment",
+  "language": "Rust",
+  "topics": [],
+  "stargazers_count": 530,
+  "updated_at": "2026-11-23T09:03:50Z",
+  "summary": "面向 vLLM 大规模部署的高性能轻量路由器，支持负载均衡与 prefill/decode 分离。",
+  "category": "大模型训练/推理/评测",
+  "group": "AI"
+ },
+ {
   "full_name": "Zleap-AI/SAG-Wiki",
   "html_url": "https://github.com/Zleap-AI/SAG-Wiki",
   "description": "A lightweight knowledge base for people and agents, with ultra fast indexing and most precise retrieval.",
@@ -13,8 +68,8 @@
    "sag-wiki",
    "wiki"
   ],
-  "stargazers_count": 1264,
-  "updated_at": "2026-11-16T09:43:25Z",
+  "stargazers_count": 1645,
+  "updated_at": "2026-11-23T09:52:28Z",
   "summary": "面向人与 Agent 的轻量本地知识库，无需调用 LLM 即可快速索引文件，并以可溯源的方式精确检索，提供 macOS 与 Windows 桌面端。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -32,8 +87,8 @@
    "reels",
    "windows"
   ],
-  "stargazers_count": 9304,
-  "updated_at": "2026-11-16T09:48:59Z",
+  "stargazers_count": 11587,
+  "updated_at": "2026-11-23T09:40:20Z",
   "summary": "通过 JavaScript 插件接入内容源的通用视频播放器，集浏览、搜索、播放与个人片库于一体，目前重点支持 Windows 与 Android。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -44,8 +99,8 @@
   "description": "用照片学英语。无需登录的开源 Web 学习器，支持 PicLex 卡组。",
   "language": "JavaScript",
   "topics": [],
-  "stargazers_count": 86,
-  "updated_at": "2026-11-15T02:16:20Z",
+  "stargazers_count": 96,
+  "updated_at": "2026-11-23T07:40:58Z",
   "summary": "用照片学英语的开源 Web 学习器，支持 PicLex 卡组，无需登录即可使用。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -65,8 +120,8 @@
    "code",
    "vibe-coding"
   ],
-  "stargazers_count": 62052,
-  "updated_at": "2026-11-16T09:48:37Z",
+  "stargazers_count": 73211,
+  "updated_at": "2026-11-23T09:52:39Z",
   "summary": "T3 Code：在手机、网页和桌面端远程操控本机 Claude Code、Codex、Cursor、Grok Build 等 Agent 的开源控制台。",
   "category": "AI编程工具",
   "group": "AI"
@@ -80,8 +135,8 @@
    "skill",
    "typography"
   ],
-  "stargazers_count": 1594,
-  "updated_at": "2026-11-15T17:29:03Z",
+  "stargazers_count": 1608,
+  "updated_at": "2026-11-23T08:58:34Z",
   "summary": "可复用的中文技术文档与产品文案写作 Skill，统一语气、排版与常用句式。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -103,8 +158,8 @@
    "terraform",
    "vscode"
   ],
-  "stargazers_count": 17392,
-  "updated_at": "2026-11-16T07:48:18Z",
+  "stargazers_count": 17462,
+  "updated_at": "2026-11-23T08:42:22Z",
   "summary": "为开发者与 Agent 提供可自托管的安全远程开发环境，支持 VS Code / JetBrains 与 Terraform。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -127,8 +182,8 @@
    "self-hosted",
    "vue"
   ],
-  "stargazers_count": 6543,
-  "updated_at": "2026-11-16T09:47:18Z",
+  "stargazers_count": 6744,
+  "updated_at": "2026-11-23T09:15:24Z",
   "summary": "自托管数字图书馆 BookOrbit：电子书与有声书阅读、OPDS、元数据管理，支持 Docker 部署。",
   "category": "自托管服务",
   "group": "其他"
@@ -152,8 +207,8 @@
    "vocabulary",
    "webgl"
   ],
-  "stargazers_count": 4902,
-  "updated_at": "2026-11-16T09:44:38Z",
+  "stargazers_count": 5231,
+  "updated_at": "2026-11-23T09:50:00Z",
   "summary": "词光 Word Atlas：7298 词雅思词汇，插图 + 英美音 + FSRS 复习，开源应用与 CC BY 4.0 词库。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -164,8 +219,8 @@
   "description": "Make raster image ediatble. 将生成图像（如GPT-Image-2或Nano Banana）或截图变为可编辑的格式，实现高质量PPT、论文图直出。",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 198,
-  "updated_at": "2026-11-12T18:55:55Z",
+  "stargazers_count": 200,
+  "updated_at": "2026-11-22T11:42:46Z",
   "summary": "将 AI 生成图（如 GPT-Image、Nano Banana）或截图中的位图论文图、技术图、幻灯片重建为可编辑的 SVG 和 PPTX，支持 Agent 会话、浏览器工作台和 CLI。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -196,8 +251,8 @@
    "skills",
    "terraform"
   ],
-  "stargazers_count": 1052,
-  "updated_at": "2026-11-16T04:17:06Z",
+  "stargazers_count": 1054,
+  "updated_at": "2026-11-23T01:42:05Z",
   "summary": "企业级 MCP 网关与注册中心，集中管理 AI 开发工具，提供 OAuth 认证和动态工具发现。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -221,8 +276,8 @@
    "self-hosted",
    "typescript"
   ],
-  "stargazers_count": 10780,
-  "updated_at": "2026-11-16T09:36:18Z",
+  "stargazers_count": 11266,
+  "updated_at": "2026-11-23T09:52:06Z",
   "summary": "自动发现热点并生成日报的网站框架，替换信源和精选标准即可搭建自己的行业热点站。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -230,7 +285,7 @@
  {
   "full_name": "byoungd/up",
   "html_url": "https://github.com/byoungd/up",
-  "description": "韩先凯的人生进阶指南 AI时代 中英双语终身学习指南：AI、学习 、创业、财富、爱情与人生",
+  "description": "人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI",
   "language": "JavaScript",
   "topics": [
    "ai-literacy",
@@ -241,8 +296,8 @@
    "self-directed-learning",
    "tutorial"
   ],
-  "stargazers_count": 70620,
-  "updated_at": "2026-11-16T08:49:16Z",
+  "stargazers_count": 70840,
+  "updated_at": "2026-11-23T09:31:40Z",
   "summary": "韩先凯的《人生进阶指南》，涵盖 AI 时代终身学习、英语学习、创业与个人成长。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -262,8 +317,8 @@
    "springboot3",
    "youtube"
   ],
-  "stargazers_count": 1218,
-  "updated_at": "2026-11-13T19:38:14Z",
+  "stargazers_count": 1217,
+  "updated_at": "2026-11-20T01:57:17Z",
   "summary": "把 YouTube 和 B 站频道转成播客订阅，可自托管，随时随地收听。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -274,8 +329,8 @@
   "description": "Z.ai's coding agent harness. Powerful, intelligent, extensible.",
   "language": "TypeScript",
   "topics": [],
-  "stargazers_count": 8710,
-  "updated_at": "2026-11-16T09:28:14Z",
+  "stargazers_count": 8855,
+  "updated_at": "2026-11-23T09:40:08Z",
   "summary": "智谱 Z.ai 推出的 AI 编程工作台，提供桌面应用、浏览器界面和终端 Agent。",
   "category": "AI编程工具",
   "group": "AI"
@@ -307,8 +362,8 @@
    "windows",
    "word"
   ],
-  "stargazers_count": 4880,
-  "updated_at": "2026-11-16T08:11:34Z",
+  "stargazers_count": 4923,
+  "updated_at": "2026-11-23T08:55:04Z",
   "summary": "一键下载、安装并激活正版 Windows 与 Office 的免费绿色工具。",
   "category": "桌面/移动/系统工具",
   "group": "其他"
@@ -319,8 +374,8 @@
   "description": "AI PPT赛道终结者，史上最最最强 PPT Skill！！！  使用GPT生成豪华的图片格式PPT，然后转换为完全可编辑的PPTX文件。",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 2268,
-  "updated_at": "2026-11-16T07:36:42Z",
+  "stargazers_count": 2300,
+  "updated_at": "2026-11-23T07:23:10Z",
   "summary": "基于 GPT 生成精美图片版 PPT 并转换为可编辑 PPTX 的 Agent 技能包。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -334,8 +389,8 @@
    "hacktoberfest",
    "stremio"
   ],
-  "stargazers_count": 15105,
-  "updated_at": "2026-11-16T04:45:56Z",
+  "stargazers_count": 15232,
+  "updated_at": "2026-11-23T07:55:24Z",
   "summary": "Stremio 官方 Web 客户端，一站式现代媒体中心。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -346,8 +401,8 @@
   "description": "欢迎来到电子书下载宝库，一个汇聚了各类电子书下载链接的地方。无论你是喜欢阅读经典文学、经管励志、终身学习、职场创业、技术手册还是其他类型的书籍，这里都能满足你的需求。 该库涵盖了帆书app(原樊登读书)、微信读书、京东读书、喜马拉雅等读书app的大部分电子书。",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 24150,
-  "updated_at": "2026-11-16T09:09:21Z",
+  "stargazers_count": 24338,
+  "updated_at": "2026-11-23T09:17:11Z",
   "summary": "电子书下载链接合集，覆盖樊登、微信读书等平台的经管、文学、技术类书籍。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -369,8 +424,8 @@
    "slide",
    "slides"
   ],
-  "stargazers_count": 77366,
-  "updated_at": "2026-11-16T09:46:54Z",
+  "stargazers_count": 79445,
+  "updated_at": "2026-11-23T09:47:59Z",
   "summary": "AI 将文档或主题转成原生 PowerPoint，支持原生图形、动画、图表和表格。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -387,8 +442,8 @@
    "writing",
    "writing-dna"
   ],
-  "stargazers_count": 3188,
-  "updated_at": "2026-11-16T09:40:12Z",
+  "stargazers_count": 3271,
+  "updated_at": "2026-11-23T09:31:54Z",
   "summary": "写作风格蒸馏 Agent 技能，可复刻任意作者或账号的写作风格。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -405,8 +460,8 @@
    "shadowsocks",
    "sing-box"
   ],
-  "stargazers_count": 3780,
-  "updated_at": "2026-11-16T05:48:47Z",
+  "stargazers_count": 3793,
+  "updated_at": "2026-11-22T23:55:56Z",
   "summary": "2026 年付费翻墙机场推荐列表及协议科普。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -438,8 +493,8 @@
    "system-design",
    "visualization"
   ],
-  "stargazers_count": 96983,
-  "updated_at": "2026-11-16T09:46:46Z",
+  "stargazers_count": 98924,
+  "updated_at": "2026-11-23T09:47:04Z",
   "summary": "把想法、方案或代码库转成精美交互式图表的 Agent 技能，支持 Claude Code、Codex。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -466,8 +521,8 @@
    "vibecoding",
    "windsurf"
   ],
-  "stargazers_count": 3109,
-  "updated_at": "2026-11-16T03:44:57Z",
+  "stargazers_count": 3115,
+  "updated_at": "2026-11-23T07:48:48Z",
   "summary": "开源 AI 终端，用自然语言管理云与基础设施，完成部署、排障和自动化。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -482,8 +537,8 @@
    "devops",
    "sre-agent"
   ],
-  "stargazers_count": 379,
-  "updated_at": "2026-11-13T09:19:35Z",
+  "stargazers_count": 383,
+  "updated_at": "2026-11-23T08:36:29Z",
   "summary": "面向真实运维场景的智能运维 Agent 平台，整合可观测性、工单审批、容器管理与 RBAC。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -499,8 +554,8 @@
    "dsh",
    "dsh-plugin"
   ],
-  "stargazers_count": 282041,
-  "updated_at": "2026-11-16T09:47:09Z",
+  "stargazers_count": 285828,
+  "updated_at": "2026-11-23T09:53:08Z",
   "summary": "DeepSeek 开源的 Agent 运行框架，一切皆插件。",
   "category": "AI智能体/Agent平台",
   "group": "AI"
@@ -523,8 +578,8 @@
    "presentation",
    "skill"
   ],
-  "stargazers_count": 7932,
-  "updated_at": "2026-11-16T09:13:45Z",
+  "stargazers_count": 8113,
+  "updated_at": "2026-11-23T09:22:15Z",
   "summary": "基于 GPT-Image-2 生成图片式 PPT 的 Codex 技能，兼容 Claude Code 等 Agent。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -546,8 +601,8 @@
    "pptx",
    "presentation"
   ],
-  "stargazers_count": 3397,
-  "updated_at": "2026-11-16T09:49:15Z",
+  "stargazers_count": 3493,
+  "updated_at": "2026-11-23T09:52:20Z",
   "summary": "将幻灯片图片、PDF 或图片型 PPTX 还原为可编辑 PowerPoint 的 Codex 技能。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -555,7 +610,7 @@
  {
   "full_name": "echo-loop/Echo-Loop",
   "html_url": "https://github.com/echo-loop/Echo-Loop",
-  "description": "Echo Loop 是一款科学、高效的 AI 英语听说训练 App，通过精听、跟读、盲听、复述和间隔复习，自动驱动学习者把每一段音频真正练懂、练熟、练到会说。",
+  "description": "Echo Loop 是最专业的英语精听 App，通过精听、跟读、盲听、复述和间隔复习，自动驱动你把每一段音频练懂、练熟、练到会说。",
   "language": "Dart",
   "topics": [
    "ai",
@@ -567,8 +622,8 @@
    "spaced-repetition",
    "speaking-practice"
   ],
-  "stargazers_count": 4766,
-  "updated_at": "2026-11-16T08:20:52Z",
+  "stargazers_count": 4949,
+  "updated_at": "2026-11-23T09:20:14Z",
   "summary": "AI 英语听说训练 App，通过精听、跟读、盲听、复述和间隔复习系统练习口语。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -576,7 +631,7 @@
  {
   "full_name": "cathrynlavery/diagram-design",
   "html_url": "https://github.com/cathrynlavery/diagram-design",
-  "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+  "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "language": "HTML",
   "topics": [
    "agent-skills",
@@ -588,8 +643,8 @@
    "mermaid",
    "svg"
   ],
-  "stargazers_count": 67502,
-  "updated_at": "2026-11-16T09:44:04Z",
+  "stargazers_count": 70608,
+  "updated_at": "2026-11-23T09:52:40Z",
   "summary": "为 Claude Code、Codex 等绘制编辑级图表的技能，支持 44 种图表类型，输出自包含 HTML+SVG。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -600,8 +655,8 @@
   "description": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
   "language": "TypeScript",
   "topics": [],
-  "stargazers_count": 11806,
-  "updated_at": "2026-11-16T08:15:11Z",
+  "stargazers_count": 11853,
+  "updated_at": "2026-11-23T08:44:39Z",
   "summary": "基于 Cloudflare Workers 的 Agent 工作空间，可结合公司上下文创建文档、构建应用、运行 Agent。",
   "category": "AI智能体/Agent平台",
   "group": "AI"
@@ -626,8 +681,8 @@
    "windows",
    "winforms"
   ],
-  "stargazers_count": 3647,
-  "updated_at": "2026-11-15T19:13:56Z",
+  "stargazers_count": 3650,
+  "updated_at": "2026-11-23T09:20:11Z",
   "summary": "切换 Provider 后同步 Codex 会话元数据，让旧会话重新可用。",
   "category": "AI编程工具",
   "group": "AI"
@@ -652,8 +707,8 @@
    "typescript",
    "windows"
   ],
-  "stargazers_count": 10205,
-  "updated_at": "2026-11-16T09:48:29Z",
+  "stargazers_count": 10457,
+  "updated_at": "2026-11-23T09:41:48Z",
   "summary": "开箱即用的开源 AI Agent 桌面应用，想到即可做到。",
   "category": "AI智能体/Agent平台",
   "group": "AI"
@@ -697,8 +752,8 @@
    "python",
    "webhook"
   ],
-  "stargazers_count": 14466,
-  "updated_at": "2026-11-16T09:45:20Z",
+  "stargazers_count": 14996,
+  "updated_at": "2026-11-23T09:49:18Z",
   "summary": "AI 驱动的个人新闻雷达，每日自动生成中英文简报。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -717,8 +772,8 @@
    "cli",
    "playwright"
   ],
-  "stargazers_count": 31110,
-  "updated_at": "2026-11-16T09:35:35Z",
+  "stargazers_count": 31236,
+  "updated_at": "2026-11-23T08:36:05Z",
   "summary": "把任意网站变成 CLI，并让 AI Agent 复用已登录的浏览器操作网页。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -738,8 +793,8 @@
    "v2rayng",
    "xray-core"
   ],
-  "stargazers_count": 5591,
-  "updated_at": "2026-11-16T03:50:14Z",
+  "stargazers_count": 5613,
+  "updated_at": "2026-11-23T09:02:52Z",
   "summary": "运行在 Cloudflare Worker 上的轻量代理订阅转换与管理工具。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -750,8 +805,8 @@
   "description": "About Utility to convert between various subscription format.Support anytls、mieru、hy2、hy and vless for singbox and clash meta.original git: https://github.com/asdlokj1qpi23/subconverter",
   "language": "C++",
   "topics": [],
-  "stargazers_count": 1842,
-  "updated_at": "2026-11-15T17:04:59Z",
+  "stargazers_count": 1851,
+  "updated_at": "2026-11-22T07:04:30Z",
   "summary": "代理订阅格式互转工具，支持 anytls、hy2、vless 等协议，适配 sing-box 与 Clash Meta。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -768,8 +823,8 @@
    "email",
    "mail"
   ],
-  "stargazers_count": 16251,
-  "updated_at": "2026-11-16T09:36:12Z",
+  "stargazers_count": 16526,
+  "updated_at": "2026-11-23T08:58:33Z",
   "summary": "基于 Cloudflare 的邮箱服务，一个域名即可创建多个邮箱，支持收发邮件和附件。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -796,8 +851,8 @@
    "xiaohongshu",
    "youtube-shorts"
   ],
-  "stargazers_count": 10560,
-  "updated_at": "2026-11-16T09:47:54Z",
+  "stargazers_count": 13970,
+  "updated_at": "2026-11-23T09:52:54Z",
   "summary": "开源 AI 视频剪辑桌面工具，把长视频自动剪成短视频并生成字幕、封面和文案。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -808,8 +863,8 @@
   "description": null,
   "language": "Python",
   "topics": [],
-  "stargazers_count": 967,
-  "updated_at": "2026-11-12T04:33:53Z",
+  "stargazers_count": 969,
+  "updated_at": "2026-11-20T09:44:33Z",
   "summary": "将 DESIGN.md 品牌规范转换为面向演示文稿图像生成的设计提示词。",
   "category": "提示词/AI资源合集",
   "group": "AI"
@@ -853,8 +908,8 @@
    "pdf-to-text",
    "preprocessing"
   ],
-  "stargazers_count": 15746,
-  "updated_at": "2026-11-16T05:03:57Z",
+  "stargazers_count": 15774,
+  "updated_at": "2026-11-23T08:43:32Z",
   "summary": "开源文档 ETL 工具，将 PDF、Word 等复杂文档转为适合 LLM 的结构化数据。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -874,8 +929,8 @@
    "vmess",
    "vpn"
   ],
-  "stargazers_count": 23545,
-  "updated_at": "2026-11-16T09:27:44Z",
+  "stargazers_count": 23622,
+  "updated_at": "2026-11-23T09:41:14Z",
   "summary": "基于 sing-box 的 Android 通用代理客户端。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -903,8 +958,8 @@
    "xhttp",
    "xray-core"
   ],
-  "stargazers_count": 4134,
-  "updated_at": "2026-11-16T05:19:03Z",
+  "stargazers_count": 4139,
+  "updated_at": "2026-11-23T09:35:57Z",
   "summary": "x-ui 精简修改版一键脚本，支持 Hysteria2、Argo 隧道和多种订阅输出。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -934,8 +989,8 @@
    "diagrams",
    "svg"
   ],
-  "stargazers_count": 12000,
-  "updated_at": "2026-11-16T06:50:40Z",
+  "stargazers_count": 12042,
+  "updated_at": "2026-11-23T08:42:03Z",
   "summary": "用自然语言生成生产级 SVG/PNG 技术架构图的技能，支持 7 种风格和 UML。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -969,8 +1024,8 @@
    "codex-skills",
    "openclaw-skills"
   ],
-  "stargazers_count": 27594,
-  "updated_at": "2026-11-16T09:46:47Z",
+  "stargazers_count": 27816,
+  "updated_at": "2026-11-23T09:35:33Z",
   "summary": "宝玉分享的一组 AI Agent 技能，提升 Claude Code 等工具的日常工作效率。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -1002,8 +1057,8 @@
    "typescript",
    "vite"
   ],
-  "stargazers_count": 25099,
-  "updated_at": "2026-11-16T09:29:25Z",
+  "stargazers_count": 25457,
+  "updated_at": "2026-11-23T09:01:27Z",
   "summary": "开源 Loom 替代品，录制精美、可分享的屏幕视频。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -1023,8 +1078,8 @@
    "screen-studio",
    "windows"
   ],
-  "stargazers_count": 36895,
-  "updated_at": "2026-11-16T09:28:55Z",
+  "stargazers_count": 37281,
+  "updated_at": "2026-11-23T09:38:16Z",
   "summary": "跨平台开源录屏与编辑工具，无需剪辑技能即可做出精致演示视频。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -1052,8 +1107,8 @@
    "retrieval-harness",
    "search-harness"
   ],
-  "stargazers_count": 94231,
-  "updated_at": "2026-11-16T09:21:33Z",
+  "stargazers_count": 94581,
+  "updated_at": "2026-11-23T09:46:08Z",
   "summary": "领先的开源 RAG 引擎，融合 Agent 能力与深度文档理解。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -1067,8 +1122,8 @@
    "compound",
    "engineering"
   ],
-  "stargazers_count": 26117,
-  "updated_at": "2026-11-16T09:38:43Z",
+  "stargazers_count": 26203,
+  "updated_at": "2026-11-23T09:29:48Z",
   "summary": "Compound Engineering 官方插件，为 Claude Code、Codex、Cursor 提供让工程经验持续复利的技能。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -1091,8 +1146,8 @@
    "python",
    "structured-data"
   ],
-  "stargazers_count": 39320,
-  "updated_at": "2026-11-16T05:58:53Z",
+  "stargazers_count": 39348,
+  "updated_at": "2026-11-23T08:09:35Z",
   "summary": "谷歌开源的 Python 库，借助 LLM 从非结构化文本中提取带溯源的结构化信息。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -1110,8 +1165,8 @@
    "rag",
    "retrieval-augmented-generation"
   ],
-  "stargazers_count": 3525,
-  "updated_at": "2026-11-16T02:32:11Z",
+  "stargazers_count": 3530,
+  "updated_at": "2026-11-23T04:03:58Z",
   "summary": "与视频对话的 VideoRAG 框架，支持超长视频理解与检索（KDD 2026）。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -1143,8 +1198,8 @@
    "self-hosted",
    "vue"
   ],
-  "stargazers_count": 7678,
-  "updated_at": "2026-11-16T08:51:21Z",
+  "stargazers_count": 7723,
+  "updated_at": "2026-11-23T09:15:36Z",
   "summary": "可私有部署的多租户知识智能体平台，统一 RAG、知识图谱、多智能体与 MCP。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -1176,8 +1231,8 @@
    "skills",
    "tree-sitter"
   ],
-  "stargazers_count": 148656,
-  "updated_at": "2026-11-16T09:49:00Z",
+  "stargazers_count": 152226,
+  "updated_at": "2026-11-23T09:50:58Z",
   "summary": "把代码库及其文档、SQL、配置和 PDF 转成可查询的知识图谱。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -1215,8 +1270,8 @@
    "multi-modal-rag",
    "retrieval-augmented-generation"
   ],
-  "stargazers_count": 24563,
-  "updated_at": "2026-11-16T09:16:59Z",
+  "stargazers_count": 24775,
+  "updated_at": "2026-11-23T09:25:31Z",
   "summary": "港大开源的全能多模态 RAG 框架 RAG-Anything。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -1227,8 +1282,8 @@
   "description": "An easy-to-use framework for modular RAG",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 513,
-  "updated_at": "2026-11-13T03:01:07Z",
+  "stargazers_count": 512,
+  "updated_at": "2026-11-18T03:11:13Z",
   "summary": "阿里云 PAI 推出的模块化 Agentic RAG 框架，易于上手。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -1247,8 +1302,8 @@
    "spec",
    "spec-driven"
   ],
-  "stargazers_count": 150010,
-  "updated_at": "2026-11-16T09:47:29Z",
+  "stargazers_count": 151079,
+  "updated_at": "2026-11-23T09:40:23Z",
   "summary": "GitHub 官方规范驱动开发（SDD）工具包，用规格说明引导 AI 编程。",
   "category": "AI编程工具",
   "group": "AI"
@@ -1268,8 +1323,8 @@
    "subagent-driven-development",
    "superpowers"
   ],
-  "stargazers_count": 318259,
-  "updated_at": "2026-11-16T09:45:35Z",
+  "stargazers_count": 324518,
+  "updated_at": "2026-11-23T09:53:01Z",
   "summary": "行之有效的 Agent 技能框架与软件开发方法论 Superpowers。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -1295,8 +1350,8 @@
    "pre-training",
    "synthetic-data"
   ],
-  "stargazers_count": 7250,
-  "updated_at": "2026-11-16T04:09:56Z",
+  "stargazers_count": 7268,
+  "updated_at": "2026-11-22T20:13:01Z",
   "summary": "面向大模型的数据处理系统，为训练数据清洗与合成提供丰富算子。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -1325,8 +1380,8 @@
    "skill",
    "workflow-automation"
   ],
-  "stargazers_count": 79612,
-  "updated_at": "2026-11-16T09:48:35Z",
+  "stargazers_count": 80103,
+  "updated_at": "2026-11-23T09:51:30Z",
   "summary": "精选 Claude Skills 资源与工具合集，用于定制 Claude 工作流。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -1358,7 +1413,7 @@
    "python"
   ],
   "stargazers_count": 2163,
-  "updated_at": "2026-11-15T20:12:25Z",
+  "updated_at": "2026-11-19T20:33:38Z",
   "summary": "Apache Atlas，Hadoop 生态的开放元数据管理与数据治理框架。",
   "category": "后端/开发库/数据库",
   "group": "其他"
@@ -1378,8 +1433,8 @@
    "datahub",
    "metadata"
   ],
-  "stargazers_count": 12990,
-  "updated_at": "2026-11-16T06:40:57Z",
+  "stargazers_count": 13013,
+  "updated_at": "2026-11-23T08:03:47Z",
   "summary": "面向数据与 AI 技术栈的元数据上下文平台 DataHub。",
   "category": "数据分析/金融量化",
   "group": "其他"
@@ -1403,8 +1458,8 @@
    "typescript",
    "ui"
   ],
-  "stargazers_count": 22214,
-  "updated_at": "2026-11-16T02:09:31Z",
+  "stargazers_count": 22228,
+  "updated_at": "2026-11-22T22:48:01Z",
   "summary": "Palantir 出品的基于 React 的桌面级 Web UI 组件库。",
   "category": "前端/UI组件/框架",
   "group": "其他"
@@ -1415,8 +1470,8 @@
   "description": "The open source coding agent.",
   "language": "TypeScript",
   "topics": [],
-  "stargazers_count": 227157,
-  "updated_at": "2026-11-16T09:43:51Z",
+  "stargazers_count": 228698,
+  "updated_at": "2026-11-23T09:52:03Z",
   "summary": "开源 AI 编程 Agent OpenCode，终端优先、支持多模型。",
   "category": "AI编程工具",
   "group": "AI"
@@ -1433,7 +1488,7 @@
    "rag"
   ],
   "stargazers_count": 375,
-  "updated_at": "2026-11-14T20:04:46Z",
+  "updated_at": "2026-11-23T01:39:01Z",
   "summary": "面向模型微调与 RAG 的企业级数据处理平台。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -1453,8 +1508,8 @@
    "mcp",
    "productivity"
   ],
-  "stargazers_count": 304067,
-  "updated_at": "2026-11-16T09:48:10Z",
+  "stargazers_count": 309220,
+  "updated_at": "2026-11-23T09:51:41Z",
   "summary": "Agent 运行性能优化系统，提供技能、记忆、安全等增强配置。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -1462,7 +1517,7 @@
  {
   "full_name": "obsidianmd/obsidian-skills",
   "html_url": "https://github.com/obsidianmd/obsidian-skills",
-  "description": "Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats including Markdown, Bases, JSON Canvas.",
+  "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
   "language": "Shell",
   "topics": [
    "agents",
@@ -1486,8 +1541,8 @@
    "opencode",
    "skills"
   ],
-  "stargazers_count": 52880,
-  "updated_at": "2026-11-16T09:24:20Z",
+  "stargazers_count": 53513,
+  "updated_at": "2026-11-23T09:52:35Z",
   "summary": "Obsidian 的 Agent 技能，教 Agent 使用 Obsidian CLI 和 Markdown、Canvas 等格式。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -1510,8 +1565,8 @@
   "description": "The Future of Data Engineering — A CLI SQL client for the modern data stack, enabling AI-native context engineering for data.",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 1921,
-  "updated_at": "2026-11-16T02:52:26Z",
+  "stargazers_count": 1935,
+  "updated_at": "2026-11-23T08:00:01Z",
   "summary": "AI 原生的数据工程 Agent 与 CLI SQL 客户端。",
   "category": "数据分析/金融量化",
   "group": "其他"
@@ -1528,8 +1583,8 @@
    "management",
    "task-manager"
   ],
-  "stargazers_count": 28701,
-  "updated_at": "2026-11-16T08:49:04Z",
+  "stargazers_count": 28793,
+  "updated_at": "2026-11-23T09:06:11Z",
   "summary": "看板式管理多个编程 Agent，让 Claude Code、Codex 效率提升 10 倍。",
   "category": "AI编程工具",
   "group": "AI"
@@ -1546,8 +1601,8 @@
    "rag",
    "vlm"
   ],
-  "stargazers_count": 3700,
-  "updated_at": "2026-11-16T09:06:37Z",
+  "stargazers_count": 3723,
+  "updated_at": "2026-11-23T09:51:43Z",
   "summary": "魔搭推出的大模型评测框架，支持 LLM、VLM、AIGC 的高效定制化评测与压测。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -1599,8 +1654,8 @@
    "rust",
    "semantic-search"
   ],
-  "stargazers_count": 11899,
-  "updated_at": "2026-11-15T02:19:21Z",
+  "stargazers_count": 11929,
+  "updated_at": "2026-11-23T04:23:15Z",
   "summary": "面向长时 Agent 的增量数据索引引擎，让上下文始终保持新鲜。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -1622,8 +1677,8 @@
    "slides",
    "text2image"
   ],
-  "stargazers_count": 16010,
-  "updated_at": "2026-11-16T08:15:37Z",
+  "stargazers_count": 16066,
+  "updated_at": "2026-11-23T08:54:39Z",
   "summary": "一站式原生 AI PPT 生成应用，可根据模板、素材或一句话快速生成并导出可编辑幻灯片。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -1637,8 +1692,8 @@
    "mirror",
    "speedup"
   ],
-  "stargazers_count": 15373,
-  "updated_at": "2026-11-16T08:08:01Z",
+  "stargazers_count": 15405,
+  "updated_at": "2026-11-23T08:49:55Z",
   "summary": "DaoCloud 提供的国外容器镜像（如 gcr）国内加速服务。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -1666,8 +1721,8 @@
    "python",
    "xlsx"
   ],
-  "stargazers_count": 83729,
-  "updated_at": "2026-11-16T09:46:55Z",
+  "stargazers_count": 84184,
+  "updated_at": "2026-11-23T09:41:25Z",
   "summary": "把 PDF 与 Office 文档转为 LLM 可用 Markdown/JSON 的高精度解析工具 MinerU。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -1699,8 +1754,8 @@
    "prompt-management",
    "self-hosted"
   ],
-  "stargazers_count": 37480,
-  "updated_at": "2026-11-16T09:24:19Z",
+  "stargazers_count": 37747,
+  "updated_at": "2026-11-23T09:29:49Z",
   "summary": "开源 LLM 应用可观测性与评测平台，追踪、评估并优化 Agent。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -1711,8 +1766,8 @@
   "description": null,
   "language": "Python",
   "topics": [],
-  "stargazers_count": 16692,
-  "updated_at": "2026-11-16T08:18:09Z",
+  "stargazers_count": 16738,
+  "updated_at": "2026-11-23T08:47:34Z",
   "summary": "基于 Cloudflare Workers 的代理节点部署脚本 CFnew。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -1734,8 +1789,8 @@
    "droid2api",
    "gemini-cli"
   ],
-  "stargazers_count": 12811,
-  "updated_at": "2026-11-16T08:52:28Z",
+  "stargazers_count": 12826,
+  "updated_at": "2026-11-23T07:51:13Z",
   "summary": "自建 Claude Code 中转服务，统一接入 Claude、OpenAI、Gemini 订阅，支持拼车共享。",
   "category": "AI API代理/网关",
   "group": "AI"
@@ -1757,8 +1812,8 @@
    "mcp",
    "registry"
   ],
-  "stargazers_count": 33813,
-  "updated_at": "2026-11-16T09:40:21Z",
+  "stargazers_count": 34115,
+  "updated_at": "2026-11-23T07:38:29Z",
   "summary": "配置与监控 Claude Code 的 CLI 工具，提供大量 Agent、命令与模板。",
   "category": "AI编程工具",
   "group": "AI"
@@ -1772,8 +1827,8 @@
    "auto-installer",
    "autoinstaller"
   ],
-  "stargazers_count": 3182,
-  "updated_at": "2026-11-16T09:12:57Z",
+  "stargazers_count": 3193,
+  "updated_at": "2026-11-23T07:29:01Z",
   "summary": "鸿蒙 HarmonyOS Next 的 Hap 应用安装工具。",
   "category": "桌面/移动/系统工具",
   "group": "其他"
@@ -1795,8 +1850,8 @@
    "vpn",
    "vpn-client"
   ],
-  "stargazers_count": 4823,
-  "updated_at": "2026-11-16T08:41:45Z",
+  "stargazers_count": 4870,
+  "updated_at": "2026-11-23T08:02:40Z",
   "summary": "HarmonyOS NEXT 平台的 Clash 代理软件。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -1816,8 +1871,8 @@
    "windows-virtual-machines",
    "windows-vm"
   ],
-  "stargazers_count": 54203,
-  "updated_at": "2026-11-16T07:37:19Z",
+  "stargazers_count": 54265,
+  "updated_at": "2026-11-23T09:32:01Z",
   "summary": "在 Docker 容器中运行 Windows 系统。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -1843,8 +1898,8 @@
    "mobile",
    "push-notifications"
   ],
-  "stargazers_count": 15333,
-  "updated_at": "2026-11-16T09:31:51Z",
+  "stargazers_count": 15401,
+  "updated_at": "2026-11-23T07:55:50Z",
   "summary": "Google Play 服务的自由开源替代实现 microG。",
   "category": "桌面/移动/系统工具",
   "group": "其他"
@@ -1876,8 +1931,8 @@
   "description": "✨ 基于 CloudFlare AI & Workers 的免费在线文生图服务",
   "language": "HTML",
   "topics": [],
-  "stargazers_count": 314,
-  "updated_at": "2026-11-12T06:21:31Z",
+  "stargazers_count": 316,
+  "updated_at": "2026-11-17T17:14:59Z",
   "summary": "基于 Cloudflare AI 与 Workers 的免费在线文生图服务。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -1895,8 +1950,8 @@
    "websockets",
    "xtermjs"
   ],
-  "stargazers_count": 5148,
-  "updated_at": "2026-11-13T23:58:38Z",
+  "stargazers_count": 5151,
+  "updated_at": "2026-11-23T01:05:34Z",
   "summary": "基于 Web 的 SSH 客户端。",
   "category": "开发者小工具",
   "group": "其他"
@@ -1915,8 +1970,8 @@
    "youtube-downloader",
    "yt-dlp"
   ],
-  "stargazers_count": 208228,
-  "updated_at": "2026-11-16T09:46:34Z",
+  "stargazers_count": 210099,
+  "updated_at": "2026-11-23T09:51:54Z",
   "summary": "功能丰富的命令行音视频下载器，支持数千个网站（yt-dlp）。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -1948,8 +2003,8 @@
    "x25519",
    "xhttp"
   ],
-  "stargazers_count": 49990,
-  "updated_at": "2026-11-16T09:35:47Z",
+  "stargazers_count": 50460,
+  "updated_at": "2026-11-23T09:45:46Z",
   "summary": "多协议多用户代理面板 3X-UI，支持 Vless、Trojan、Hysteria 等协议。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -1974,8 +2029,8 @@
    "youku",
    "youtube"
   ],
-  "stargazers_count": 31844,
-  "updated_at": "2026-11-16T09:42:35Z",
+  "stargazers_count": 31856,
+  "updated_at": "2026-11-23T07:22:31Z",
   "summary": "Go 编写的快速简洁视频下载库与命令行工具。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -1992,8 +2047,8 @@
    "python",
    "tts"
   ],
-  "stargazers_count": 8884,
-  "updated_at": "2026-11-16T08:40:29Z",
+  "stargazers_count": 8896,
+  "updated_at": "2026-11-22T12:42:22Z",
   "summary": "把电子书转换成有声书的工具，支持 GUI、CUDA 和多语言。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -2026,7 +2081,7 @@
    "webmin"
   ],
   "stargazers_count": 1480,
-  "updated_at": "2026-11-11T20:53:34Z",
+  "updated_at": "2026-11-22T20:09:01Z",
   "summary": "现代安全的服务器控制面板，可替代 Nginx Proxy Manager。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -2067,8 +2122,8 @@
    "vibe-workflow",
    "workflow"
   ],
-  "stargazers_count": 7556,
-  "updated_at": "2026-11-15T06:12:23Z",
+  "stargazers_count": 7558,
+  "updated_at": "2026-11-23T08:15:40Z",
   "summary": "首个开源 Agent 技能构建器，以可视化工作流定义技能并在 Claude Code 等平台运行。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -2084,8 +2139,8 @@
    "scanner",
    "website"
   ],
-  "stargazers_count": 3606,
-  "updated_at": "2026-11-13T20:30:15Z",
+  "stargazers_count": 3608,
+  "updated_at": "2026-11-21T03:09:36Z",
   "summary": "纯前端工具，让 PDF 看起来像扫描件。",
   "category": "开发者小工具",
   "group": "其他"
@@ -2096,8 +2151,8 @@
   "description": "Cloudflare Worker SSL Certificate Application Agent",
   "language": "TypeScript",
   "topics": [],
-  "stargazers_count": 103,
-  "updated_at": "2026-11-13T22:50:17Z",
+  "stargazers_count": 102,
+  "updated_at": "2026-11-19T15:32:31Z",
   "summary": "基于 Cloudflare Worker 的全自动 SSL 证书申请与下发平台。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -2115,8 +2170,8 @@
    "pytorch",
    "stable-diffusion"
   ],
-  "stargazers_count": 147107,
-  "updated_at": "2026-11-16T09:47:35Z",
+  "stargazers_count": 148212,
+  "updated_at": "2026-11-23T09:46:20Z",
   "summary": "最强大的模块化扩散模型节点式图形界面与后端 ComfyUI。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -2137,8 +2192,8 @@
    "self-hosted-ai",
    "web-scraping"
   ],
-  "stargazers_count": 16883,
-  "updated_at": "2026-11-15T22:17:32Z",
+  "stargazers_count": 16928,
+  "updated_at": "2026-11-23T06:33:28Z",
   "summary": "注重隐私的开源 NotebookLM 替代品，AI Agent 可研究和编辑你的文档。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -2149,8 +2204,8 @@
   "description": "Command-line program to download videos from YouTube.com and other video sites",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 141572,
-  "updated_at": "2026-11-16T09:34:39Z",
+  "stargazers_count": 141637,
+  "updated_at": "2026-11-23T09:24:28Z",
   "summary": "从 YouTube 等视频站下载视频的经典命令行工具。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -2170,8 +2225,8 @@
    "sunnycapturer",
    "translate"
   ],
-  "stargazers_count": 616,
-  "updated_at": "2026-11-14T14:54:04Z",
+  "stargazers_count": 617,
+  "updated_at": "2026-11-18T11:31:53Z",
   "summary": "简洁美观的跨平台截图软件，支持 OCR、图片翻译、贴图功能。",
   "category": "桌面/移动/系统工具",
   "group": "其他"
@@ -2187,8 +2242,8 @@
    "product-analytics",
    "web-analytics"
   ],
-  "stargazers_count": 13323,
-  "updated_at": "2026-11-16T08:40:53Z",
+  "stargazers_count": 13350,
+  "updated_at": "2026-11-22T19:03:47Z",
   "summary": "开源、注重隐私的网站与产品分析工具，Google Analytics 替代品。",
   "category": "自托管服务",
   "group": "其他"
@@ -2211,8 +2266,8 @@
    "xray",
    "xtls"
   ],
-  "stargazers_count": 120729,
-  "updated_at": "2026-11-16T09:39:36Z",
+  "stargazers_count": 121217,
+  "updated_at": "2026-11-23T09:14:24Z",
   "summary": "Windows/Linux/macOS 代理 GUI 客户端，支持 Xray 和 sing-box。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -2232,8 +2287,8 @@
    "self-hosted",
    "tensorflow"
   ],
-  "stargazers_count": 40454,
-  "updated_at": "2026-11-16T09:33:19Z",
+  "stargazers_count": 40471,
+  "updated_at": "2026-11-23T07:33:36Z",
   "summary": "AI 驱动的自托管相册应用，注重隐私地浏览和整理照片。",
   "category": "自托管服务",
   "group": "其他"
@@ -2249,8 +2304,8 @@
    "mcp-server",
    "vibe-coding"
   ],
-  "stargazers_count": 64897,
-  "updated_at": "2026-11-16T09:40:16Z",
+  "stargazers_count": 65311,
+  "updated_at": "2026-11-23T09:13:58Z",
   "summary": "为 AI Agent 提供最新库文档的 MCP 平台 Context7。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -2268,8 +2323,8 @@
    "telegram",
    "telegram-bot"
   ],
-  "stargazers_count": 4153,
-  "updated_at": "2026-11-15T20:39:59Z",
+  "stargazers_count": 4154,
+  "updated_at": "2026-11-23T00:04:47Z",
   "summary": "导出并模糊搜索 Telegram 聊天记录，解决中文消息难以检索的问题。",
   "category": "社交媒体/爬虫采集",
   "group": "其他"
@@ -2289,8 +2344,8 @@
    "stripe",
    "typescript"
   ],
-  "stargazers_count": 30757,
-  "updated_at": "2026-11-16T08:31:55Z",
+  "stargazers_count": 30839,
+  "updated_at": "2026-11-23T08:29:58Z",
   "summary": "功能最全面的 TypeScript 认证鉴权框架，与框架无关。",
   "category": "后端/开发库/数据库",
   "group": "其他"
@@ -2327,8 +2382,8 @@
   "description": "精选优质英语学习资源合集，专注于听说读写等核心技能的提升。包含语法、词汇和媒体资源，助您更好地学习英语。",
   "language": null,
   "topics": [],
-  "stargazers_count": 5006,
-  "updated_at": "2026-11-16T08:24:32Z",
+  "stargazers_count": 5069,
+  "updated_at": "2026-11-23T09:48:18Z",
   "summary": "精选英语学习资源合集，涵盖听说读写、语法、词汇与媒体资源。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -2347,8 +2402,8 @@
    "proxychains",
    "socks"
   ],
-  "stargazers_count": 10712,
-  "updated_at": "2026-11-16T02:13:16Z",
+  "stargazers_count": 10715,
+  "updated_at": "2026-11-23T03:13:09Z",
   "summary": "proxychains-ng，通过 hook socket 调用把程序流量转发到代理。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -2393,8 +2448,8 @@
    "wechat",
    "weixin"
   ],
-  "stargazers_count": 13544,
-  "updated_at": "2026-11-16T08:12:38Z",
+  "stargazers_count": 13555,
+  "updated_at": "2026-11-23T08:06:35Z",
   "summary": "简洁的微信公众号 Markdown 编辑器，支持自定义主题、多图床和 AI 助手。",
   "category": "效率/笔记/写作",
   "group": "其他"
@@ -2405,8 +2460,8 @@
   "description": "🦎 a tool to build and deploy software on many servers 🦎",
   "language": "Rust",
   "topics": [],
-  "stargazers_count": 12942,
-  "updated_at": "2026-11-16T02:48:13Z",
+  "stargazers_count": 13001,
+  "updated_at": "2026-11-23T09:36:11Z",
   "summary": "在多台服务器上构建和部署软件的工具 Komodo。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -2417,13 +2472,19 @@
   "description": "A cute temporary email service built with NextJS + Cloudflare technology stack 🎉 | 一个基于 NextJS + Cloudflare 技术栈构建的可爱临时邮箱服务🎉  ",
   "language": "TypeScript",
   "topics": [
+   "ai-agents",
    "cloudflare",
    "cloudflare-workers",
+   "disposable-email",
    "email",
-   "temp-email"
+   "mcp",
+   "model-context-protocol",
+   "temp-email",
+   "temp-mail",
+   "temporary-email"
   ],
-  "stargazers_count": 2831,
-  "updated_at": "2026-11-16T04:50:18Z",
+  "stargazers_count": 2833,
+  "updated_at": "2026-11-23T08:08:18Z",
   "summary": "基于 NextJS + Cloudflare 的可爱临时邮箱服务。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -2455,8 +2516,8 @@
    "windsurf",
    "windsurf-ai"
   ],
-  "stargazers_count": 144700,
-  "updated_at": "2026-11-16T08:02:11Z",
+  "stargazers_count": 144822,
+  "updated_at": "2026-11-23T09:35:44Z",
   "summary": "收集 Cursor、Devin、Manus 等众多 AI 工具系统提示词与模型的仓库。",
   "category": "提示词/AI资源合集",
   "group": "AI"
@@ -2483,8 +2544,8 @@
    "monitoring-tool",
    "system"
   ],
-  "stargazers_count": 10412,
-  "updated_at": "2026-11-16T08:48:34Z",
+  "stargazers_count": 10427,
+  "updated_at": "2026-11-23T09:46:24Z",
   "summary": "自托管轻量服务器与网站监控运维工具哪吒监控。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -2501,8 +2562,8 @@
    "vless",
    "vless-ws-tls"
   ],
-  "stargazers_count": 49539,
-  "updated_at": "2026-11-16T09:10:20Z",
+  "stargazers_count": 49883,
+  "updated_at": "2026-11-23T09:52:11Z",
   "summary": "基于 CF Workers/Pages 的 VLESS/Trojan 边缘隧道与管理面板。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -2531,8 +2592,8 @@
    "typescript",
    "upstash"
   ],
-  "stargazers_count": 13038,
-  "updated_at": "2026-11-16T08:48:08Z",
+  "stargazers_count": 13096,
+  "updated_at": "2026-11-23T02:29:49Z",
   "summary": "开源 AI 邮件助手，自动整理收件箱、起草回复，助你实现收件箱清零。",
   "category": "AI智能体/Agent平台",
   "group": "AI"
@@ -2551,8 +2612,8 @@
    "llm",
    "sota"
   ],
-  "stargazers_count": 2443,
-  "updated_at": "2026-11-14T09:01:40Z",
+  "stargazers_count": 2439,
+  "updated_at": "2026-11-23T08:14:26Z",
   "summary": "SOTA 开源浏览器 Agent，可自主执行复杂网页任务。",
   "category": "AI智能体/Agent平台",
   "group": "AI"
@@ -2563,8 +2624,8 @@
   "description": "Lets make video diffusion practical!",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 17357,
-  "updated_at": "2026-11-15T23:20:53Z",
+  "stargazers_count": 17383,
+  "updated_at": "2026-11-23T04:37:40Z",
   "summary": "让视频扩散生成更实用的 FramePack，低显存即可生成长视频。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -2582,8 +2643,8 @@
    "ruleset",
    "web3"
   ],
-  "stargazers_count": 346,
-  "updated_at": "2026-11-16T06:04:46Z",
+  "stargazers_count": 347,
+  "updated_at": "2026-11-20T02:11:13Z",
   "summary": "Clash 分流规则集，重点分流 AI 服务、Web3、教育类应用等。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -2615,8 +2676,8 @@
    "selfhosted",
    "zero-trust"
   ],
-  "stargazers_count": 2502,
-  "updated_at": "2026-11-15T23:10:33Z",
+  "stargazers_count": 2506,
+  "updated_at": "2026-11-22T18:23:18Z",
   "summary": "通过 Docker 标签自动化配置 Cloudflare Tunnel。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -2638,8 +2699,8 @@
    "pnpm",
    "proxy"
   ],
-  "stargazers_count": 25085,
-  "updated_at": "2026-11-16T06:47:31Z",
+  "stargazers_count": 25173,
+  "updated_at": "2026-11-23T09:40:31Z",
   "summary": "开发者边车，本地代理加速 GitHub、git clone 和 StackOverflow 访问。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -2659,8 +2720,8 @@
    "ssl",
    "ssl-certificate"
   ],
-  "stargazers_count": 5137,
-  "updated_at": "2026-11-16T07:39:36Z",
+  "stargazers_count": 5149,
+  "updated_at": "2026-11-23T05:29:39Z",
   "summary": "全自动 SSL 证书申请、续期与部署工具，支持部署到阿里云、腾讯云、宝塔等。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -2678,8 +2739,8 @@
    "marketing-automation",
    "social-media"
   ],
-  "stargazers_count": 3923,
-  "updated_at": "2026-11-16T07:06:48Z",
+  "stargazers_count": 3945,
+  "updated_at": "2026-11-23T01:22:01Z",
   "summary": "一键将内容发布到多个社交媒体平台的浏览器扩展。",
   "category": "社交媒体/爬虫采集",
   "group": "其他"
@@ -2706,8 +2767,8 @@
    "prompts",
    "text-to-image"
   ],
-  "stargazers_count": 8169,
-  "updated_at": "2026-11-15T19:07:37Z",
+  "stargazers_count": 8174,
+  "updated_at": "2026-11-23T03:46:40Z",
   "summary": "GPT-4o 与 gpt-image-1 生成图像及提示词的精选合集。",
   "category": "提示词/AI资源合集",
   "group": "AI"
@@ -2726,8 +2787,8 @@
    "selected-ip",
    "vercel-serverless"
   ],
-  "stargazers_count": 3157,
-  "updated_at": "2026-11-16T04:20:38Z",
+  "stargazers_count": 3135,
+  "updated_at": "2026-11-22T07:31:51Z",
   "summary": "提升部署在 Cloudflare、Vercel、Netlify 的网站在中国大陆的访问速度。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -2738,8 +2799,8 @@
   "description": "AI 视频笔记生成工具 让 AI 为你的视频做笔记",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 7772,
-  "updated_at": "2026-11-16T07:38:53Z",
+  "stargazers_count": 7816,
+  "updated_at": "2026-11-23T09:43:13Z",
   "summary": "AI 视频笔记生成工具，自动为 B 站等视频生成结构化笔记。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -2754,8 +2815,8 @@
    "chatgpt",
    "vision-language-model"
   ],
-  "stargazers_count": 8844,
-  "updated_at": "2026-11-16T07:24:52Z",
+  "stargazers_count": 8878,
+  "updated_at": "2026-11-23T03:02:04Z",
   "summary": "2 小时、3 块钱从零训练 65M 参数的超小多模态视觉语言模型。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -2781,8 +2842,8 @@
    "wpf",
    "yt-dlp"
   ],
-  "stargazers_count": 4730,
-  "updated_at": "2026-11-16T09:05:30Z",
+  "stargazers_count": 4792,
+  "updated_at": "2026-11-23T08:38:43Z",
   "summary": "面向语言学习的媒体播放器，支持双字幕、AI 字幕和实时翻译。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -2799,8 +2860,8 @@
    "golang",
    "speedtest"
   ],
-  "stargazers_count": 29999,
-  "updated_at": "2026-11-16T09:48:42Z",
+  "stargazers_count": 30166,
+  "updated_at": "2026-11-23T09:48:35Z",
   "summary": "测试 Cloudflare CDN 延迟与速度，自选优选最快 IP。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -2811,8 +2872,8 @@
   "description": "[NeurIPS 2025] OmniSVG is the first family of end-to-end multimodal SVG generators that leverage pre-trained Vision-Language Models (VLMs), capable of generating complex and detailed SVGs, from simple icons to intricate anime characters.",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 2663,
-  "updated_at": "2026-11-15T21:03:35Z",
+  "stargazers_count": 2669,
+  "updated_at": "2026-11-22T13:56:34Z",
   "summary": "基于视觉语言模型的端到端多模态 SVG 生成模型（NeurIPS 2025）。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -2830,8 +2891,8 @@
    "react",
    "static-site-generator"
   ],
-  "stargazers_count": 13956,
-  "updated_at": "2026-11-15T23:52:13Z",
+  "stargazers_count": 13955,
+  "updated_at": "2026-11-23T04:53:55Z",
   "summary": "基于 Next.js 的简洁强大的文档/博客站点生成框架。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -2853,8 +2914,8 @@
    "online-proxy",
    "reverse-proxy"
   ],
-  "stargazers_count": 1879,
-  "updated_at": "2026-11-15T05:05:27Z",
+  "stargazers_count": 1884,
+  "updated_at": "2026-11-23T01:10:47Z",
   "summary": "基于 Cloudflare 的无服务器超级代理，支持 GitHub 加速和在线网页代理。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -2865,8 +2926,8 @@
   "description": null,
   "language": "TypeScript",
   "topics": [],
-  "stargazers_count": 273,
-  "updated_at": "2026-11-04T10:28:50Z",
+  "stargazers_count": 274,
+  "updated_at": "2026-11-22T22:48:10Z",
   "summary": "每日 AI 资讯通讯 AGI News，自动聚合并生成 AI 新闻摘要。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -2881,8 +2942,8 @@
    "free",
    "service"
   ],
-  "stargazers_count": 115,
-  "updated_at": "2026-10-02T15:14:58Z",
+  "stargazers_count": 116,
+  "updated_at": "2026-11-17T17:15:12Z",
   "summary": "基于 Cloudflare Worker 的 AI 图片生成脚本。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -2926,8 +2987,8 @@
    "whisper-cpp",
    "windows"
   ],
-  "stargazers_count": 32733,
-  "updated_at": "2026-11-16T09:20:19Z",
+  "stargazers_count": 32981,
+  "updated_at": "2026-11-23T09:21:36Z",
   "summary": "隐私优先的 AI 会议助手，本地实时转写并生成会议纪要。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -2947,8 +3008,8 @@
    "supabase",
    "vercel"
   ],
-  "stargazers_count": 819,
-  "updated_at": "2026-11-08T07:30:01Z",
+  "stargazers_count": 820,
+  "updated_at": "2026-11-16T16:48:23Z",
   "summary": "基于 Next.js、Supabase、Stripe 和 shadcn/ui 的高质量 SaaS 启动模板。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -2964,8 +3025,8 @@
    "shadcn-ui",
    "stripe"
   ],
-  "stargazers_count": 16253,
-  "updated_at": "2026-11-15T21:41:36Z",
+  "stargazers_count": 16263,
+  "updated_at": "2026-11-23T08:19:44Z",
   "summary": "Next.js 官方 SaaS 启动模板，集成 Postgres、Stripe 与 shadcn/ui。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -2978,8 +3039,8 @@
   "topics": [
    "research"
   ],
-  "stargazers_count": 6117,
-  "updated_at": "2026-11-12T15:23:25Z",
+  "stargazers_count": 6114,
+  "updated_at": "2026-11-17T13:37:03Z",
   "summary": "字节跳动开源的 MegaTTS 3 语音合成模型 PyTorch 实现。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -3009,7 +3070,7 @@
    "userrole"
   ],
   "stargazers_count": 3017,
-  "updated_at": "2026-11-15T12:07:42Z",
+  "updated_at": "2026-11-23T06:35:07Z",
   "summary": "带用户角色、组织与后台管理的开源 Next.js SaaS 启动模板。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -3031,8 +3092,8 @@
    "shadcn-ui",
    "userroles"
   ],
-  "stargazers_count": 334,
-  "updated_at": "2026-11-14T22:34:16Z",
+  "stargazers_count": 333,
+  "updated_at": "2026-11-19T23:18:28Z",
   "summary": "集成 Auth.js v5、用户角色和后台的 Next.js 模板。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -3061,8 +3122,8 @@
    "mcp-router",
    "mcp-server"
   ],
-  "stargazers_count": 2695,
-  "updated_at": "2026-11-16T06:37:57Z",
+  "stargazers_count": 2751,
+  "updated_at": "2026-11-23T07:27:16Z",
   "summary": "自托管 MCP 网关与控制平面，统一连接、管理和运维多个 MCP 服务器。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -3107,8 +3168,8 @@
    "system-design",
    "video"
   ],
-  "stargazers_count": 18949,
-  "updated_at": "2026-11-16T08:37:19Z",
+  "stargazers_count": 19090,
+  "updated_at": "2026-11-23T09:14:37Z",
   "summary": "将任意 GitHub 代码库可视化为交互式架构图，并生成一分钟讲解。",
   "category": "AI编程工具",
   "group": "AI"
@@ -3134,8 +3195,8 @@
    "startpage",
    "youtube"
   ],
-  "stargazers_count": 38214,
-  "updated_at": "2026-11-16T09:02:21Z",
+  "stargazers_count": 38351,
+  "updated_at": "2026-11-23T09:30:34Z",
   "summary": "自托管仪表盘 Glance，把各种信息流汇聚在一个页面。",
   "category": "自托管服务",
   "group": "其他"
@@ -3152,8 +3213,8 @@
    "gifencoder",
    "pngquant"
   ],
-  "stargazers_count": 5711,
-  "updated_at": "2026-11-16T08:37:35Z",
+  "stargazers_count": 5716,
+  "updated_at": "2026-11-23T01:55:27Z",
   "summary": "基于 pngquant 的高质量 GIF 编码器 gifski。",
   "category": "开发者小工具",
   "group": "其他"
@@ -3174,8 +3235,8 @@
    "url-shortener",
    "web-analytics"
   ],
-  "stargazers_count": 7282,
-  "updated_at": "2026-11-16T09:36:11Z",
+  "stargazers_count": 7294,
+  "updated_at": "2026-11-22T13:02:52Z",
   "summary": "完全运行在 Cloudflare 上的无服务器短链接服务，带访问分析。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -3199,8 +3260,8 @@
    "tools",
    "unet"
   ],
-  "stargazers_count": 21726,
-  "updated_at": "2026-11-16T07:51:30Z",
+  "stargazers_count": 21758,
+  "updated_at": "2026-11-23T05:36:27Z",
   "summary": "轻量高效的 AI 证件照制作工具。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -3232,8 +3293,8 @@
    "sql-server",
    "sqlite"
   ],
-  "stargazers_count": 40331,
-  "updated_at": "2026-11-16T09:07:12Z",
+  "stargazers_count": 40369,
+  "updated_at": "2026-11-23T08:55:43Z",
   "summary": "免费直观的在线数据库 ER 图编辑器与 SQL 生成器。",
   "category": "开发者小工具",
   "group": "其他"
@@ -3256,8 +3317,8 @@
    "telegraph",
    "upload-images"
   ],
-  "stargazers_count": 4705,
-  "updated_at": "2026-11-14T22:42:50Z",
+  "stargazers_count": 4706,
+  "updated_at": "2026-11-22T10:16:12Z",
   "summary": "基于 Cloudflare Pages 和 Telegraph 的免费图床方案。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -3282,8 +3343,8 @@
    "quantitative-finance",
    "stocks"
   ],
-  "stargazers_count": 75458,
-  "updated_at": "2026-11-16T08:28:22Z",
+  "stargazers_count": 75654,
+  "updated_at": "2026-11-23T09:41:09Z",
   "summary": "面向分析师、量化与 AI Agent 的开放金融数据平台 OpenBB。",
   "category": "数据分析/金融量化",
   "group": "其他"
@@ -3299,8 +3360,8 @@
    "flutter",
    "material-ui"
   ],
-  "stargazers_count": 13713,
-  "updated_at": "2026-11-16T08:55:46Z",
+  "stargazers_count": 13704,
+  "updated_at": "2026-11-23T08:57:46Z",
   "summary": "使用 Flutter 开发的 B 站第三方客户端。",
   "category": "桌面/移动/系统工具",
   "group": "其他"
@@ -3328,8 +3389,8 @@
    "typescript",
    "videos"
   ],
-  "stargazers_count": 119337,
-  "updated_at": "2026-11-16T09:47:21Z",
+  "stargazers_count": 119917,
+  "updated_at": "2026-11-23T09:46:28Z",
   "summary": "高性能自托管照片与视频管理方案，Google Photos 替代品。",
   "category": "自托管服务",
   "group": "其他"
@@ -3340,8 +3401,8 @@
   "description": "TVBox开源版,盒子软件分享",
   "language": "JavaScript",
   "topics": [],
-  "stargazers_count": 3185,
-  "updated_at": "2026-11-16T01:55:23Z",
+  "stargazers_count": 3198,
+  "updated_at": "2026-11-23T07:47:12Z",
   "summary": "TVBox 开源版及电视盒子软件分享。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -3373,8 +3434,8 @@
    "tv",
    "tvbox"
   ],
-  "stargazers_count": 26162,
-  "updated_at": "2026-11-16T09:42:28Z",
+  "stargazers_count": 26268,
+  "updated_at": "2026-11-23T09:16:54Z",
   "summary": "IPTV 直播源自动采集、测速与更新工具，支持 M3U/TXT 输出。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -3400,8 +3461,8 @@
    "sqlite",
    "swagger"
   ],
-  "stargazers_count": 65546,
-  "updated_at": "2026-11-16T09:31:13Z",
+  "stargazers_count": 65603,
+  "updated_at": "2026-11-23T09:32:57Z",
   "summary": "免费可自托管的 Airtable 替代品，把数据库变成智能表格。",
   "category": "自托管服务",
   "group": "其他"
@@ -3417,7 +3478,7 @@
    "swiftui"
   ],
   "stargazers_count": 1172,
-  "updated_at": "2026-11-16T06:14:36Z",
+  "updated_at": "2026-11-19T02:56:52Z",
   "summary": "基于 SwiftUI 的 macOS 原生 AI 图片超分辨率应用。",
   "category": "桌面/移动/系统工具",
   "group": "其他"
@@ -3434,8 +3495,8 @@
    "hmr",
    "wxt"
   ],
-  "stargazers_count": 10736,
-  "updated_at": "2026-11-16T04:35:13Z",
+  "stargazers_count": 10764,
+  "updated_at": "2026-11-23T03:03:15Z",
   "summary": "新一代浏览器扩展开发框架 WXT。",
   "category": "前端/UI组件/框架",
   "group": "其他"
@@ -3446,8 +3507,8 @@
   "description": "Static low-bandwidth search at scale",
   "language": "Rust",
   "topics": [],
-  "stargazers_count": 5563,
-  "updated_at": "2026-11-16T08:36:03Z",
+  "stargazers_count": 5572,
+  "updated_at": "2026-11-22T09:35:46Z",
   "summary": "面向大规模静态站点的低带宽全文搜索库。",
   "category": "前端/UI组件/框架",
   "group": "其他"
@@ -3466,8 +3527,8 @@
    "vercel",
    "zeabur"
   ],
-  "stargazers_count": 11919,
-  "updated_at": "2026-11-16T07:19:40Z",
+  "stargazers_count": 11921,
+  "updated_at": "2026-11-23T08:04:49Z",
   "summary": "把 Notion 变成快速、可定制的独立站或博客的 Next.js 项目。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -3484,8 +3545,8 @@
    "shadcn-admin",
    "shadcn-ui"
   ],
-  "stargazers_count": 16726,
-  "updated_at": "2026-11-16T07:14:47Z",
+  "stargazers_count": 16956,
+  "updated_at": "2026-11-23T08:54:10Z",
   "summary": "基于 shadcn 与 Vite 构建的后台管理 UI 模板。",
   "category": "前端/UI组件/框架",
   "group": "其他"
@@ -3517,8 +3578,8 @@
    "theme",
    "website-template"
   ],
-  "stargazers_count": 6140,
-  "updated_at": "2026-11-16T02:17:12Z",
+  "stargazers_count": 6150,
+  "updated_at": "2026-11-23T08:42:09Z",
   "summary": "基于 Astro 与 Tailwind CSS 的热门免费建站模板。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -3538,8 +3599,8 @@
    "x",
    "x-com"
   ],
-  "stargazers_count": 947,
-  "updated_at": "2026-11-13T00:33:07Z",
+  "stargazers_count": 945,
+  "updated_at": "2026-11-23T07:38:29Z",
   "summary": "纯 Python 的 X.com 协议工具与研究笔记，附推特账号数据集。",
   "category": "社交媒体/爬虫采集",
   "group": "其他"
@@ -3564,8 +3625,8 @@
    "swift",
    "typora-alternative"
   ],
-  "stargazers_count": 8782,
-  "updated_at": "2026-11-16T06:36:19Z",
+  "stargazers_count": 8809,
+  "updated_at": "2026-11-23T05:01:47Z",
   "summary": "安静、本地优先的 Mac Markdown 写作应用妙言。",
   "category": "效率/笔记/写作",
   "group": "其他"
@@ -3583,8 +3644,8 @@
    "tools",
    "weekly"
   ],
-  "stargazers_count": 883,
-  "updated_at": "2026-11-15T14:45:29Z",
+  "stargazers_count": 884,
+  "updated_at": "2026-11-19T22:29:36Z",
   "summary": "Tw93 的潮流周刊，记录有趣的工具、文章与生活。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -3607,8 +3668,8 @@
    "video-recording",
    "youtube-live"
   ],
-  "stargazers_count": 79612,
-  "updated_at": "2026-11-16T08:37:41Z",
+  "stargazers_count": 80076,
+  "updated_at": "2026-11-23T09:50:06Z",
   "summary": "免费开源的直播与录屏软件 OBS Studio。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -3619,8 +3680,8 @@
   "description": "KeyCastr, an open-source keystroke visualizer",
   "language": "Objective-C",
   "topics": [],
-  "stargazers_count": 15208,
-  "updated_at": "2026-11-15T09:30:43Z",
+  "stargazers_count": 15215,
+  "updated_at": "2026-11-22T16:44:20Z",
   "summary": "开源的键盘按键可视化工具，适合录屏演示。",
   "category": "桌面/移动/系统工具",
   "group": "其他"
@@ -3648,8 +3709,8 @@
    "web-crawling",
    "web-scraping"
   ],
-  "stargazers_count": 87422,
-  "updated_at": "2026-11-16T09:47:21Z",
+  "stargazers_count": 87699,
+  "updated_at": "2026-11-23T09:46:47Z",
   "summary": "面向 LLM 与 AI Agent 的开源网页爬虫，把网站转为干净的 Markdown。",
   "category": "社交媒体/爬虫采集",
   "group": "其他"
@@ -3660,8 +3721,8 @@
   "description": "Spark-TTS Inference Code",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 10984,
-  "updated_at": "2026-11-14T15:40:07Z",
+  "stargazers_count": 10980,
+  "updated_at": "2026-11-23T07:32:01Z",
   "summary": "Spark-TTS 语音合成模型的推理代码。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -3672,8 +3733,8 @@
   "description": "一个基于 NextJS + Cloudflare 技术栈构建的可爱消息推送服务, 支持多种消息推送渠道✨",
   "language": "TypeScript",
   "topics": [],
-  "stargazers_count": 1370,
-  "updated_at": "2026-11-09T23:13:05Z",
+  "stargazers_count": 1369,
+  "updated_at": "2026-11-22T15:37:56Z",
   "summary": "基于 NextJS + Cloudflare 的消息推送服务，支持多种推送渠道。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -3692,8 +3753,8 @@
    "nextjs",
    "tv"
   ],
-  "stargazers_count": 25086,
-  "updated_at": "2026-11-16T09:33:01Z",
+  "stargazers_count": 25626,
+  "updated_at": "2026-11-23T09:51:09Z",
   "summary": "一分钟搭建的免费在线影视聚合搜索与观看平台。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -3735,8 +3796,8 @@
    "productivity",
    "whiteboard"
   ],
-  "stargazers_count": 15066,
-  "updated_at": "2026-11-16T06:45:32Z",
+  "stargazers_count": 15102,
+  "updated_at": "2026-11-23T05:17:45Z",
   "summary": "开源一体化白板工具，包含思维导图、流程图和自由画。",
   "category": "效率/笔记/写作",
   "group": "其他"
@@ -3761,8 +3822,8 @@
    "video-recording",
    "youtube"
   ],
-  "stargazers_count": 4426,
-  "updated_at": "2026-11-16T07:08:35Z",
+  "stargazers_count": 4456,
+  "updated_at": "2026-11-23T03:24:30Z",
   "summary": "基于 FFmpeg 的多平台直播流自动录制客户端。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -3777,8 +3838,8 @@
    "mcp",
    "mcp-server"
   ],
-  "stargazers_count": 34515,
-  "updated_at": "2026-11-16T09:05:47Z",
+  "stargazers_count": 34685,
+  "updated_at": "2026-11-23T09:43:23Z",
   "summary": "GitHub 官方 MCP 服务器，让 AI 操作仓库、Issue 和 PR。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -3808,8 +3869,8 @@
    "openai-client",
    "openclaw"
   ],
-  "stargazers_count": 6397,
-  "updated_at": "2026-11-15T15:58:01Z",
+  "stargazers_count": 6410,
+  "updated_at": "2026-11-23T07:57:58Z",
   "summary": "连接强大 AI 与个人世界的开源本地优先 AI 桌面助手 DeepChat。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -3828,8 +3889,8 @@
    "openai",
    "pdf"
   ],
-  "stargazers_count": 195632,
-  "updated_at": "2026-11-16T09:41:53Z",
+  "stargazers_count": 197966,
+  "updated_at": "2026-11-23T09:50:11Z",
   "summary": "微软开源的 Python 工具，把各类文件和 Office 文档转为 Markdown。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -3840,8 +3901,8 @@
   "description": "本项目已停止维护。",
   "language": null,
   "topics": [],
-  "stargazers_count": 4990,
-  "updated_at": "2026-11-16T07:20:06Z",
+  "stargazers_count": 4981,
+  "updated_at": "2026-11-23T07:56:19Z",
   "summary": "B 站资源下载工具箱（已停止维护）。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -3856,8 +3917,8 @@
    "lynx",
    "lynxjs"
   ],
-  "stargazers_count": 15259,
-  "updated_at": "2026-11-16T07:45:31Z",
+  "stargazers_count": 15272,
+  "updated_at": "2026-11-23T09:12:31Z",
   "summary": "字节跳动开源的跨平台 UI 框架 Lynx，用 Web 技术构建原生应用。",
   "category": "前端/UI组件/框架",
   "group": "其他"
@@ -3889,8 +3950,8 @@
    "react",
    "web"
   ],
-  "stargazers_count": 3149,
-  "updated_at": "2026-11-16T08:46:57Z",
+  "stargazers_count": 3151,
+  "updated_at": "2026-11-23T03:42:09Z",
   "summary": "基于 Cloudflare Workers、D1 和 R2 的边缘原生博客系统。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -3901,8 +3962,8 @@
   "description": "⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides, blogs and other resources.",
   "language": null,
   "topics": [],
-  "stargazers_count": 15618,
-  "updated_at": "2026-11-16T08:48:43Z",
+  "stargazers_count": 15633,
+  "updated_at": "2026-11-23T08:17:29Z",
   "summary": "精选的 Cloudflare 工具、开源项目、指南与资源列表。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -3934,8 +3995,8 @@
    "twitter-api",
    "youtube"
   ],
-  "stargazers_count": 1507,
-  "updated_at": "2026-11-16T06:43:34Z",
+  "stargazers_count": 1508,
+  "updated_at": "2026-11-19T20:27:56Z",
   "summary": "在线营销与 SEO 数据分析的 Python 工具集。",
   "category": "数据分析/金融量化",
   "group": "其他"
@@ -3955,8 +4016,8 @@
    "userscript",
    "violentmonkey"
   ],
-  "stargazers_count": 2818,
-  "updated_at": "2026-11-14T16:32:04Z",
+  "stargazers_count": 2828,
+  "updated_at": "2026-11-23T09:29:12Z",
   "summary": "从 Twitter(X) 网页端导出推文、书签和列表的工具。",
   "category": "社交媒体/爬虫采集",
   "group": "其他"
@@ -3987,8 +4048,8 @@
    "x",
    "x-api"
   ],
-  "stargazers_count": 4777,
-  "updated_at": "2026-11-15T23:00:46Z",
+  "stargazers_count": 4786,
+  "updated_at": "2026-11-22T11:29:26Z",
   "summary": "无需 API Key 的 Twitter 内部 API 爬虫库。",
   "category": "社交媒体/爬虫采集",
   "group": "其他"
@@ -4003,8 +4064,8 @@
    "twitter",
    "twitter-api"
   ],
-  "stargazers_count": 11182,
-  "updated_at": "2026-11-14T23:17:56Z",
+  "stargazers_count": 11186,
+  "updated_at": "2026-11-22T14:24:46Z",
   "summary": "经典的 Twitter API Python 库 Tweepy。",
   "category": "社交媒体/爬虫采集",
   "group": "其他"
@@ -4043,8 +4104,8 @@
   "description": "This extension allows you to create unique, random email addresses that forward to your real inbox.",
   "language": "TypeScript",
   "topics": [],
-  "stargazers_count": 681,
-  "updated_at": "2026-11-16T08:21:40Z",
+  "stargazers_count": 680,
+  "updated_at": "2026-11-22T18:14:10Z",
   "summary": "基于 Cloudflare 生成随机转发邮箱以隐藏真实邮箱的浏览器扩展。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -4068,8 +4129,8 @@
    "video-transcription",
    "video-translation"
   ],
-  "stargazers_count": 14376,
-  "updated_at": "2026-11-16T07:13:16Z",
+  "stargazers_count": 14501,
+  "updated_at": "2026-11-23T09:43:10Z",
   "summary": "开源 AI 创作者工作台，提供视频翻译、配音等技能（原 KrillinAI）。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -4080,8 +4141,8 @@
   "description": null,
   "language": null,
   "topics": [],
-  "stargazers_count": 24328,
-  "updated_at": "2026-11-16T09:16:39Z",
+  "stargazers_count": 24318,
+  "updated_at": "2026-11-23T09:01:17Z",
   "summary": "哔哩哔哩视频下载工具（已停止维护）。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -4107,8 +4168,8 @@
    "reactjs",
    "shadcn-ui"
   ],
-  "stargazers_count": 77,
-  "updated_at": "2026-11-11T12:06:40Z",
+  "stargazers_count": 78,
+  "updated_at": "2026-11-18T01:33:06Z",
   "summary": "Next.js 相关优秀资源精选列表。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -4131,8 +4192,8 @@
    "rerank",
    "self-hosted"
   ],
-  "stargazers_count": 52005,
-  "updated_at": "2026-11-16T09:15:26Z",
+  "stargazers_count": 52384,
+  "updated_at": "2026-11-23T09:35:58Z",
   "summary": "统一的 AI 模型聚合与分发网关，支持多种 LLM 格式互转。",
   "category": "AI API代理/网关",
   "group": "AI"
@@ -4163,8 +4224,8 @@
    "skills",
    "workflow"
   ],
-  "stargazers_count": 161256,
-  "updated_at": "2026-11-16T09:22:26Z",
+  "stargazers_count": 161725,
+  "updated_at": "2026-11-23T09:35:26Z",
   "summary": "在协作画布上构建 Agent 工作流与 RAG 流水线的开源平台 Dify。",
   "category": "AI智能体/Agent平台",
   "group": "AI"
@@ -4180,8 +4241,8 @@
    "translate",
    "video-subtile"
   ],
-  "stargazers_count": 16542,
-  "updated_at": "2026-11-16T08:18:13Z",
+  "stargazers_count": 16612,
+  "updated_at": "2026-11-23T04:05:55Z",
   "summary": "基于 LLM 的视频字幕助手，一站式完成识别、断句、校正和翻译。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -4192,8 +4253,8 @@
   "description": "A collection of activation/evaluation extension methods for Windows Vista through 11.",
   "language": "C#",
   "topics": [],
-  "stargazers_count": 2675,
-  "updated_at": "2026-11-15T20:37:24Z",
+  "stargazers_count": 2683,
+  "updated_at": "2026-11-23T04:29:17Z",
   "summary": "Windows Vista 至 11 的激活与评估扩展方法集合。",
   "category": "桌面/移动/系统工具",
   "group": "其他"
@@ -4204,8 +4265,8 @@
   "description": "一个基于 Vue 3 + Express 的网盘资源搜索与转存工具。",
   "language": "Vue",
   "topics": [],
-  "stargazers_count": 9461,
-  "updated_at": "2026-11-16T08:24:10Z",
+  "stargazers_count": 9477,
+  "updated_at": "2026-11-23T07:20:44Z",
   "summary": "可自部署的网盘资源搜索与转存工具。",
   "category": "自托管服务",
   "group": "其他"
@@ -4237,8 +4298,8 @@
    "tts",
    "webdav"
   ],
-  "stargazers_count": 26350,
-  "updated_at": "2026-11-16T08:46:18Z",
+  "stargazers_count": 26597,
+  "updated_at": "2026-11-23T09:41:51Z",
   "summary": "现代、功能丰富的跨平台开源电子书阅读器。",
   "category": "效率/笔记/写作",
   "group": "其他"
@@ -4249,8 +4310,8 @@
   "description": "Prompt, run, edit, and deploy full-stack web applications using any LLM you want!",
   "language": "TypeScript",
   "topics": [],
-  "stargazers_count": 20093,
-  "updated_at": "2026-11-16T07:44:01Z",
+  "stargazers_count": 20121,
+  "updated_at": "2026-11-23T07:31:50Z",
   "summary": "可用任意 LLM 生成、运行、编辑并部署全栈网页应用的 bolt.diy。",
   "category": "AI编程工具",
   "group": "AI"
@@ -4278,8 +4339,8 @@
   "description": "A web extension to clip information from web page. Save it to your local machine to avoid information invalidation. Not bored registration, Not charged.",
   "language": "JavaScript",
   "topics": [],
-  "stargazers_count": 1231,
-  "updated_at": "2026-11-16T08:07:05Z",
+  "stargazers_count": 1230,
+  "updated_at": "2026-11-19T21:03:06Z",
   "summary": "把网页内容剪藏保存到本地的浏览器扩展。",
   "category": "效率/笔记/写作",
   "group": "其他"
@@ -4295,8 +4356,8 @@
    "youtube",
    "youtube-subscriptions"
   ],
-  "stargazers_count": 427,
-  "updated_at": "2026-11-13T21:02:15Z",
+  "stargazers_count": 429,
+  "updated_at": "2026-11-22T14:21:14Z",
   "summary": "为 YouTube 订阅生成 RSS 订阅 OPML 文件的脚本。",
   "category": "开发者小工具",
   "group": "其他"
@@ -4321,8 +4382,8 @@
    "vimeo",
    "youtube"
   ],
-  "stargazers_count": 1981,
-  "updated_at": "2026-11-15T23:19:01Z",
+  "stargazers_count": 1990,
+  "updated_at": "2026-11-22T12:15:34Z",
   "summary": "把 YouTube 或 Vimeo 频道转换为播客订阅源。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -4333,8 +4394,8 @@
   "description": "一键修改cursor 设备ID，解除设备锁定状态，为什么会有这个工具。。。因为我的设备被锁了。。。。",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 2190,
-  "updated_at": "2026-11-15T04:25:11Z",
+  "stargazers_count": 2187,
+  "updated_at": "2026-11-19T22:58:31Z",
   "summary": "一键修改 Cursor 设备 ID，解除设备锁定。",
   "category": "AI编程工具",
   "group": "AI"
@@ -4392,8 +4453,8 @@
    "youtube",
    "youtube-downloader"
   ],
-  "stargazers_count": 46261,
-  "updated_at": "2026-11-16T09:16:01Z",
+  "stargazers_count": 46821,
+  "updated_at": "2026-11-23T09:46:14Z",
   "summary": "简洁无广告的多平台媒体下载工具 cobalt。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -4409,7 +4470,7 @@
    "video"
   ],
   "stargazers_count": 856,
-  "updated_at": "2026-11-15T14:07:37Z",
+  "updated_at": "2026-11-20T08:57:47Z",
   "summary": "AI 驱动的短视频生成工具，一键生成营销视频。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -4451,8 +4512,8 @@
    "webcam",
    "webcamera"
   ],
-  "stargazers_count": 98166,
-  "updated_at": "2026-11-16T09:22:26Z",
+  "stargazers_count": 98767,
+  "updated_at": "2026-11-23T09:53:10Z",
   "summary": "仅需一张图片即可实时换脸与视频深度合成。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -4463,8 +4524,8 @@
   "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 81236,
-  "updated_at": "2026-11-16T09:39:20Z",
+  "stargazers_count": 81389,
+  "updated_at": "2026-11-23T08:54:27Z",
   "summary": "上传截图即可转换为干净的 HTML/Tailwind/React/Vue 代码。",
   "category": "AI编程工具",
   "group": "AI"
@@ -4480,8 +4541,8 @@
    "voice-clone",
    "zero-shot-tts"
   ],
-  "stargazers_count": 38263,
-  "updated_at": "2026-11-16T04:23:26Z",
+  "stargazers_count": 38308,
+  "updated_at": "2026-11-23T09:18:03Z",
   "summary": "MIT 与 MyShell 推出的即时声音克隆模型 OpenVoice。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -4501,7 +4562,7 @@
    "reading"
   ],
   "stargazers_count": 16419,
-  "updated_at": "2026-11-16T04:11:30Z",
+  "updated_at": "2026-11-22T16:20:42Z",
   "summary": "开源完整的稍后阅读方案 Omnivore。",
   "category": "效率/笔记/写作",
   "group": "其他"
@@ -4515,8 +4576,8 @@
    "obsidian",
    "obsidian-plugin"
   ],
-  "stargazers_count": 875,
-  "updated_at": "2026-10-26T13:28:00Z",
+  "stargazers_count": 877,
+  "updated_at": "2026-11-18T19:00:56Z",
   "summary": "将 Omnivore 文章与高亮导入 Obsidian 的插件。",
   "category": "效率/笔记/写作",
   "group": "其他"
@@ -4542,8 +4603,8 @@
    "shadcn-ui",
    "vector-search"
   ],
-  "stargazers_count": 1513,
-  "updated_at": "2026-11-07T23:55:21Z",
+  "stargazers_count": 1512,
+  "updated_at": "2026-11-19T23:17:32Z",
   "summary": "混合 AI 搜索引擎与 AI 网页生成器 MemFree。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -4575,8 +4636,8 @@
    "wechat-article",
    "wechat-download"
   ],
-  "stargazers_count": 13161,
-  "updated_at": "2026-11-16T02:11:05Z",
+  "stargazers_count": 13175,
+  "updated_at": "2026-11-23T08:37:44Z",
   "summary": "在线批量下载微信公众号文章，支持导出阅读量与评论数据。",
   "category": "社交媒体/爬虫采集",
   "group": "其他"
@@ -4605,8 +4666,8 @@
    "rss-reader",
    "rsshub"
   ],
-  "stargazers_count": 39297,
-  "updated_at": "2026-11-16T07:04:44Z",
+  "stargazers_count": 39339,
+  "updated_at": "2026-11-23T09:49:09Z",
   "summary": "AI 驱动的 RSS 阅读器 Folo。",
   "category": "效率/笔记/写作",
   "group": "其他"
@@ -4634,8 +4695,8 @@
    "windows",
    "xtts"
   ],
-  "stargazers_count": 20563,
-  "updated_at": "2026-11-16T08:26:37Z",
+  "stargazers_count": 20648,
+  "updated_at": "2026-11-23T08:59:39Z",
   "summary": "将电子书生成有声书，支持声音克隆与 1158+ 种语言。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -4651,8 +4712,8 @@
    "chatbot",
    "webcontainers-api"
   ],
-  "stargazers_count": 16598,
-  "updated_at": "2026-11-16T09:02:56Z",
+  "stargazers_count": 16609,
+  "updated_at": "2026-11-23T09:41:32Z",
   "summary": "StackBlitz 的 AI 全栈网页开发工具 bolt.new。",
   "category": "AI编程工具",
   "group": "AI"
@@ -4699,8 +4760,8 @@
   "description": "NAS媒体库自动化管理工具",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 12078,
-  "updated_at": "2026-11-16T07:55:20Z",
+  "stargazers_count": 12134,
+  "updated_at": "2026-11-23T09:41:42Z",
   "summary": "NAS 媒体库自动化管理工具 MoviePilot。",
   "category": "自托管服务",
   "group": "其他"
@@ -4718,8 +4779,8 @@
    "vpn",
    "wireguard"
   ],
-  "stargazers_count": 39181,
-  "updated_at": "2026-11-16T09:26:51Z",
+  "stargazers_count": 39507,
+  "updated_at": "2026-11-23T09:38:55Z",
   "summary": "基于 WireGuard 的零配置安全组网工具 Tailscale。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -4730,8 +4791,8 @@
   "description": "An address generator for populating real addresses for China, USA, UK, Germany, France and 22 other countries.一个用于填充真实地址的地址生成器，可以生成中国，美国，英国，德国，法国等22个国家的真实地址",
   "language": "JavaScript",
   "topics": [],
-  "stargazers_count": 1433,
-  "updated_at": "2026-11-04T16:55:10Z",
+  "stargazers_count": 1434,
+  "updated_at": "2026-11-17T03:36:25Z",
   "summary": "基于 Cloudflare Worker 的多国真实地址生成器。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -4755,8 +4816,8 @@
    "vnc",
    "zero-trust"
   ],
-  "stargazers_count": 5680,
-  "updated_at": "2026-11-11T13:57:16Z",
+  "stargazers_count": 5683,
+  "updated_at": "2026-11-23T07:59:24Z",
   "summary": "简单安全的堡垒机与会话审计系统，支持 RDP、SSH、VNC。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -4770,7 +4831,7 @@
    "hacktoberfest"
   ],
   "stargazers_count": 2008,
-  "updated_at": "2026-11-15T15:23:59Z",
+  "updated_at": "2026-11-22T14:04:13Z",
   "summary": "LinuxServer 维护的 code-server Docker 镜像，浏览器中运行 VS Code。",
   "category": "自托管服务",
   "group": "其他"
@@ -4788,8 +4849,8 @@
    "dbeaver",
    "webapp"
   ],
-  "stargazers_count": 5232,
-  "updated_at": "2026-11-16T05:33:45Z",
+  "stargazers_count": 5244,
+  "updated_at": "2026-11-23T08:56:43Z",
   "summary": "基于 Web 的云端数据库管理工具 CloudBeaver。",
   "category": "后端/开发库/数据库",
   "group": "其他"
@@ -4800,8 +4861,8 @@
   "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
   "language": "TypeScript",
   "topics": [],
-  "stargazers_count": 71670,
-  "updated_at": "2026-11-16T09:29:38Z",
+  "stargazers_count": 71842,
+  "updated_at": "2026-11-23T09:18:56Z",
   "summary": "自主编程 Agent Cline，可作为 IDE 扩展、CLI 或 SDK 使用。",
   "category": "AI编程工具",
   "group": "AI"
@@ -4830,8 +4891,8 @@
    "ollama",
    "vscode"
   ],
-  "stargazers_count": 3451,
-  "updated_at": "2026-11-10T13:42:58Z",
+  "stargazers_count": 3452,
+  "updated_at": "2026-11-20T10:02:18Z",
   "summary": "开源 AI 结对编程助手 Devon。",
   "category": "AI编程工具",
   "group": "AI"
@@ -4858,8 +4919,8 @@
    "udp-proxy-server",
    "web-server"
   ],
-  "stargazers_count": 32129,
-  "updated_at": "2026-11-16T09:27:10Z",
+  "stargazers_count": 32956,
+  "updated_at": "2026-11-23T09:25:15Z",
   "summary": "NGINX 官方开源仓库，高性能 Web 服务器与反向代理。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -4870,8 +4931,8 @@
   "description": "Docker container for Firefox",
   "language": "Shell",
   "topics": [],
-  "stargazers_count": 2580,
-  "updated_at": "2026-11-14T23:32:49Z",
+  "stargazers_count": 2593,
+  "updated_at": "2026-11-21T21:43:39Z",
   "summary": "在 Docker 容器中运行可通过浏览器访问的 Firefox。",
   "category": "自托管服务",
   "group": "其他"
@@ -4887,8 +4948,8 @@
    "typora-theme",
    "vue"
   ],
-  "stargazers_count": 3564,
-  "updated_at": "2026-11-15T14:47:14Z",
+  "stargazers_count": 3566,
+  "updated_at": "2026-11-20T13:35:03Z",
   "summary": "Typora 的十二种主题风格，包括 Material、JetBrains、Vue 等。",
   "category": "效率/笔记/写作",
   "group": "其他"
@@ -4913,8 +4974,8 @@
    "openai",
    "sonnet"
   ],
-  "stargazers_count": 50138,
-  "updated_at": "2026-11-16T09:39:55Z",
+  "stargazers_count": 50225,
+  "updated_at": "2026-11-23T09:11:56Z",
   "summary": "终端里的 AI 结对编程工具 Aider，直接编辑本地 Git 仓库。",
   "category": "AI编程工具",
   "group": "AI"
@@ -4935,8 +4996,8 @@
    "report-generation",
    "retrieval-augmented-generation"
   ],
-  "stargazers_count": 31893,
-  "updated_at": "2026-11-16T05:37:05Z",
+  "stargazers_count": 31932,
+  "updated_at": "2026-11-23T09:24:06Z",
   "summary": "斯坦福推出的 LLM 知识整理系统，自动调研主题并生成维基式长文报告。",
   "category": "AI智能体/Agent平台",
   "group": "AI"
@@ -4947,8 +5008,8 @@
   "description": "A framework for Claude Opus to intelligently orchestrate subagents.",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 4362,
-  "updated_at": "2026-11-15T00:10:18Z",
+  "stargazers_count": 4363,
+  "updated_at": "2026-11-21T23:03:29Z",
   "summary": "让 Claude Opus 智能编排子 Agent 完成复杂任务的框架。",
   "category": "AI智能体/Agent平台",
   "group": "AI"
@@ -4962,8 +5023,8 @@
    "ai-search-engine",
    "rag"
   ],
-  "stargazers_count": 1181,
-  "updated_at": "2026-11-05T08:59:17Z",
+  "stargazers_count": 1180,
+  "updated_at": "2026-11-19T23:13:53Z",
   "summary": "thinkany.ai 开源的 RAG 搜索 API。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -4994,8 +5055,8 @@
    "python",
    "rate-limit"
   ],
-  "stargazers_count": 985,
-  "updated_at": "2026-11-10T05:33:25Z",
+  "stargazers_count": 983,
+  "updated_at": "2026-11-23T09:41:13Z",
   "summary": "高效的大模型 API 转发服务，支持 OpenAI 反向代理、缓存与限流。",
   "category": "AI API代理/网关",
   "group": "AI"
@@ -5010,8 +5071,8 @@
    "text-to-speech",
    "tts"
   ],
-  "stargazers_count": 12558,
-  "updated_at": "2026-11-16T07:45:40Z",
+  "stargazers_count": 12626,
+  "updated_at": "2026-11-23T06:39:37Z",
   "summary": "在 Python 中调用微软 Edge 在线文本转语音服务。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -5040,8 +5101,8 @@
    "torchaudio",
    "tts"
   ],
-  "stargazers_count": 40011,
-  "updated_at": "2026-11-16T08:57:30Z",
+  "stargazers_count": 40036,
+  "updated_at": "2026-11-23T09:43:51Z",
   "summary": "面向日常对话场景的生成式语音合成模型 ChatTTS。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -5052,8 +5113,8 @@
   "description": "Layer Diffuse custom nodes",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 1768,
-  "updated_at": "2026-11-14T15:00:38Z",
+  "stargazers_count": 1769,
+  "updated_at": "2026-11-22T01:50:32Z",
   "summary": "ComfyUI 的 Layer Diffuse 节点，生成透明图层图像。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -5064,8 +5125,8 @@
   "description": ":books: 极客时间电子书",
   "language": null,
   "topics": [],
-  "stargazers_count": 13457,
-  "updated_at": "2026-11-16T07:16:46Z",
+  "stargazers_count": 13466,
+  "updated_at": "2026-11-23T02:34:46Z",
   "summary": "极客时间电子书合集。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -5076,8 +5137,8 @@
   "description": "Generate the Excel formulas you need in seconds using ChatGPT.",
   "language": "TypeScript",
   "topics": [],
-  "stargazers_count": 1653,
-  "updated_at": "2026-11-12T15:54:34Z",
+  "stargazers_count": 1652,
+  "updated_at": "2026-11-19T23:09:14Z",
   "summary": "借助 ChatGPT 秒级生成 Excel 公式的工具。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -5109,8 +5170,8 @@
    "typesafe",
    "typescript"
   ],
-  "stargazers_count": 16325,
-  "updated_at": "2026-11-16T07:06:53Z",
+  "stargazers_count": 16404,
+  "updated_at": "2026-11-23T08:17:19Z",
   "summary": "100% 免费的现代 JS SaaS 模板，集成认证、支付与管理后台。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -5141,8 +5202,8 @@
    "vercel",
    "zeon-studio"
   ],
-  "stargazers_count": 519,
-  "updated_at": "2026-11-14T22:16:47Z",
+  "stargazers_count": 518,
+  "updated_at": "2026-11-19T22:56:55Z",
   "summary": "基于 Next.js 与 Tailwind CSS 的免费启动模板 Nextplate。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -5174,8 +5235,8 @@
    "template",
    "vercel"
   ],
-  "stargazers_count": 332,
-  "updated_at": "2026-11-14T22:34:31Z",
+  "stargazers_count": 331,
+  "updated_at": "2026-11-19T22:58:28Z",
   "summary": "面向开发者的开源数字花园博客模板。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -5225,8 +5286,8 @@
    "tailwindcss",
    "theme"
   ],
-  "stargazers_count": 432,
-  "updated_at": "2026-11-14T18:42:15Z",
+  "stargazers_count": 431,
+  "updated_at": "2026-11-19T22:40:48Z",
   "summary": "基于 Next.js 14 App Router 与 Tailwind 的免费模板 TailNext。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -5284,8 +5345,8 @@
    "gpt-4",
    "large-language-models"
   ],
-  "stargazers_count": 71669,
-  "updated_at": "2026-11-16T09:13:09Z",
+  "stargazers_count": 71715,
+  "updated_at": "2026-11-23T09:08:40Z",
   "summary": "为 GPT/GLM 等大模型提供实用交互界面，特别优化论文阅读、润色与写作。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -5306,8 +5367,8 @@
    "player",
    "ting-li"
   ],
-  "stargazers_count": 4658,
-  "updated_at": "2026-11-16T01:54:17Z",
+  "stargazers_count": 4683,
+  "updated_at": "2026-11-23T08:34:21Z",
   "summary": "为英语学习者打造的视频播放器，通过看剧沉浸式提升听力。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -5339,8 +5400,8 @@
    "web-os",
    "webtop"
   ],
-  "stargazers_count": 44181,
-  "updated_at": "2026-11-16T09:23:46Z",
+  "stargazers_count": 44233,
+  "updated_at": "2026-11-23T09:26:24Z",
   "summary": "免费开源、可自托管的“互联网计算机”网页桌面系统 Puter。",
   "category": "自托管服务",
   "group": "其他"
@@ -5351,8 +5412,8 @@
   "description": "将微信读书中的书籍导出成epub、pdf、mobi等格式",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 2397,
-  "updated_at": "2026-11-16T09:20:33Z",
+  "stargazers_count": 2405,
+  "updated_at": "2026-11-23T08:32:18Z",
   "summary": "把微信读书书籍导出为 EPUB、PDF、MOBI 等格式。",
   "category": "社交媒体/爬虫采集",
   "group": "其他"
@@ -5363,8 +5424,8 @@
   "description": "GitHub-Powered AI for effortless development. Start as an open-source alternative to v0.dev.",
   "language": "TypeScript",
   "topics": [],
-  "stargazers_count": 1534,
-  "updated_at": "2026-11-07T09:39:17Z",
+  "stargazers_count": 1533,
+  "updated_at": "2026-11-23T08:15:12Z",
   "summary": "基于 GitHub 的 AI 开发工具，开源的 v0.dev 替代品。",
   "category": "AI编程工具",
   "group": "AI"
@@ -5375,8 +5436,8 @@
   "description": "收录独立开发者出海技术栈和工具",
   "language": null,
   "topics": [],
-  "stargazers_count": 7985,
-  "updated_at": "2026-11-16T02:53:49Z",
+  "stargazers_count": 7986,
+  "updated_at": "2026-11-20T01:55:54Z",
   "summary": "独立开发者出海技术栈与工具合集。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -5394,7 +5455,7 @@
    "nextjs13-app-router"
   ],
   "stargazers_count": 1600,
-  "updated_at": "2026-11-06T02:47:26Z",
+  "updated_at": "2026-11-20T09:37:41Z",
   "summary": "跟着教程用 Next.js 开发 Threads 克隆应用。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -5411,7 +5472,7 @@
    "reactjs"
   ],
   "stargazers_count": 1155,
-  "updated_at": "2026-11-02T08:30:46Z",
+  "updated_at": "2026-11-20T20:42:11Z",
   "summary": "用 Next.js 开发企业级视频会议应用（Zoom 克隆）的教程项目。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -5428,8 +5489,8 @@
    "nextjs",
    "saas"
   ],
-  "stargazers_count": 1368,
-  "updated_at": "2026-11-15T22:22:03Z",
+  "stargazers_count": 1367,
+  "updated_at": "2026-11-19T23:11:41Z",
   "summary": "构建带 AI 功能和支付积分系统的真实 SaaS 应用教程。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -5463,8 +5524,8 @@
    "llm",
    "lms"
   ],
-  "stargazers_count": 20817,
-  "updated_at": "2026-11-16T08:23:58Z",
+  "stargazers_count": 20856,
+  "updated_at": "2026-11-23T07:42:13Z",
   "summary": "自动根据 GitHub Issue 修复代码的 SWE-agent。",
   "category": "AI编程工具",
   "group": "AI"
@@ -5496,8 +5557,8 @@
    "reverse-engineering",
    "stable-diffusion"
   ],
-  "stargazers_count": 1089,
-  "updated_at": "2026-11-12T16:26:35Z",
+  "stargazers_count": 1087,
+  "updated_at": "2026-11-23T01:11:24Z",
   "summary": "Poe.com 的 Python API 封装，免费调用 GPT-4、Claude 等模型。",
   "category": "AI API代理/网关",
   "group": "AI"
@@ -5526,7 +5587,7 @@
   "language": "JavaScript",
   "topics": [],
   "stargazers_count": 431,
-  "updated_at": "2026-11-11T11:16:16Z",
+  "updated_at": "2026-11-23T02:37:46Z",
   "summary": "使用 Vercel 模板搭建自己的网站代理。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -5544,8 +5605,8 @@
    "vercel",
    "vercel-proxy"
   ],
-  "stargazers_count": 1171,
-  "updated_at": "2026-11-13T10:03:33Z",
+  "stargazers_count": 1169,
+  "updated_at": "2026-11-23T09:41:34Z",
   "summary": "利用 Vercel 加速访问 OpenAI/ChatGPT（已停止维护）。",
   "category": "AI API代理/网关",
   "group": "AI"
@@ -5564,8 +5625,8 @@
    "reactjs",
    "tailwind-css"
   ],
-  "stargazers_count": 10553,
-  "updated_at": "2026-11-16T07:57:02Z",
+  "stargazers_count": 10555,
+  "updated_at": "2026-11-23T06:25:21Z",
   "summary": "开箱即用的 Next.js + Tailwind CSS 博客模板。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -5576,8 +5637,8 @@
   "description": "Learning English through the method of constructing sentences with conjunctions",
   "language": "TypeScript",
   "topics": [],
-  "stargazers_count": 11236,
-  "updated_at": "2026-11-16T09:48:33Z",
+  "stargazers_count": 11262,
+  "updated_at": "2026-11-23T05:26:04Z",
   "summary": "通过连词造句方法学习英语的应用 Earthworm。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -5605,8 +5666,8 @@
    "quay",
    "reverse-proxy"
   ],
-  "stargazers_count": 688,
-  "updated_at": "2026-11-10T05:58:40Z",
+  "stargazers_count": 687,
+  "updated_at": "2026-11-19T23:12:23Z",
   "summary": "轻量级带缓存的镜像服务器，支持 Docker、PyPI 等源加速。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -5621,8 +5682,8 @@
    "sora",
    "webui"
   ],
-  "stargazers_count": 2397,
-  "updated_at": "2026-11-10T06:15:31Z",
+  "stargazers_count": 2394,
+  "updated_at": "2026-11-20T14:42:42Z",
   "summary": "开源 Sora 网页客户端，可通过文本轻松生成视频。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -5639,8 +5700,8 @@
    "xray-core",
    "xray-panel"
   ],
-  "stargazers_count": 19075,
-  "updated_at": "2026-11-16T08:06:55Z",
+  "stargazers_count": 19072,
+  "updated_at": "2026-11-23T09:46:22Z",
   "summary": "支持多协议多用户的 xray 面板 x-ui。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -5669,8 +5730,8 @@
    "spark",
    "stablelm"
   ],
-  "stargazers_count": 15239,
-  "updated_at": "2026-11-15T02:45:57Z",
+  "stargazers_count": 15238,
+  "updated_at": "2026-11-23T08:37:36Z",
   "summary": "川虎 Chat，支持多种大模型、Agent 与文件问答的 Web 界面。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -5681,8 +5742,8 @@
   "description": "Foundational Models for State-of-the-Art Speech and Text Translation",
   "language": "Jupyter Notebook",
   "topics": [],
-  "stargazers_count": 11908,
-  "updated_at": "2026-11-15T03:45:34Z",
+  "stargazers_count": 11906,
+  "updated_at": "2026-11-23T00:34:44Z",
   "summary": "Meta 推出的语音与文本翻译基础模型 Seamless。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -5693,8 +5754,8 @@
   "description": "The next-gen reverse proxy for full site mirroring",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 2395,
-  "updated_at": "2026-11-06T14:43:14Z",
+  "stargazers_count": 2393,
+  "updated_at": "2026-11-19T19:58:50Z",
   "summary": "新一代整站镜像反向代理 zmirror。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -5711,8 +5772,8 @@
    "uncensored",
    "vpn"
   ],
-  "stargazers_count": 33491,
-  "updated_at": "2026-11-15T10:35:27Z",
+  "stargazers_count": 33497,
+  "updated_at": "2026-11-23T06:50:58Z",
   "summary": "稳定运行多年的翻墙代理工具 XX-Net。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -5723,8 +5784,8 @@
   "description": "A simple powerful OpenWrt LuCI proxy application.",
   "language": "Lua",
   "topics": [],
-  "stargazers_count": 3796,
-  "updated_at": "2026-11-16T04:30:40Z",
+  "stargazers_count": 3819,
+  "updated_at": "2026-11-22T18:59:43Z",
   "summary": "简单强大的 OpenWrt LuCI 代理插件 PassWall2。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -5735,8 +5796,8 @@
   "description": null,
   "language": "Lua",
   "topics": [],
-  "stargazers_count": 10006,
-  "updated_at": "2026-11-16T05:32:15Z",
+  "stargazers_count": 10023,
+  "updated_at": "2026-11-23T09:30:14Z",
   "summary": "OpenWrt 上的代理插件 PassWall。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -5753,7 +5814,7 @@
    "video-editing"
   ],
   "stargazers_count": 7307,
-  "updated_at": "2026-11-15T10:04:42Z",
+  "updated_at": "2026-11-22T12:08:39Z",
   "summary": "基于音频的说话人视频唇形同步编辑（SIGGRAPH Asia 2022）。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -5768,8 +5829,8 @@
    "diffusion",
    "video-processing"
   ],
-  "stargazers_count": 3001,
-  "updated_at": "2026-11-12T15:54:24Z",
+  "stargazers_count": 3003,
+  "updated_at": "2026-11-22T16:55:55Z",
   "summary": "零样本文本引导的视频风格转换（SIGGRAPH Asia 2023）。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -5780,8 +5841,8 @@
   "description": "Inference code for CodeLlama models",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 16205,
-  "updated_at": "2026-11-15T15:36:08Z",
+  "stargazers_count": 16201,
+  "updated_at": "2026-11-22T21:39:41Z",
   "summary": "Meta CodeLlama 代码大模型的推理代码。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -5792,8 +5853,8 @@
   "description": "An AI QR Code Generator",
   "language": "TypeScript",
   "topics": [],
-  "stargazers_count": 786,
-  "updated_at": "2026-11-03T05:03:19Z",
+  "stargazers_count": 784,
+  "updated_at": "2026-11-23T05:33:03Z",
   "summary": "AI 艺术二维码生成器。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -5819,8 +5880,8 @@
    "subsonic",
    "subsonic-server"
   ],
-  "stargazers_count": 24770,
-  "updated_at": "2026-11-16T09:37:38Z",
+  "stargazers_count": 24909,
+  "updated_at": "2026-11-23T08:31:34Z",
   "summary": "自托管个人音乐流媒体服务 Navidrome。",
   "category": "自托管服务",
   "group": "其他"
@@ -5831,8 +5892,8 @@
   "description": "《语法俱乐部》- 旋元佑",
   "language": "Shell",
   "topics": [],
-  "stargazers_count": 2327,
-  "updated_at": "2026-11-15T19:14:31Z",
+  "stargazers_count": 2328,
+  "updated_at": "2026-11-21T10:07:08Z",
   "summary": "旋元佑《语法俱乐部》电子化在线阅读版。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -5850,8 +5911,8 @@
    "tutorial-exercises",
    "tutorials"
   ],
-  "stargazers_count": 563003,
-  "updated_at": "2026-11-16T09:47:23Z",
+  "stargazers_count": 564849,
+  "updated_at": "2026-11-23T09:42:32Z",
   "summary": "通过从零复刻各种技术来掌握编程的经典教程合集。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -5883,8 +5944,8 @@
    "ssl-certificate",
    "wordpress"
   ],
-  "stargazers_count": 28244,
-  "updated_at": "2026-11-16T09:39:04Z",
+  "stargazers_count": 28246,
+  "updated_at": "2026-11-23T04:44:07Z",
   "summary": "强大的 NGINX 配置在线生成器。",
   "category": "开发者小工具",
   "group": "其他"
@@ -5907,8 +5968,8 @@
    "openai-api",
    "proxy"
   ],
-  "stargazers_count": 37435,
-  "updated_at": "2026-11-16T07:57:24Z",
+  "stargazers_count": 37464,
+  "updated_at": "2026-11-23T09:42:12Z",
   "summary": "LLM API 管理与分发系统，统一以 OpenAI 格式调用各家大模型。",
   "category": "AI API代理/网关",
   "group": "AI"
@@ -5930,8 +5991,8 @@
    "ttime",
    "windows"
   ],
-  "stargazers_count": 3381,
-  "updated_at": "2026-11-15T20:02:18Z",
+  "stargazers_count": 3376,
+  "updated_at": "2026-11-22T10:26:39Z",
   "summary": "集截图、划词、OCR、AI 与翻译于一体的桌面软件。",
   "category": "桌面/移动/系统工具",
   "group": "其他"
@@ -5955,7 +6016,7 @@
    "vicuna"
   ],
   "stargazers_count": 2086,
-  "updated_at": "2026-11-14T07:59:10Z",
+  "updated_at": "2026-11-19T22:54:06Z",
   "summary": "在 Colab 上运行大模型的 Gradio Web UI。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -5971,8 +6032,8 @@
    "shadowsocks",
    "v2ray"
   ],
-  "stargazers_count": 2486,
-  "updated_at": "2026-11-15T03:03:59Z",
+  "stargazers_count": 2481,
+  "updated_at": "2026-11-21T12:40:18Z",
   "summary": "基于 SagerNet 的 Android 通用代理工具 Matsuri。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -6022,8 +6083,8 @@
    "ymodem",
    "zmodem"
   ],
-  "stargazers_count": 32685,
-  "updated_at": "2026-11-16T09:44:40Z",
+  "stargazers_count": 32729,
+  "updated_at": "2026-11-23T09:41:15Z",
   "summary": "专业跨平台 SSH/SFTP/Telnet/串口终端 WindTerm。",
   "category": "桌面/移动/系统工具",
   "group": "其他"
@@ -6034,8 +6095,8 @@
   "description": "LXGW WenKai for Screen Reading.",
   "language": null,
   "topics": [],
-  "stargazers_count": 2255,
-  "updated_at": "2026-11-15T17:05:45Z",
+  "stargazers_count": 2261,
+  "updated_at": "2026-11-22T08:38:39Z",
   "summary": "霞鹜文楷屏幕阅读版，优化屏幕显示效果。",
   "category": "字体",
   "group": "其他"
@@ -6063,8 +6124,8 @@
    "windows-10",
    "windows-11"
   ],
-  "stargazers_count": 199615,
-  "updated_at": "2026-11-16T09:47:31Z",
+  "stargazers_count": 200611,
+  "updated_at": "2026-11-23T09:50:37Z",
   "summary": "开源的 Windows 与 Office 激活脚本 MAS。",
   "category": "桌面/移动/系统工具",
   "group": "其他"
@@ -6096,8 +6157,8 @@
    "visual-programming",
    "walking"
   ],
-  "stargazers_count": 5567,
-  "updated_at": "2026-11-16T08:47:15Z",
+  "stargazers_count": 5578,
+  "updated_at": "2026-11-23T09:45:04Z",
   "summary": "开源四足机器人宠物框架 OpenCat。",
   "category": "其他",
   "group": "其他"
@@ -6115,7 +6176,7 @@
    "obsidian-md"
   ],
   "stargazers_count": 749,
-  "updated_at": "2026-09-26T05:32:36Z",
+  "updated_at": "2026-11-19T22:00:16Z",
   "summary": "将网页选中内容剪藏到 Obsidian 的 Chrome 扩展（已归档）。",
   "category": "效率/笔记/写作",
   "group": "其他"
@@ -6131,8 +6192,8 @@
    "generative-models",
    "image-manipulation"
   ],
-  "stargazers_count": 35692,
-  "updated_at": "2026-11-16T07:59:23Z",
+  "stargazers_count": 35832,
+  "updated_at": "2026-11-23T09:08:35Z",
   "summary": "通过拖拽关键点交互式编辑图像的 DragGAN（SIGGRAPH 2023）。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -6158,8 +6219,8 @@
    "rag",
    "state-management"
   ],
-  "stargazers_count": 69050,
-  "updated_at": "2026-11-16T09:49:20Z",
+  "stargazers_count": 69364,
+  "updated_at": "2026-11-23T08:47:31Z",
   "summary": "AI Agent 的记忆层 Mem0，即插即用的长期记忆基础设施。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -6174,8 +6235,8 @@
    "prompt-engineering",
    "prompt-toolkit"
   ],
-  "stargazers_count": 5299,
-  "updated_at": "2026-11-15T14:44:28Z",
+  "stargazers_count": 5300,
+  "updated_at": "2026-11-23T09:49:02Z",
   "summary": "免费的提示词工程在线课程，含 ChatGPT 与 Midjourney 教程。",
   "category": "提示词/AI资源合集",
   "group": "AI"
@@ -6191,8 +6252,8 @@
    "typeface",
    "typography"
   ],
-  "stargazers_count": 695,
-  "updated_at": "2026-11-14T20:14:16Z",
+  "stargazers_count": 694,
+  "updated_at": "2026-11-19T22:28:34Z",
   "summary": "Ysabeau 与霞鹜文楷合并的字体 LxgwBright。",
   "category": "字体",
   "group": "其他"
@@ -6201,14 +6262,14 @@
   "full_name": "lxgw/LxgwWenKai",
   "html_url": "https://github.com/lxgw/LxgwWenKai",
   "description": "An open-source Chinese font derived from Fontworks' Klee One. 一款开源中文字体，基于 FONTWORKS 出品字体 Klee One 衍生。  ",
-  "language": "Shell",
+  "language": "Python",
   "topics": [
    "cjk",
    "font",
    "typeface"
   ],
-  "stargazers_count": 27073,
-  "updated_at": "2026-11-16T09:14:07Z",
+  "stargazers_count": 27173,
+  "updated_at": "2026-11-23T09:29:39Z",
   "summary": "基于 Klee One 的开源中文字体霞鹜文楷。",
   "category": "字体",
   "group": "其他"
@@ -6238,8 +6299,8 @@
    "rust",
    "vaultwarden"
   ],
-  "stargazers_count": 70813,
-  "updated_at": "2026-11-16T09:36:58Z",
+  "stargazers_count": 71206,
+  "updated_at": "2026-11-23T09:47:58Z",
   "summary": "Rust 编写的轻量 Bitwarden 兼容密码管理服务器。",
   "category": "自托管服务",
   "group": "其他"
@@ -6269,8 +6330,8 @@
    "openllm",
    "vicuna"
   ],
-  "stargazers_count": 12603,
-  "updated_at": "2026-11-16T08:09:52Z",
+  "stargazers_count": 12612,
+  "updated_at": "2026-11-22T13:17:39Z",
   "summary": "将任意开源大模型自托管为 OpenAI 兼容 API 的 OpenLLM。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -6308,8 +6369,8 @@
    "torrent",
    "windows"
   ],
-  "stargazers_count": 58367,
-  "updated_at": "2026-11-16T09:18:09Z",
+  "stargazers_count": 58711,
+  "updated_at": "2026-11-23T09:13:47Z",
   "summary": "功能齐全的现代下载管理器 Motrix。",
   "category": "影音/下载/录屏",
   "group": "其他"
@@ -6329,7 +6390,7 @@
    "wails"
   ],
   "stargazers_count": 6503,
-  "updated_at": "2026-11-16T04:47:11Z",
+  "updated_at": "2026-11-22T10:51:13Z",
   "summary": "RWKV 模型管理与一键启动工具，提供 OpenAI 兼容接口。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -6348,8 +6409,8 @@
    "firefox-extension",
    "safari-extension"
   ],
-  "stargazers_count": 10775,
-  "updated_at": "2026-11-16T05:31:17Z",
+  "stargazers_count": 10785,
+  "updated_at": "2026-11-23T09:46:34Z",
   "summary": "将 ChatGPT 深度集成到浏览器中的扩展。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -6366,8 +6427,8 @@
    "vless",
    "vmess"
   ],
-  "stargazers_count": 8302,
-  "updated_at": "2026-11-16T01:33:47Z",
+  "stargazers_count": 8300,
+  "updated_at": "2026-11-23T04:48:51Z",
   "summary": "在 Doprax 上部署 V2Ray（VMess/VLess）的工具。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -6392,8 +6453,8 @@
    "llm",
    "nlp"
   ],
-  "stargazers_count": 5156,
-  "updated_at": "2026-11-11T20:53:11Z",
+  "stargazers_count": 5153,
+  "updated_at": "2026-11-21T00:20:03Z",
   "summary": "通过 Cookie 获取 Google Bard 回复的非官方 Python 包。",
   "category": "AI API代理/网关",
   "group": "AI"
@@ -6416,8 +6477,8 @@
    "warp",
    "wireguard"
   ],
-  "stargazers_count": 3918,
-  "updated_at": "2026-11-14T23:34:21Z",
+  "stargazers_count": 3915,
+  "updated_at": "2026-11-22T03:22:12Z",
   "summary": "Cloudflare WARP 一键安装脚本。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -6429,7 +6490,7 @@
   "language": "TypeScript",
   "topics": [],
   "stargazers_count": 497,
-  "updated_at": "2026-10-27T06:21:20Z",
+  "updated_at": "2026-11-20T02:21:00Z",
   "summary": "基于 Cloudflare Worker / Vercel Edge 的 OpenAI 代理。",
   "category": "AI API代理/网关",
   "group": "AI"
@@ -6452,8 +6513,8 @@
    "tun",
    "vpn"
   ],
-  "stargazers_count": 22926,
-  "updated_at": "2026-11-16T08:49:19Z",
+  "stargazers_count": 22981,
+  "updated_at": "2026-11-23T09:19:53Z",
   "summary": "强大、快速、抗审查的开源代理软件 Hysteria。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -6482,8 +6543,8 @@
    "voice-conversion",
    "voiceconversion"
   ],
-  "stargazers_count": 28033,
-  "updated_at": "2026-11-16T07:15:40Z",
+  "stargazers_count": 28025,
+  "updated_at": "2026-11-22T23:30:46Z",
   "summary": "SoftVC VITS 歌声转换模型 so-vits-svc。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -6504,8 +6565,8 @@
    "whisper",
    "whisper-cpp"
   ],
-  "stargazers_count": 4250,
-  "updated_at": "2026-11-09T08:16:32Z",
+  "stargazers_count": 4246,
+  "updated_at": "2026-11-22T21:26:20Z",
   "summary": "借助 AI 辅助技术面试的 macOS 应用。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -6524,8 +6585,8 @@
    "gpt-4",
    "streaming"
   ],
-  "stargazers_count": 1598,
-  "updated_at": "2026-11-10T19:07:32Z",
+  "stargazers_count": 1596,
+  "updated_at": "2026-11-23T09:40:24Z",
   "summary": "将 OpenAI 请求代理到 Azure OpenAI 服务的 Cloudflare Worker 脚本。",
   "category": "AI API代理/网关",
   "group": "AI"
@@ -6549,8 +6610,8 @@
    "ollama",
    "openai"
   ],
-  "stargazers_count": 42344,
-  "updated_at": "2026-11-16T09:15:06Z",
+  "stargazers_count": 42493,
+  "updated_at": "2026-11-23T09:45:03Z",
   "summary": "强大的跨平台 AI 桌面客户端 Chatbox。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -6570,8 +6631,8 @@
    "ide",
    "vscode"
   ],
-  "stargazers_count": 6049,
-  "updated_at": "2026-11-16T06:41:25Z",
+  "stargazers_count": 6047,
+  "updated_at": "2026-11-21T06:08:12Z",
   "summary": "开源的类 Cursor VS Code AI 编程 Agent，支持多家模型。",
   "category": "AI编程工具",
   "group": "AI"
@@ -6594,8 +6655,8 @@
   "description": "🔊 Text-Prompted Generative Audio Model",
   "language": "Jupyter Notebook",
   "topics": [],
-  "stargazers_count": 39372,
-  "updated_at": "2026-11-16T05:53:34Z",
+  "stargazers_count": 39387,
+  "updated_at": "2026-11-23T09:48:03Z",
   "summary": "Suno 开源的文本提示生成式音频模型 Bark。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -6606,8 +6667,8 @@
   "description": "Python - 100天从新手到大师",
   "language": "Jupyter Notebook",
   "topics": [],
-  "stargazers_count": 187856,
-  "updated_at": "2026-11-16T09:32:48Z",
+  "stargazers_count": 187988,
+  "updated_at": "2026-11-23T09:09:45Z",
   "summary": "骆昊的《Python 100 天从新手到大师》教程。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -6622,8 +6683,8 @@
    "law",
    "openai"
   ],
-  "stargazers_count": 4913,
-  "updated_at": "2026-11-16T01:08:35Z",
+  "stargazers_count": 4911,
+  "updated_at": "2026-11-23T08:41:49Z",
   "summary": "基于法律文件知识库的 AI 法律助手。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -6641,8 +6702,8 @@
    "polyglot",
    "tts"
   ],
-  "stargazers_count": 2590,
-  "updated_at": "2026-11-11T12:44:54Z",
+  "stargazers_count": 2588,
+  "updated_at": "2026-11-19T22:51:53Z",
   "summary": "跨平台 AI 语言口语练习应用。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -6657,8 +6718,8 @@
    "platform",
    "pytorch"
   ],
-  "stargazers_count": 25667,
-  "updated_at": "2026-11-16T09:47:31Z",
+  "stargazers_count": 25754,
+  "updated_at": "2026-11-23T08:30:55Z",
   "summary": "微软 JARVIS（HuggingGPT），用 LLM 连接机器学习社区模型完成任务。",
   "category": "AI智能体/Agent平台",
   "group": "AI"
@@ -6688,8 +6749,8 @@
    "windows",
    "youtube"
   ],
-  "stargazers_count": 63662,
-  "updated_at": "2026-11-16T09:41:38Z",
+  "stargazers_count": 63958,
+  "updated_at": "2026-11-23T09:43:54Z",
   "summary": "把任意网页打包成轻量快速的桌面应用 Pake。",
   "category": "桌面/移动/系统工具",
   "group": "其他"
@@ -6700,8 +6761,8 @@
   "description": "A graphical user interface for AutoGPT",
   "language": "JavaScript",
   "topics": [],
-  "stargazers_count": 1500,
-  "updated_at": "2026-11-05T03:15:36Z",
+  "stargazers_count": 1499,
+  "updated_at": "2026-11-17T16:50:44Z",
   "summary": "AutoGPT 的图形界面（已停更）。",
   "category": "AI智能体/Agent平台",
   "group": "AI"
@@ -6716,8 +6777,8 @@
    "langchain",
    "telegram-bot"
   ],
-  "stargazers_count": 1127,
-  "updated_at": "2026-11-02T15:05:20Z",
+  "stargazers_count": 1125,
+  "updated_at": "2026-11-21T00:15:01Z",
   "summary": "通过 Telegram 与语音和 ChatGPT 交互的机器人。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -6736,8 +6797,8 @@
    "webgpu",
    "webml"
   ],
-  "stargazers_count": 19382,
-  "updated_at": "2026-11-16T04:32:14Z",
+  "stargazers_count": 19398,
+  "updated_at": "2026-11-23T07:04:15Z",
   "summary": "高性能浏览器内大模型推理引擎 WebLLM。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -6749,7 +6810,7 @@
   "language": "Python",
   "topics": [],
   "stargazers_count": 22361,
-  "updated_at": "2026-11-16T01:51:01Z",
+  "updated_at": "2026-11-22T18:11:08Z",
   "summary": "任务驱动自主 Agent 的先驱项目 BabyAGI。",
   "category": "AI智能体/Agent平台",
   "group": "AI"
@@ -6776,8 +6837,8 @@
    "t3",
    "t3-stack"
   ],
-  "stargazers_count": 36268,
-  "updated_at": "2026-11-16T09:19:16Z",
+  "stargazers_count": 36269,
+  "updated_at": "2026-11-23T07:23:17Z",
   "summary": "在浏览器中组装、配置并部署自主 AI Agent 的 AgentGPT。",
   "category": "AI智能体/Agent平台",
   "group": "AI"
@@ -6800,8 +6861,8 @@
    "openai",
    "python"
   ],
-  "stargazers_count": 188050,
-  "updated_at": "2026-11-16T09:14:42Z",
+  "stargazers_count": 188150,
+  "updated_at": "2026-11-23T09:36:11Z",
   "summary": "面向所有人的自主 AI Agent 平台 AutoGPT，可构建并运行持续执行任务的 Agent。",
   "category": "AI智能体/Agent平台",
   "group": "AI"
@@ -6820,8 +6881,8 @@
    "translator",
    "translator-app"
   ],
-  "stargazers_count": 25060,
-  "updated_at": "2026-11-16T08:37:26Z",
+  "stargazers_count": 25071,
+  "updated_at": "2026-11-23T08:37:46Z",
   "summary": "基于 ChatGPT API 的划词翻译浏览器插件与跨平台桌面应用。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -6869,8 +6930,8 @@
    "upscaling",
    "web"
   ],
-  "stargazers_count": 165323,
-  "updated_at": "2026-11-16T09:33:53Z",
+  "stargazers_count": 165375,
+  "updated_at": "2026-11-23T09:35:24Z",
   "summary": "最流行的 Stable Diffusion Web 界面。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -6887,8 +6948,8 @@
    "chatgpt-api",
    "chatpdf"
   ],
-  "stargazers_count": 3329,
-  "updated_at": "2026-11-12T00:44:41Z",
+  "stargazers_count": 3327,
+  "updated_at": "2026-11-19T22:53:02Z",
   "summary": "支持多文件的文档问答机器人，基于 GPT 与 Embedding。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -6938,7 +6999,7 @@
    "swiftui"
   ],
   "stargazers_count": 7978,
-  "updated_at": "2026-11-15T21:56:45Z",
+  "updated_at": "2026-11-23T05:52:43Z",
   "summary": "在 Mac 上原生运行 Stable Diffusion 的应用。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -6965,8 +7026,8 @@
    "github-actions",
    "hugo"
   ],
-  "stargazers_count": 1578,
-  "updated_at": "2026-11-16T07:28:49Z",
+  "stargazers_count": 1575,
+  "updated_at": "2026-11-19T21:24:17Z",
   "summary": "快速安装 Hugo 并构建站点的 GitHub Action。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -6985,8 +7046,8 @@
    "translation",
    "translator"
   ],
-  "stargazers_count": 1738,
-  "updated_at": "2026-11-02T01:52:28Z",
+  "stargazers_count": 1736,
+  "updated_at": "2026-11-20T05:58:43Z",
   "summary": "使用 GPT 翻译电子书的工具，按喜欢的风格阅读外文书。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -7004,8 +7065,8 @@
    "language-learning",
    "speech"
   ],
-  "stargazers_count": 2743,
-  "updated_at": "2026-11-14T12:56:37Z",
+  "stargazers_count": 2739,
+  "updated_at": "2026-11-21T12:10:43Z",
   "summary": "支持语音对话的 ChatGPT 网页应用 SpeechGPT。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -7016,8 +7077,8 @@
   "description": "AI chat for any model.",
   "language": "TypeScript",
   "topics": [],
-  "stargazers_count": 33306,
-  "updated_at": "2026-11-16T05:03:16Z",
+  "stargazers_count": 33309,
+  "updated_at": "2026-11-23T05:22:22Z",
   "summary": "适用于任意模型的开源 AI 聊天界面 Chatbot UI。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -7044,8 +7105,8 @@
    "webview",
    "windows"
   ],
-  "stargazers_count": 54669,
-  "updated_at": "2026-11-16T09:30:32Z",
+  "stargazers_count": 54679,
+  "updated_at": "2026-11-23T09:40:46Z",
   "summary": "跨平台 ChatGPT 桌面应用（Mac、Windows、Linux）。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -7087,8 +7148,8 @@
    "vercel",
    "webui"
   ],
-  "stargazers_count": 88968,
-  "updated_at": "2026-11-16T04:37:10Z",
+  "stargazers_count": 88987,
+  "updated_at": "2026-11-23T09:29:03Z",
   "summary": "轻快的零配置 AI 聊天助手 NextChat，一键部署私人 ChatGPT 网页。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -7100,7 +7161,7 @@
   "language": "Dockerfile",
   "topics": [],
   "stargazers_count": 724,
-  "updated_at": "2026-11-14T23:35:41Z",
+  "updated_at": "2026-11-19T22:53:11Z",
   "summary": "Chat 酱独立部署版，Docker 方案自带代理。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -7133,7 +7194,7 @@
    "transformers"
   ],
   "stargazers_count": 18376,
-  "updated_at": "2026-11-16T07:26:31Z",
+  "updated_at": "2026-11-23T06:32:29Z",
   "summary": "面向 Agent、助手与企业搜索的私有 AI 平台 DocsGPT。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -7149,7 +7210,7 @@
    "proxy"
   ],
   "stargazers_count": 1607,
-  "updated_at": "2026-11-10T07:14:38Z",
+  "updated_at": "2026-11-20T02:21:04Z",
   "summary": "一行 Docker 命令部署的 OpenAI API 代理，支持 SSE 流式返回。",
   "category": "AI API代理/网关",
   "group": "AI"
@@ -7160,8 +7221,8 @@
   "description": null,
   "language": "TypeScript",
   "topics": [],
-  "stargazers_count": 1672,
-  "updated_at": "2026-11-04T16:56:08Z",
+  "stargazers_count": 1671,
+  "updated_at": "2026-11-22T23:28:44Z",
   "summary": "跨平台局域网文件与消息互传工具 Portal。",
   "category": "桌面/移动/系统工具",
   "group": "其他"
@@ -7183,8 +7244,8 @@
    "rag",
    "workflow"
   ],
-  "stargazers_count": 30042,
-  "updated_at": "2026-11-16T07:55:40Z",
+  "stargazers_count": 30090,
+  "updated_at": "2026-11-23T09:52:18Z",
   "summary": "基于大模型的知识库平台 FastGPT，提供开箱即用的数据处理与可视化工作流。",
   "category": "RAG/知识库/文档解析",
   "group": "AI"
@@ -7220,8 +7281,8 @@
    "openai",
    "sdk-go"
   ],
-  "stargazers_count": 355,
-  "updated_at": "2026-11-13T07:12:28Z",
+  "stargazers_count": 354,
+  "updated_at": "2026-11-19T22:51:34Z",
   "summary": "Go 语言的 OpenAI ChatGPT/GPT-4 SDK 客户端。",
   "category": "AI API代理/网关",
   "group": "AI"
@@ -7243,8 +7304,8 @@
    "open-source",
    "privacy"
   ],
-  "stargazers_count": 38498,
-  "updated_at": "2026-11-16T09:20:59Z",
+  "stargazers_count": 38749,
+  "updated_at": "2026-11-23T09:19:15Z",
   "summary": "全网广告与追踪拦截 DNS 服务器 AdGuard Home。",
   "category": "自托管服务",
   "group": "其他"
@@ -7260,8 +7321,8 @@
    "dolly",
    "gpt"
   ],
-  "stargazers_count": 10805,
-  "updated_at": "2026-11-14T15:27:02Z",
+  "stargazers_count": 10806,
+  "updated_at": "2026-11-20T02:41:38Z",
   "summary": "Databricks 训练的指令跟随大模型 Dolly。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -7276,8 +7337,8 @@
    "html",
    "php"
   ],
-  "stargazers_count": 3098,
-  "updated_at": "2026-11-16T01:10:22Z",
+  "stargazers_count": 3095,
+  "updated_at": "2026-11-19T22:49:56Z",
   "summary": "PHP 版 DeepSeek 问答与画图演示站源码。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -7289,7 +7350,7 @@
   "language": "Shell",
   "topics": [],
   "stargazers_count": 13083,
-  "updated_at": "2026-11-16T05:57:09Z",
+  "updated_at": "2026-11-20T13:48:17Z",
   "summary": "左耳朵耗子的科学上网指南。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -7314,8 +7375,8 @@
    "txt2img",
    "windows"
   ],
-  "stargazers_count": 29101,
-  "updated_at": "2026-11-16T09:19:20Z",
+  "stargazers_count": 29146,
+  "updated_at": "2026-11-23T09:45:27Z",
   "summary": "专业级 Stable Diffusion 创意引擎 InvokeAI。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -7359,8 +7420,8 @@
    "scraper",
    "slack-bot"
   ],
-  "stargazers_count": 4395,
-  "updated_at": "2026-11-15T14:44:33Z",
+  "stargazers_count": 4393,
+  "updated_at": "2026-11-20T05:33:52Z",
   "summary": "社区驱动的 AI 阅读机器人，可与网页、文档、视频对话。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -7395,8 +7456,8 @@
    "openai",
    "youtube"
   ],
-  "stargazers_count": 6276,
-  "updated_at": "2026-11-15T19:53:22Z",
+  "stargazers_count": 6286,
+  "updated_at": "2026-11-22T12:04:50Z",
   "summary": "一键 AI 总结 B 站、YouTube 音视频内容的 BibiGPT v1。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -7422,8 +7483,8 @@
    "chatgpt",
    "website"
   ],
-  "stargazers_count": 3114,
-  "updated_at": "2026-11-15T03:18:29Z",
+  "stargazers_count": 3111,
+  "updated_at": "2026-11-21T13:31:26Z",
   "summary": "基于 ChatGPT 3.5 API 的私有化 Web 程序。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -7462,8 +7523,8 @@
    "supabase",
    "typescript"
   ],
-  "stargazers_count": 7544,
-  "updated_at": "2026-11-12T12:33:24Z",
+  "stargazers_count": 7539,
+  "updated_at": "2026-11-23T09:48:00Z",
   "summary": "集云函数、云数据库、云存储于一体的开源云开发平台 laf。",
   "category": "后端/开发库/数据库",
   "group": "其他"
@@ -7478,8 +7539,8 @@
    "hugo-blog-theme",
    "hugo-theme"
   ],
-  "stargazers_count": 738,
-  "updated_at": "2026-09-29T06:57:50Z",
+  "stargazers_count": 739,
+  "updated_at": "2026-11-20T10:31:16Z",
   "summary": "功能丰富的 Hugo 博客主题 Zzo。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -7490,8 +7551,8 @@
   "description": null,
   "language": "Python",
   "topics": [],
-  "stargazers_count": 33892,
-  "updated_at": "2026-11-16T01:50:22Z",
+  "stargazers_count": 33883,
+  "updated_at": "2026-11-23T05:43:25Z",
   "summary": "连接 ChatGPT 与视觉基础模型的 TaskMatrix（Visual ChatGPT）。",
   "category": "AI智能体/Agent平台",
   "group": "AI"
@@ -7507,8 +7568,8 @@
    "chatgpt",
    "free"
   ],
-  "stargazers_count": 3318,
-  "updated_at": "2026-11-15T15:19:31Z",
+  "stargazers_count": 3319,
+  "updated_at": "2026-11-20T18:33:15Z",
   "summary": "免费访问 OpenAI ChatGPT API 的开源代理。",
   "category": "AI API代理/网关",
   "group": "AI"
@@ -7526,8 +7587,8 @@
    "gpt-3",
    "gpt-4"
   ],
-  "stargazers_count": 8370,
-  "updated_at": "2026-11-16T01:35:23Z",
+  "stargazers_count": 8374,
+  "updated_at": "2026-11-23T04:11:14Z",
   "summary": "精美的 ChatGPT 网页及桌面客户端 BetterChatGPT。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -7546,8 +7607,8 @@
    "productivity",
    "whiteboard"
   ],
-  "stargazers_count": 135770,
-  "updated_at": "2026-11-16T09:46:41Z",
+  "stargazers_count": 136161,
+  "updated_at": "2026-11-23T09:51:31Z",
   "summary": "手绘风格的虚拟白板 Excalidraw。",
   "category": "效率/笔记/写作",
   "group": "其他"
@@ -7563,8 +7624,8 @@
    "graphics",
    "javascript-applications"
   ],
-  "stargazers_count": 64020,
-  "updated_at": "2026-11-16T09:28:21Z",
+  "stargazers_count": 64111,
+  "updated_at": "2026-11-23T08:44:18Z",
   "summary": "draw.io 官方 Electron 桌面版绘图工具。",
   "category": "效率/笔记/写作",
   "group": "其他"
@@ -7596,7 +7657,7 @@
    "txt2img"
   ],
   "stargazers_count": 15881,
-  "updated_at": "2026-11-14T23:35:11Z",
+  "updated_at": "2026-11-23T08:21:57Z",
   "summary": "在 Colab 上运行的 Stable Diffusion WebUI。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -7616,8 +7677,8 @@
    "theme",
    "universal"
   ],
-  "stargazers_count": 928,
-  "updated_at": "2026-11-14T08:07:51Z",
+  "stargazers_count": 927,
+  "updated_at": "2026-11-19T20:01:54Z",
   "summary": "简洁优雅的 Hugo 通用主题 Universal。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -7633,8 +7694,8 @@
    "llms",
    "openai"
   ],
-  "stargazers_count": 18081,
-  "updated_at": "2026-11-15T01:42:30Z",
+  "stargazers_count": 18083,
+  "updated_at": "2026-11-23T05:33:22Z",
   "summary": "把你的 API 即时变成付费 MCP 服务的工具。",
   "category": "Agent技能/MCP",
   "group": "AI"
@@ -7688,8 +7749,8 @@
    "dujiaoka",
    "faka"
   ],
-  "stargazers_count": 12123,
-  "updated_at": "2026-11-15T03:18:31Z",
+  "stargazers_count": 12120,
+  "updated_at": "2026-11-23T05:51:39Z",
   "summary": "独角数卡，开源的站长自动化售货系统。",
   "category": "自托管服务",
   "group": "其他"
@@ -7718,8 +7779,8 @@
    "personal-agent",
    "skills"
   ],
-  "stargazers_count": 47947,
-  "updated_at": "2026-11-16T09:27:02Z",
+  "stargazers_count": 48046,
+  "updated_at": "2026-11-23T08:18:58Z",
   "summary": "开源个人 AI 助手与 Agent 框架，可接入微信、飞书等渠道并自主规划执行任务。",
   "category": "AI智能体/Agent平台",
   "group": "AI"
@@ -7727,7 +7788,7 @@
  {
   "full_name": "nextai-translator/bob-plugin-openai-translator",
   "html_url": "https://github.com/nextai-translator/bob-plugin-openai-translator",
-  "description": "基于 LLM 的文本翻译、文本润色、语法纠错 Bob 插件，让我们一起迎接不需要巴别塔的新时代！Licensed under CC BY-NC-SA 4.0",
+  "description": "使用 OpenAI、Claude、Gemini、MiniMax 或 OpenAI 兼容 API 翻译、润色和修正语法的 Bob 插件，让我们一起迎接不需要巴别塔的新时代！",
   "language": "TypeScript",
   "topics": [
    "bobplugin",
@@ -7736,8 +7797,8 @@
    "openai",
    "translator"
   ],
-  "stargazers_count": 5654,
-  "updated_at": "2026-11-16T03:12:37Z",
+  "stargazers_count": 5655,
+  "updated_at": "2026-11-22T10:02:10Z",
   "summary": "基于 LLM 的 Bob 翻译、润色与语法纠错插件。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -7748,8 +7809,8 @@
   "description": "用 Express 和  Vue3 搭建的 ChatGPT 演示网页",
   "language": "Vue",
   "topics": [],
-  "stargazers_count": 31317,
-  "updated_at": "2026-11-16T04:16:22Z",
+  "stargazers_count": 31304,
+  "updated_at": "2026-11-23T07:45:02Z",
   "summary": "基于 Express 和 Vue3 的 ChatGPT 网页。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -7782,7 +7843,7 @@
    "telegram"
   ],
   "stargazers_count": 5555,
-  "updated_at": "2026-11-16T00:40:51Z",
+  "updated_at": "2026-11-21T07:04:06Z",
   "summary": "基于 Python 的 ChatGPT 与 Claude Telegram 机器人。",
   "category": "AI聊天客户端",
   "group": "AI"
@@ -7862,8 +7923,8 @@
    "website-builder",
    "website-template"
   ],
-  "stargazers_count": 9797,
-  "updated_at": "2026-11-15T20:30:16Z",
+  "stargazers_count": 9800,
+  "updated_at": "2026-11-22T18:12:06Z",
   "summary": "描述需求即可由 AI 构建 Hugo 站点的 HugoBlox 建站套件。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -7900,8 +7961,8 @@
    "prediction",
    "time-series"
   ],
-  "stargazers_count": 2060,
-  "updated_at": "2026-11-13T03:26:45Z",
+  "stargazers_count": 2059,
+  "updated_at": "2026-11-20T09:05:41Z",
   "summary": "Kubernetes 集群的云资源分析与成本优化 FinOps 平台 Crane。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -7917,8 +7978,8 @@
    "hugo-theme",
    "search"
   ],
-  "stargazers_count": 340,
-  "updated_at": "2026-09-01T16:41:26Z",
+  "stargazers_count": 339,
+  "updated_at": "2026-11-16T17:21:24Z",
   "summary": "面向文档站点的 Hugo 主题 Compose。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -7941,8 +8002,8 @@
   "description": "k8s 业务工具集",
   "language": "Go",
   "topics": [],
-  "stargazers_count": 108,
-  "updated_at": "2026-08-27T10:36:43Z",
+  "stargazers_count": 107,
+  "updated_at": "2026-11-19T14:54:03Z",
   "summary": "面向 Kubernetes 业务层的工具集 k8z。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -7958,8 +8019,8 @@
    "diagram-as-code",
    "graphviz"
   ],
-  "stargazers_count": 42814,
-  "updated_at": "2026-11-16T04:09:24Z",
+  "stargazers_count": 42828,
+  "updated_at": "2026-11-23T08:58:11Z",
   "summary": "以代码绘制云系统架构图的 Diagrams。",
   "category": "开发者小工具",
   "group": "其他"
@@ -7979,8 +8040,8 @@
    "photos",
    "pytorch"
   ],
-  "stargazers_count": 15692,
-  "updated_at": "2026-11-14T23:25:41Z",
+  "stargazers_count": 15687,
+  "updated_at": "2026-11-22T21:26:07Z",
   "summary": "微软的老照片修复模型（CVPR 2020）。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -8003,8 +8064,8 @@
    "search",
    "sorting"
   ],
-  "stargazers_count": 18262,
-  "updated_at": "2026-11-15T22:22:56Z",
+  "stargazers_count": 18269,
+  "updated_at": "2026-11-23T08:07:50Z",
   "summary": "用 Go 实现的算法与数据结构合集。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -8030,8 +8091,8 @@
    "sorting-algorithms",
    "sorts"
   ],
-  "stargazers_count": 226162,
-  "updated_at": "2026-11-16T09:20:20Z",
+  "stargazers_count": 226407,
+  "updated_at": "2026-11-23T09:50:56Z",
   "summary": "用 Python 实现的各类算法合集。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -8049,8 +8110,8 @@
    "solidjs",
    "webdav"
   ],
-  "stargazers_count": 50464,
-  "updated_at": "2026-11-16T09:34:21Z",
+  "stargazers_count": 50480,
+  "updated_at": "2026-11-23T09:51:26Z",
   "summary": "支持多种存储的文件列表与 WebDAV 程序 AList。",
   "category": "自托管服务",
   "group": "其他"
@@ -8079,8 +8140,8 @@
    "skills-sh",
    "skillsmp"
   ],
-  "stargazers_count": 17080,
-  "updated_at": "2026-11-16T03:44:41Z",
+  "stargazers_count": 17087,
+  "updated_at": "2026-11-23T09:47:17Z",
   "summary": "为 Kubernetes 多云、数据中心与边缘管理定制的容器平台 KubeSphere。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -8112,8 +8173,8 @@
    "vue-admin",
    "vue3"
   ],
-  "stargazers_count": 25136,
-  "updated_at": "2026-11-16T09:21:27Z",
+  "stargazers_count": 25164,
+  "updated_at": "2026-11-23T08:49:44Z",
   "summary": "基于 Vite+Vue3+Gin 的全栈开发基础平台，内置 AI 辅助、权限管理与代码生成。",
   "category": "后端/开发库/数据库",
   "group": "其他"
@@ -8139,8 +8200,8 @@
    "v2fly",
    "v2ray"
   ],
-  "stargazers_count": 16864,
-  "updated_at": "2026-11-16T00:33:52Z",
+  "stargazers_count": 16861,
+  "updated_at": "2026-11-21T10:10:17Z",
   "summary": "跨平台 V2Ray 客户端 Qv2ray，支持多种协议。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -8151,8 +8212,8 @@
   "description": "Cookiecutter template for a Python package.",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 4605,
-  "updated_at": "2026-11-11T19:15:56Z",
+  "stargazers_count": 4604,
+  "updated_at": "2026-11-22T12:36:01Z",
   "summary": "用于创建 Python 包的 Cookiecutter 模板。",
   "category": "后端/开发库/数据库",
   "group": "其他"
@@ -8181,8 +8242,8 @@
    "python",
    "wagtail"
   ],
-  "stargazers_count": 20725,
-  "updated_at": "2026-11-16T07:40:13Z",
+  "stargazers_count": 20826,
+  "updated_at": "2026-11-23T09:09:42Z",
   "summary": "注重灵活性与用户体验的 Django CMS Wagtail。",
   "category": "后端/开发库/数据库",
   "group": "其他"
@@ -8202,8 +8263,8 @@
    "ng-zorro-antd",
    "vercel"
   ],
-  "stargazers_count": 3334,
-  "updated_at": "2026-11-16T07:46:09Z",
+  "stargazers_count": 3335,
+  "updated_at": "2026-11-20T05:52:30Z",
   "summary": "纯静态、支持 SEO 与在线编辑的导航网站。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -8262,8 +8323,8 @@
    "web-clipper",
    "webdav"
   ],
-  "stargazers_count": 57200,
-  "updated_at": "2026-11-16T09:27:11Z",
+  "stargazers_count": 57321,
+  "updated_at": "2026-11-23T09:35:56Z",
   "summary": "注重隐私、支持同步的开源笔记应用 Joplin。",
   "category": "效率/笔记/写作",
   "group": "其他"
@@ -8296,8 +8357,8 @@
    "prometheus",
    "python"
   ],
-  "stargazers_count": 1431,
-  "updated_at": "2026-11-09T08:24:12Z",
+  "stargazers_count": 1430,
+  "updated_at": "2026-11-19T20:40:35Z",
   "summary": "关注容器、Kubernetes、DevOps 等技术的个人博客源码。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -8330,8 +8391,8 @@
    "wechat-official-account",
    "writer"
   ],
-  "stargazers_count": 6638,
-  "updated_at": "2026-11-16T09:28:27Z",
+  "stargazers_count": 6670,
+  "updated_at": "2026-11-23T06:14:33Z",
   "summary": "一键同步文章到知乎、掘金、CSDN 等多个内容平台的浏览器插件。",
   "category": "社交媒体/爬虫采集",
   "group": "其他"
@@ -8363,8 +8424,8 @@
    "storage",
    "storage-cluster"
   ],
-  "stargazers_count": 13708,
-  "updated_at": "2026-11-16T08:29:46Z",
+  "stargazers_count": 13715,
+  "updated_at": "2026-11-22T15:45:22Z",
   "summary": "Kubernetes 存储编排系统 Rook。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -8388,8 +8449,8 @@
    "typewriter-mode",
    "windows"
   ],
-  "stargazers_count": 64039,
-  "updated_at": "2026-11-16T09:34:11Z",
+  "stargazers_count": 64293,
+  "updated_at": "2026-11-23T09:28:13Z",
   "summary": "简洁优雅的跨平台 Markdown 编辑器 MarkText。",
   "category": "效率/笔记/写作",
   "group": "其他"
@@ -8407,7 +8468,7 @@
    "personal-site"
   ],
   "stargazers_count": 652,
-  "updated_at": "2026-11-15T12:02:47Z",
+  "updated_at": "2026-11-21T00:07:05Z",
   "summary": "基于 VMware Clarity 的 Hugo 主题。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -8428,8 +8489,8 @@
    "kubeasz",
    "kubernetes"
   ],
-  "stargazers_count": 11453,
-  "updated_at": "2026-11-16T03:57:07Z",
+  "stargazers_count": 11457,
+  "updated_at": "2026-11-23T07:44:39Z",
   "summary": "使用 Ansible 快速部署高可用 K8S 集群，不受国内网络限制。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -8464,8 +8525,8 @@
    "go",
    "kubernetes"
   ],
-  "stargazers_count": 129118,
-  "updated_at": "2026-11-16T09:49:12Z",
+  "stargazers_count": 129385,
+  "updated_at": "2026-11-23T08:41:57Z",
   "summary": "生产级容器调度与管理系统 Kubernetes。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -8483,8 +8544,8 @@
    "markdown",
    "mindoc"
   ],
-  "stargazers_count": 3509,
-  "updated_at": "2026-11-14T12:51:59Z",
+  "stargazers_count": 3508,
+  "updated_at": "2026-11-19T20:50:37Z",
   "summary": "基于 Beego 的在线文档管理系统，类似 GitBook。",
   "category": "自托管服务",
   "group": "其他"
@@ -8495,8 +8556,8 @@
   "description": null,
   "language": null,
   "topics": [],
-  "stargazers_count": 44443,
-  "updated_at": "2026-11-16T09:16:20Z",
+  "stargazers_count": 44541,
+  "updated_at": "2026-11-23T08:28:39Z",
   "summary": "Windows 与 Office KMS 激活工具。",
   "category": "桌面/移动/系统工具",
   "group": "其他"
@@ -8550,8 +8611,8 @@
    "website-stats",
    "website-tracking"
   ],
-  "stargazers_count": 29860,
-  "updated_at": "2026-11-16T09:38:11Z",
+  "stargazers_count": 29915,
+  "updated_at": "2026-11-23T02:25:56Z",
   "summary": "开源、隐私优先、无 Cookie 的轻量网站分析工具 Plausible。",
   "category": "自托管服务",
   "group": "其他"
@@ -8563,7 +8624,7 @@
   "language": "TypeScript",
   "topics": [],
   "stargazers_count": 1326,
-  "updated_at": "2026-11-14T21:54:06Z",
+  "updated_at": "2026-11-21T12:55:29Z",
   "summary": "寻找与构建开源替代品的导航站。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -8580,8 +8641,8 @@
    "web-analytics",
    "website-traffic"
   ],
-  "stargazers_count": 2695,
-  "updated_at": "2026-11-15T23:07:30Z",
+  "stargazers_count": 2693,
+  "updated_at": "2026-11-23T04:49:07Z",
   "summary": "开源网站分析工具 Open Web Analytics。",
   "category": "自托管服务",
   "group": "其他"
@@ -8613,8 +8674,8 @@
    "kubernetes",
    "service-mesh"
   ],
-  "stargazers_count": 11649,
-  "updated_at": "2026-11-16T02:50:43Z",
+  "stargazers_count": 11652,
+  "updated_at": "2026-11-23T07:20:32Z",
   "summary": "Kubernetes 架构与生态中文手册，从云原生到 AI 原生基础设施。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -8635,8 +8696,8 @@
    "harbor",
    "kubernetes"
   ],
-  "stargazers_count": 7517,
-  "updated_at": "2026-11-13T07:55:37Z",
+  "stargazers_count": 7514,
+  "updated_at": "2026-11-19T20:25:07Z",
   "summary": "一步步二进制部署 Kubernetes 集群的教程。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -8667,7 +8728,7 @@
    "prometheus"
   ],
   "stargazers_count": 6582,
-  "updated_at": "2026-11-13T15:50:31Z",
+  "updated_at": "2026-11-22T15:13:35Z",
   "summary": "使用 Prometheus、Grafana 等监控 Docker 主机与容器的方案。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -8675,32 +8736,32 @@
  {
   "full_name": "netdata/netdata",
   "html_url": "https://github.com/netdata/netdata",
-  "description": "The fastest path to AI-powered full stack observability, even for lean teams.",
+  "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
   "language": "Go",
   "topics": [
    "ai",
-   "alerting",
-   "cncf",
+   "anomaly-detection",
+   "dashboard",
    "data-visualization",
    "database",
    "devops",
    "docker",
    "grafana",
-   "influxdb",
    "kubernetes",
    "linux",
-   "machine-learning",
    "mcp",
-   "mongodb",
    "monitoring",
    "mysql",
    "netdata",
    "observability",
+   "opentelemetry",
    "postgresql",
-   "prometheus"
+   "prometheus",
+   "self-hosted",
+   "sysadmin"
   ],
-  "stargazers_count": 81431,
-  "updated_at": "2026-11-16T06:55:08Z",
+  "stargazers_count": 81603,
+  "updated_at": "2026-11-23T09:32:19Z",
   "summary": "AI 驱动的全栈实时可观测性监控工具 Netdata。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -8711,8 +8772,8 @@
   "description": "The monitoring system, develop their own powerful and flexible configuration",
   "language": "JavaScript",
   "topics": [],
-  "stargazers_count": 1334,
-  "updated_at": "2026-11-07T04:18:11Z",
+  "stargazers_count": 1333,
+  "updated_at": "2026-11-20T15:41:27Z",
   "summary": "配置灵活的自研监控系统阿修罗监控。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -8723,8 +8784,8 @@
   "description": "python+Django+Vue数据库监控平台 Oracle/MySQL/Redis/Linux基础+性能监控",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 400,
-  "updated_at": "2026-11-10T06:56:48Z",
+  "stargazers_count": 399,
+  "updated_at": "2026-11-19T21:40:18Z",
   "summary": "基于 Python+Django+Vue 的 Oracle/MySQL/Redis 数据库监控平台。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -8744,8 +8805,8 @@
    "picx",
    "staticaly"
   ],
-  "stargazers_count": 5099,
-  "updated_at": "2026-11-16T01:33:07Z",
+  "stargazers_count": 5096,
+  "updated_at": "2026-11-22T09:29:34Z",
   "summary": "免费安全的一站式在线图片处理与 GitHub 图床平台 PicX。",
   "category": "开发者小工具",
   "group": "其他"
@@ -8778,8 +8839,8 @@
    "kubernetes",
    "kubernetes-kuboard"
   ],
-  "stargazers_count": 25279,
-  "updated_at": "2026-11-16T09:07:30Z",
+  "stargazers_count": 25281,
+  "updated_at": "2026-11-23T07:30:29Z",
   "summary": "Kuboard v4 官方文档，基于 Kubernetes 的多集群容器管理平台。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -8790,8 +8851,8 @@
   "description": "这个仓库保管从（数据科学学习手札69）开始的所有代码、数据等相关附件内容",
   "language": "Jupyter Notebook",
   "topics": [],
-  "stargazers_count": 1385,
-  "updated_at": "2026-11-15T00:21:38Z",
+  "stargazers_count": 1384,
+  "updated_at": "2026-11-19T21:31:30Z",
   "summary": "数据科学学习手札系列文章的代码与数据。",
   "category": "数据分析/金融量化",
   "group": "其他"
@@ -8814,8 +8875,8 @@
    "nogan-training",
    "portraits"
   ],
-  "stargazers_count": 3632,
-  "updated_at": "2026-11-14T13:26:59Z",
+  "stargazers_count": 3633,
+  "updated_at": "2026-11-22T13:32:52Z",
   "summary": "基于深度学习生成线条艺术肖像的 ArtLine。",
   "category": "AI内容生成应用",
   "group": "AI"
@@ -8834,8 +8895,8 @@
    "toutiao-miniprogram",
    "wechat-mini-program"
   ],
-  "stargazers_count": 4544,
-  "updated_at": "2026-11-10T09:27:06Z",
+  "stargazers_count": 4542,
+  "updated_at": "2026-11-20T09:07:14Z",
   "summary": "使用真正的 React 构建跨平台小程序的框架 Remax。",
   "category": "前端/UI组件/框架",
   "group": "其他"
@@ -8852,7 +8913,7 @@
    "wechat"
   ],
   "stargazers_count": 4681,
-  "updated_at": "2026-11-16T03:44:23Z",
+  "updated_at": "2026-11-22T21:26:00Z",
   "summary": "支持主题设计的 Markdown 编辑器，适合公众号排版。",
   "category": "效率/笔记/写作",
   "group": "其他"
@@ -8867,8 +8928,8 @@
    "twilio-api",
    "twiml"
   ],
-  "stargazers_count": 2087,
-  "updated_at": "2026-11-12T17:04:05Z",
+  "stargazers_count": 2088,
+  "updated_at": "2026-11-22T02:01:48Z",
   "summary": "Twilio API 的 Python SDK。",
   "category": "后端/开发库/数据库",
   "group": "其他"
@@ -8883,8 +8944,8 @@
    "video",
    "webrtc"
   ],
-  "stargazers_count": 575,
-  "updated_at": "2026-11-10T08:30:54Z",
+  "stargazers_count": 574,
+  "updated_at": "2026-11-19T19:47:29Z",
   "summary": "Twilio 可编程视频 JavaScript SDK。",
   "category": "后端/开发库/数据库",
   "group": "其他"
@@ -8918,8 +8979,8 @@
    "ui",
    "ui-components"
   ],
-  "stargazers_count": 50991,
-  "updated_at": "2026-11-14T20:44:12Z",
+  "stargazers_count": 50994,
+  "updated_at": "2026-11-22T22:31:54Z",
   "summary": "基于自然语言原则设计的 UI 组件框架 Semantic UI。",
   "category": "前端/UI组件/框架",
   "group": "其他"
@@ -8941,8 +9002,8 @@
    "semantic",
    "ui"
   ],
-  "stargazers_count": 3770,
-  "updated_at": "2026-11-11T22:23:10Z",
+  "stargazers_count": 3772,
+  "updated_at": "2026-11-19T20:58:28Z",
   "summary": "Semantic UI 的官方社区分支 Fomantic UI。",
   "category": "前端/UI组件/框架",
   "group": "其他"
@@ -8977,8 +9038,8 @@
   "description": "结巴中文分词",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 35232,
-  "updated_at": "2026-11-16T03:53:13Z",
+  "stargazers_count": 35251,
+  "updated_at": "2026-11-23T08:44:23Z",
   "summary": "最好的 Python 中文分词组件结巴分词。",
   "category": "后端/开发库/数据库",
   "group": "其他"
@@ -9024,8 +9085,8 @@
    "remote-devtools",
    "vscode"
   ],
-  "stargazers_count": 13796,
-  "updated_at": "2026-11-16T08:59:52Z",
+  "stargazers_count": 13800,
+  "updated_at": "2026-11-23T09:29:27Z",
   "summary": "按需云开发环境平台 Gitpod（现更名 Ona）。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -9053,8 +9114,8 @@
    "fast-and-safe",
    "simple"
   ],
-  "stargazers_count": 2223,
-  "updated_at": "2026-11-16T08:56:28Z",
+  "stargazers_count": 2221,
+  "updated_at": "2026-11-19T20:34:44Z",
   "summary": "快速简洁的无后端评论系统 Valine。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -9071,8 +9132,8 @@
    "trojan-go",
    "trojan-web"
   ],
-  "stargazers_count": 5627,
-  "updated_at": "2026-11-15T16:06:56Z",
+  "stargazers_count": 5622,
+  "updated_at": "2026-11-23T07:59:28Z",
   "summary": "Trojan 多用户管理部署程序，支持 Web 管理。",
   "category": "网络代理/科学上网",
   "group": "其他"
@@ -9086,8 +9147,8 @@
    "cloudflare-worker",
    "office-365"
   ],
-  "stargazers_count": 497,
-  "updated_at": "2026-11-14T16:35:33Z",
+  "stargazers_count": 498,
+  "updated_at": "2026-11-22T11:13:16Z",
   "summary": "用 Cloudflare Worker 自助创建 Office 账号。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -9098,8 +9159,8 @@
   "description": "Some random scripts",
   "language": "JavaScript",
   "topics": [],
-  "stargazers_count": 645,
-  "updated_at": "2026-11-14T16:42:18Z",
+  "stargazers_count": 644,
+  "updated_at": "2026-11-19T21:32:58Z",
   "summary": "零散实用脚本集合。",
   "category": "开发者小工具",
   "group": "其他"
@@ -9113,8 +9174,8 @@
    "google-drive",
    "unlimited"
   ],
-  "stargazers_count": 4372,
-  "updated_at": "2026-11-12T20:37:07Z",
+  "stargazers_count": 4371,
+  "updated_at": "2026-11-20T08:14:05Z",
   "summary": "将文件切分为 base64 存入 Google Docs 以获得无限云盘空间。",
   "category": "开发者小工具",
   "group": "其他"
@@ -9130,8 +9191,8 @@
    "spa",
    "vue"
   ],
-  "stargazers_count": 1871,
-  "updated_at": "2026-11-16T09:42:01Z",
+  "stargazers_count": 1870,
+  "updated_at": "2026-11-20T13:43:10Z",
   "summary": "基于 Vue、运行于 Cloudflare Workers 的 Google Drive 目录索引。",
   "category": "Cloudflare/Serverless应用",
   "group": "其他"
@@ -9148,8 +9209,8 @@
    "react",
    "tool"
   ],
-  "stargazers_count": 382,
-  "updated_at": "2026-11-11T03:10:01Z",
+  "stargazers_count": 381,
+  "updated_at": "2026-11-19T21:42:34Z",
   "summary": "纯前端浏览器端图片压缩工具。",
   "category": "开发者小工具",
   "group": "其他"
@@ -9209,8 +9270,8 @@
    "npm-cdn",
    "traffic"
   ],
-  "stargazers_count": 6424,
-  "updated_at": "2026-11-15T09:48:09Z",
+  "stargazers_count": 6430,
+  "updated_at": "2026-11-23T07:48:25Z",
   "summary": "免费、快速、可靠的开源 CDN jsDelivr。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -9231,8 +9292,8 @@
    "maupassant",
    "theme"
   ],
-  "stargazers_count": 796,
-  "updated_at": "2026-11-05T00:44:44Z",
+  "stargazers_count": 795,
+  "updated_at": "2026-11-20T10:30:31Z",
   "summary": "移植到 Hugo 的 Maupassant 简洁主题。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -9271,7 +9332,7 @@
    "tengine"
   ],
   "stargazers_count": 2739,
-  "updated_at": "2026-11-14T01:19:29Z",
+  "updated_at": "2026-11-23T05:28:52Z",
   "summary": "CentOS/Debian/Ubuntu 上的 LNMP/LAMP 一键安装脚本。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -9297,8 +9358,8 @@
    "theme",
    "wordpress"
   ],
-  "stargazers_count": 3826,
-  "updated_at": "2026-11-14T13:41:48Z",
+  "stargazers_count": 3827,
+  "updated_at": "2026-11-23T07:29:46Z",
   "summary": "樱花庄的白猫 WordPress 博客主题 Sakura。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -9318,7 +9379,7 @@
  {
   "full_name": "goharbor/harbor",
   "html_url": "https://github.com/goharbor/harbor",
-  "description": "An open source trusted cloud native registry project that stores, signs, and scans content.",
+  "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
   "language": "Go",
   "topics": [
    "cloud-native",
@@ -9334,8 +9395,8 @@
    "kubernetes",
    "registry"
   ],
-  "stargazers_count": 29737,
-  "updated_at": "2026-11-16T03:40:37Z",
+  "stargazers_count": 29793,
+  "updated_at": "2026-11-23T05:57:18Z",
   "summary": "开源可信的云原生镜像仓库 Harbor。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -9371,8 +9432,8 @@
    "z-blog",
    "zblog"
   ],
-  "stargazers_count": 878,
-  "updated_at": "2026-11-10T13:08:40Z",
+  "stargazers_count": 877,
+  "updated_at": "2026-11-19T19:20:33Z",
   "summary": "开源建站程序 Z-BlogPHP。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -9419,8 +9480,8 @@
    "theme",
    "wordpress"
   ],
-  "stargazers_count": 3319,
-  "updated_at": "2026-11-15T07:42:28Z",
+  "stargazers_count": 3317,
+  "updated_at": "2026-11-21T14:35:40Z",
   "summary": "专注阅读体验的 WordPress 主题 Kratos。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -9451,8 +9512,8 @@
    "django-blog",
    "python"
   ],
-  "stargazers_count": 7428,
-  "updated_at": "2026-11-13T06:39:22Z",
+  "stargazers_count": 7426,
+  "updated_at": "2026-11-20T07:43:17Z",
   "summary": "基于 Django 的功能强大的博客系统。",
   "category": "建站模板/博客主题",
   "group": "其他"
@@ -9488,7 +9549,7 @@
    "rails"
   ],
   "stargazers_count": 3861,
-  "updated_at": "2026-11-15T12:12:58Z",
+  "updated_at": "2026-11-20T01:51:15Z",
   "summary": "基于 Rails 的开源论坛社区系统 Homeland。",
   "category": "自托管服务",
   "group": "其他"
@@ -9507,8 +9568,8 @@
    "keras",
    "tensorflow"
   ],
-  "stargazers_count": 5140,
-  "updated_at": "2026-11-16T09:22:40Z",
+  "stargazers_count": 5142,
+  "updated_at": "2026-11-22T17:47:40Z",
   "summary": "用 Keras 模型将手绘网页草图生成 HTML 代码。",
   "category": "大模型训练/推理/评测",
   "group": "AI"
@@ -9525,8 +9586,8 @@
    "weapp",
    "wxmp"
   ],
-  "stargazers_count": 20209,
-  "updated_at": "2026-11-14T13:48:12Z",
+  "stargazers_count": 20208,
+  "updated_at": "2026-11-23T08:14:39Z",
   "summary": "美团开源的基于 Vue.js 的小程序开发框架 mpvue。",
   "category": "前端/UI组件/框架",
   "group": "其他"
@@ -9537,8 +9598,8 @@
   "description": "A linux system information web dashboard using psutils and flask",
   "language": "Python",
   "topics": [],
-  "stargazers_count": 2405,
-  "updated_at": "2026-11-11T10:42:36Z",
+  "stargazers_count": 2404,
+  "updated_at": "2026-11-19T19:09:55Z",
   "summary": "基于 psutil 与 Flask 的 Linux 系统信息 Web 仪表盘。",
   "category": "DevOps/云原生/运维",
   "group": "其他"
@@ -9596,8 +9657,8 @@
    "django",
    "django-admin"
   ],
-  "stargazers_count": 2401,
-  "updated_at": "2026-11-12T12:48:22Z",
+  "stargazers_count": 2403,
+  "updated_at": "2026-11-21T22:39:23Z",
   "summary": "Django 后台的现代化主题 Django Suit。",
   "category": "前端/UI组件/框架",
   "group": "其他"
@@ -9612,8 +9673,8 @@
    "stock",
    "stock-analysis"
   ],
-  "stargazers_count": 1058,
-  "updated_at": "2026-11-05T22:12:20Z",
+  "stargazers_count": 1063,
+  "updated_at": "2026-11-22T08:31:59Z",
   "summary": "面向命令行用户的 A 股辅助分析工具。",
   "category": "数据分析/金融量化",
   "group": "其他"
@@ -9636,8 +9697,8 @@
   "description": "quantitative trading with Javascript, Python, C++, PineScript, Blockly, MyLanguage(麦语言)",
   "language": null,
   "topics": [],
-  "stargazers_count": 6055,
-  "updated_at": "2026-11-15T01:52:08Z",
+  "stargazers_count": 6060,
+  "updated_at": "2026-11-21T16:43:36Z",
   "summary": "FMZ 量化平台的多语言交易策略合集。",
   "category": "数据分析/金融量化",
   "group": "其他"
@@ -9684,8 +9745,8 @@
   "description": "基于 Python3.5 和 Django 1.10 的 Django Blog 项目。",
   "language": "CSS",
   "topics": [],
-  "stargazers_count": 2354,
-  "updated_at": "2026-11-14T23:52:01Z",
+  "stargazers_count": 2353,
+  "updated_at": "2026-11-19T19:59:57Z",
   "summary": "基于 Python3 与 Django 的博客开发教程项目。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -9744,7 +9805,7 @@
    "neo"
   ],
   "stargazers_count": 3539,
-  "updated_at": "2026-11-15T03:28:29Z",
+  "updated_at": "2026-11-20T08:51:59Z",
   "summary": "NEO 智能经济区块链的 C# 实现。",
   "category": "其他",
   "group": "其他"
@@ -9771,8 +9832,8 @@
    "reagent",
    "wallet"
   ],
-  "stargazers_count": 4024,
-  "updated_at": "2026-11-15T17:17:17Z",
+  "stargazers_count": 4022,
+  "updated_at": "2026-11-19T19:54:02Z",
   "summary": "面向以太坊的开源移动客户端 Status（已归档）。",
   "category": "其他",
   "group": "其他"
@@ -9790,8 +9851,8 @@
    "wysiwyg",
    "wysiwyg-editor"
   ],
-  "stargazers_count": 18348,
-  "updated_at": "2026-11-16T09:43:17Z",
+  "stargazers_count": 18347,
+  "updated_at": "2026-11-22T13:53:42Z",
   "summary": "开源 Web 富文本编辑器 wangEditor。",
   "category": "前端/UI组件/框架",
   "group": "其他"
@@ -9811,8 +9872,8 @@
    "ui-components",
    "youzan"
   ],
-  "stargazers_count": 2250,
-  "updated_at": "2026-10-26T14:58:32Z",
+  "stargazers_count": 2249,
+  "updated_at": "2026-11-19T20:20:05Z",
   "summary": "有赞出品的 React UI 组件库 Zent。",
   "category": "前端/UI组件/框架",
   "group": "其他"
@@ -9861,8 +9922,8 @@
    "redis",
    "spider"
   ],
-  "stargazers_count": 23791,
-  "updated_at": "2026-11-16T09:33:44Z",
+  "stargazers_count": 23801,
+  "updated_at": "2026-11-23T09:43:53Z",
   "summary": "爬虫代理 IP 池 ProxyPool。",
   "category": "社交媒体/爬虫采集",
   "group": "其他"
@@ -9897,8 +9958,8 @@
   "description": "A music social networking project written in Ruby on Rails and Semantic-UI",
   "language": "HTML",
   "topics": [],
-  "stargazers_count": 455,
-  "updated_at": "2026-11-14T23:07:31Z",
+  "stargazers_count": 454,
+  "updated_at": "2026-11-19T19:26:17Z",
   "summary": "基于 Rails 与 Semantic UI 的音乐社交项目。",
   "category": "其他",
   "group": "其他"
@@ -9974,8 +10035,8 @@
    "pandas",
    "python"
   ],
-  "stargazers_count": 50536,
-  "updated_at": "2026-11-16T05:48:02Z",
+  "stargazers_count": 50607,
+  "updated_at": "2026-11-23T08:05:26Z",
   "summary": "灵活强大的 Python 数据分析库 pandas。",
   "category": "数据分析/金融量化",
   "group": "其他"
@@ -9993,8 +10054,8 @@
    "python-libraries",
    "python-tools"
   ],
-  "stargazers_count": 335104,
-  "updated_at": "2026-11-16T09:47:43Z",
+  "stargazers_count": 336566,
+  "updated_at": "2026-11-23T09:40:14Z",
   "summary": "Python 优秀资源权威大全 Awesome Python。",
   "category": "学习资源/教程",
   "group": "其他"
@@ -10026,8 +10087,8 @@
    "xlsx",
    "xml"
   ],
-  "stargazers_count": 36341,
-  "updated_at": "2026-11-16T07:02:37Z",
+  "stargazers_count": 36337,
+  "updated_at": "2026-11-23T08:56:31Z",
   "summary": "电子表格数据处理工具包 SheetJS。",
   "category": "后端/开发库/数据库",
   "group": "其他"
@@ -10055,8 +10116,8 @@
    "python",
    "webp"
   ],
-  "stargazers_count": 391,
-  "updated_at": "2026-11-10T06:59:24Z",
+  "stargazers_count": 390,
+  "updated_at": "2026-11-19T19:20:28Z",
   "summary": "纯 Python 实现的 Exif 读写库 Piexif。",
   "category": "后端/开发库/数据库",
   "group": "其他"
@@ -10083,8 +10144,8 @@
    "react",
    "teachers"
   ],
-  "stargazers_count": 459190,
-  "updated_at": "2026-11-16T09:44:36Z",
+  "stargazers_count": 459519,
+  "updated_at": "2026-11-23T09:45:07Z",
   "summary": "freeCodeCamp 开源代码与免费编程课程。",
   "category": "学习资源/教程",
   "group": "其他"
