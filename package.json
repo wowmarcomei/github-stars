@@ -1,0 +1,23 @@
+{
+  "name": "github-stars",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "build": "esbuild src/index.ts --bundle --format=esm --platform=neutral --target=es2022 --loader:.html=text --outfile=dist/worker.js",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test scripts/catalog.test.mjs",
+    "sync": "python3 scripts/sync.py",
+    "sync:check": "python3 scripts/sync.py --check"
+  },
+  "dependencies": {
+    "hono": "^4.6.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241001.0",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.0",
+    "wrangler": "4.86.0"
+  }
+}

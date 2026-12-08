@@ -1,0 +1,15 @@
+name = "github-stars"
+main = "src/index.ts"
+compatibility_date = "2026-05-01"
+workers_dev = true
+
+# HTML pages are bundled into the Worker as text modules.
+# data/stars.json is imported from src/index.ts and ships inside the Worker (no D1).
+rules = [{ type = "Text", globs = ["**/*.html"], fallthrough = true }]
+
+# No custom domain yet. Production is the workers.dev URL printed by `wrangler deploy`
+# (https://github-stars.<account-subdomain>.workers.dev).
+# Later, uncomment to bind github.laomei.app:
+# routes = [{ pattern = "github.laomei.app", custom_domain = true }]
+
+# Actions / wrangler use CLOUDFLARE_ACCOUNT_ID=74dbc459453e572d9c39fe5e679d78c3.
