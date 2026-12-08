@@ -38,11 +38,17 @@ test('catalog keeps the starred repos and Chinese summaries', () => {
   }
 });
 
-test('worker config serves github.laomei.app and bundles the catalog', () => {
+test('worker config uses workers.dev and bundles the catalog', () => {
   const toml = read('wrangler.toml');
+  const active = toml.split('\n').filter((line) => {
+    const t = line.trim();
+    return t && !t.startsWith('#');
+  }).join('\n');
   assert.match(toml, /name = "github-stars"/);
-  assert.match(toml, /github\.laomei\.app/);
-  assert.doesNotMatch(toml, /lmbiji/);
+  assert.match(active, /workers_dev = true/);
+  assert.doesNotMatch(active, /routes\s*=/);
+  assert.doesNotMatch(active, /custom_domain/);
+  assert.doesNotMatch(active, /lmbiji/);
   assert.doesNotMatch(toml, /d1_databases/);
   const src = read('src/index.ts');
   assert.match(src, /data\/stars\.json/);

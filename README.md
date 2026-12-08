@@ -1,8 +1,8 @@
 # ⭐ GitHub 星标 · Cloudflare Workers 版
 
-把 wowmarcomei 的 GitHub 星标整理成一个公开目录：每条仓库保留中文精读摘要，按 AI（9 个子类）和开发者生态分类浏览。线上地址：<https://github.laomei.app/>
+把 wowmarcomei 的 GitHub 星标整理成一个公开目录：每条仓库保留中文精读摘要，按 AI（9 个子类）和开发者生态分类浏览。
 
-Worker 名称是 `github-stars`。自定义域名只绑定 **github.laomei.app**（区域 `laomei.app`），不要再把 `github.lmbiji.com` 配到这个 Worker 上。
+当前生产入口是 Cloudflare 自带的 workers.dev 域名：`https://github-stars.<子域>.workers.dev`。`<子域>` 是账号 `74dbc459453e572d9c39fe5e679d78c3` 的 workers.dev 子域，以 `wrangler deploy` 打印出来的地址为准，本仓库不写死。自定义域名 `github.laomei.app` 以后再加（在 `wrangler.toml` 里取消对应注释）。不要把 `github.lmbiji.com` 配到这个 Worker 上。
 
 ![公开目录](screenshots/public.png)
 
@@ -33,8 +33,8 @@ scripts/fetch.py       sync.py --check 的兼容入口（只打印差异）
 scripts/merge.py       用 data/sum/*.txt 回写摘要和分类
 scripts/dl.py          下载 README 到 readme/（已 gitignore）
 scripts/dig.py         从 README 摘一句，方便写摘要
-scripts/catalog.test.mjs  校验条数、摘要、域名配置
-wrangler.toml          Worker 名称、workers.dev、github.laomei.app
+scripts/catalog.test.mjs  校验条数、摘要、以及未绑定自定义域名
+wrangler.toml          Worker 名称、workers_dev = true（暂无 routes）
 .github/workflows/deploy.yml  推到 main 或手动触发时部署
 ```
 
@@ -55,11 +55,10 @@ npm run dev       # http://127.0.0.1:8787
 npm install
 npx wrangler login                       # 或设置 CLOUDFLARE_API_TOKEN
 # 账号：74dbc459453e572d9c39fe5e679d78c3
-# 区域 laomei.app 必须在这个账号下，wrangler 才会绑定自定义域名
-npm run deploy                           # 部署，域名 github.laomei.app 来自 wrangler.toml
+npm run deploy                           # 只发布 workers.dev，不登记自定义域名
 ```
 
-没有 D1，也没有 Worker Secret。第一次部署时，wrangler 会在 `laomei.app` 上登记 `github.laomei.app`。如果这个主机名已经指到别处，先在 Cloudflare DNS 里确认可以交给这个 Worker。
+部署结束时 wrangler 会打印 `https://github-stars.<子域>.workers.dev`，那就是当前线上地址。没有 D1，也没有 Worker Secret。`wrangler.toml` 里没有生效的 `routes`，所以这次不会绑定 `github.laomei.app`。以后要绑时，取消该文件里那行 `routes` 的注释，并确认区域 `laomei.app` 在同一个账号上。
 
 本地冒烟（先 `npm run dev`）：
 
@@ -81,8 +80,8 @@ curl -fsS http://127.0.0.1:8787/ | grep -q "GitHub 星标"
 
 部署步骤：
 
-1. 自定义域名 `github.laomei.app` 和 `workers_dev = true` 都来自 `wrangler.toml`；
-2. 冒烟检查：请求 `https://github.laomei.app/api/stars`，确认 `total` 至少 500，并且首页 HTML 含有「GitHub 星标」。
+1. `workers_dev = true` 来自 `wrangler.toml`，没有自定义域名路由；
+2. 冒烟检查打的是本次部署输出的 `https://github-stars.<子域>.workers.dev`：`/api/stars` 的 `total` 至少 500，首页 HTML 含有「GitHub 星标」。
 
 ### 需要的仓库 Secret
 
@@ -100,13 +99,10 @@ curl -fsS http://127.0.0.1:8787/ | grep -q "GitHub 星标"
    |---|---|---|
    | Account | Workers Scripts | Edit |
    | Account | Account Settings | Read |
-   | Zone | Workers Routes | Edit |
-   | Zone | DNS | Edit（绑定 `github.laomei.app` 时需要） |
-   | Zone | Zone | Read |
 
-3. 资源范围：
-   - **Account Resources** 选择 Include → 账号 `74dbc459453e572d9c39fe5e679d78c3`；
-   - **Zone Resources** 选择 Include → Specific zone → `laomei.app`。
+   现在只发 workers.dev，不需要 Zone 权限。以后绑定 `github.laomei.app` 时再加：Zone / Workers Routes / Edit、Zone / DNS / Edit、Zone / Zone / Read，区域选 `laomei.app`。
+
+3. 资源范围：**Account Resources** 选择 Include → 账号 `74dbc459453e572d9c39fe5e679d78c3`。
 4. 创建令牌后只显示一次。打开本仓库 → **Settings → Secrets and variables → Actions → New repository secret**，名称 `CLOUDFLARE_API_TOKEN`，值粘贴令牌。再添加 `CLOUDFLARE_ACCOUNT_ID` = `74dbc459453e572d9c39fe5e679d78c3`。
 5. 合并到 `main` 后会自动部署；也可以在 **Actions → Deploy to Cloudflare → Run workflow** 手动跑一次。
 
@@ -139,7 +135,7 @@ npm run typecheck
 npm run build
 ```
 
-`scripts/catalog.test.mjs` 检查：仓库数不少于 520、每条都有中文摘要和分类、AI 分组和子类一致、`wrangler.toml` 只声明 `github.laomei.app`、公开页有筛选和命令面板、没有登录入口。
+`scripts/catalog.test.mjs` 检查：仓库数不少于 520、每条都有中文摘要和分类、AI 分组和子类一致、`wrangler.toml` 打开了 `workers_dev` 且没有生效的自定义域名路由、公开页有筛选和命令面板、没有登录入口。
 
 ## 安全说明
 

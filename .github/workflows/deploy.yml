@@ -64,8 +64,9 @@ jobs:
           fi
 
       # wrangler deploy keeps nothing secret-specific here (this Worker has no secrets).
-      # The github.laomei.app custom domain comes from wrangler.toml.
+      # workers_dev is on; wrangler.toml has no custom-domain route.
       - name: Deploy Worker
+        id: deploy
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -74,11 +75,17 @@ jobs:
           command: deploy
 
       - name: Smoke check
+        env:
+          DEPLOY_URL: ${{ steps.deploy.outputs.deployment-url }}
         run: |
+          url="${DEPLOY_URL%/}"
+          echo "workers.dev: $url"
+          test -n "$url"
+          echo "$url" | grep -Eq '^https://github-stars\.[^/]+\.workers\.dev$'
           for i in 1 2 3 4 5; do
-            n=$(curl -fsS https://github.laomei.app/api/stars | python3 -c "import json,sys;print(json.load(sys.stdin)['total'])") && break
+            n=$(curl -fsS "$url/api/stars" | python3 -c "import json,sys;print(json.load(sys.stdin)['total'])") && break
             sleep 5
           done
           echo "public repos: $n"
           test "${n:-0}" -ge 500
-          curl -fsS https://github.laomei.app/ | grep -q "GitHub 星标"
+          curl -fsS "$url/" | grep -q "GitHub 星标"
