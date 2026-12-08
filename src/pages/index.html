@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>老梅的 GitHub 星标</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⭐</text></svg>">
+<script>try{var t=localStorage.th;if(!t&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{--bg:#f5f6fa;--card:#fff;--fg:#14171a;--mut:#6b7280;--bd:#e5e7eb;--ac:#1d9bf0;--acs:#e8f5fe;--chip:#f0f2f5}
+[data-theme=dark]{--bg:#0d1117;--card:#161b22;--fg:#e6edf3;--mut:#8b949e;--bd:#2b313a;--acs:#13304a;--chip:#21262d;color-scheme:dark}
+[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.6 -apple-system,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--fg)}
+button,input,select{font:inherit;color:var(--fg)}
+a{color:var(--ac)}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+.topin{display:flex;align-items:center;gap:12px;padding:10px 20px;max-width:1440px;margin:auto}
+.logo{font-weight:700;font-size:18px;white-space:nowrap;color:var(--fg);text-decoration:none}
+.logo span.t{color:var(--ac)}
+.search{flex:1;position:relative;max-width:640px}
+.search input{width:100%;padding:11px 72px 11px 40px;border-radius:12px;border:1.5px solid var(--bd);background:var(--card);font-size:15px;outline:none}
+.search input:focus{border-color:var(--ac);box-shadow:0 0 0 3px var(--acs)}
+.search::before{content:"🔍";position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:14px;opacity:.6}
+.kbd{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:1px solid var(--bd);background:var(--chip);color:var(--mut);border-radius:8px;padding:2px 8px;font-size:12px;cursor:pointer}
+.ib{border:1px solid var(--bd);background:var(--card);border-radius:10px;padding:9px 12px;cursor:pointer;color:var(--fg);text-decoration:none;white-space:nowrap}
+#menu{display:none}
+.stats{color:var(--mut);font-size:13px;white-space:nowrap}
+.layout{display:grid;grid-template-columns:260px 1fr;gap:24px;max-width:1440px;margin:auto;padding:20px}
+.layout main{min-width:0}
+aside{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 92px);overflow:auto;padding-right:4px}
+.sec{margin-bottom:20px}
+.sec h3{font-size:12px;color:var(--mut);font-weight:600;letter-spacing:.05em;margin:0 0 8px 10px}
+.cat{display:flex;align-items:center;gap:10px;width:100%;border:0;background:none;padding:8px 10px;border-radius:10px;cursor:pointer;text-align:left;font-size:14px;border-left:3px solid transparent;color:var(--fg)}
+.cat:hover{background:var(--chip)}
+.cat.on{background:var(--acs);color:var(--ac);font-weight:600;border-left-color:var(--ac)}
+.cat .ic{width:22px;text-align:center;flex:none}
+.cat .lab{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cat .c{margin-left:auto;font-size:12px;color:var(--mut);background:var(--chip);border-radius:999px;padding:0 8px;font-weight:500}
+.cat.on .c{background:var(--ac);color:#fff}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%}
+#langs{max-height:240px;overflow:auto}
+.ov{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.kpi{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:8px 14px;font-size:13px;color:var(--mut)}
+.kpi b{color:var(--fg);font-size:17px;margin-right:4px}
+.rbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.rc{font-size:15px}
+.rc b{font-size:20px;color:var(--ac)}
+.af{display:flex;gap:6px;flex-wrap:wrap;flex:1}
+.af span{background:var(--acs);color:var(--ac);border-radius:999px;padding:3px 6px 3px 12px;font-size:13px;display:inline-flex;align-items:center;gap:4px}
+.af span button{border:0;background:none;color:inherit;cursor:pointer;font-size:14px;padding:0 4px}
+.clr{border:0;background:none;color:#e5484d;cursor:pointer;font-size:13px}
+.tools{display:flex;gap:8px;margin-left:auto;align-items:center}
+.sort{border:1px solid var(--bd);background:var(--card);border-radius:10px;padding:7px 10px}
+.seg{display:flex;border:1px solid var(--bd);border-radius:10px;overflow:hidden;background:var(--card)}
+.seg button{border:0;background:none;padding:7px 12px;cursor:pointer;color:var(--mut)}
+.seg button.on{background:var(--ac);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{min-width:0;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:14px;transition:box-shadow .15s,border-color .15s}
+.card:hover{box-shadow:0 8px 24px rgba(0,0,0,.08);border-color:color-mix(in srgb,var(--ac) 40%,var(--bd))}
+.hd{display:flex;gap:10px;align-items:center}
+.av{width:38px;height:38px;border-radius:50%;flex:none;position:relative;overflow:hidden;display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:var(--chip)}
+.nm{font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nm a{color:var(--fg);text-decoration:none}
+.nm a:hover{color:var(--ac)}
+.mut{color:var(--mut);font-size:12px}
+.tx{margin:10px 0 6px;font-size:14px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.desc{color:var(--mut);font-size:13px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tps{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{background:var(--chip);border-radius:6px;padding:1px 7px;cursor:pointer;font-size:12px;color:var(--fg)}
+.tag:hover{color:var(--ac)}
+.ft{display:flex;gap:10px;font-size:12px;color:var(--mut);align-items:center;flex-wrap:wrap;margin-top:10px}
+.ft a{margin-left:auto;text-decoration:none;font-weight:500}
+mark{background:#ffe58a;color:#000;border-radius:3px}
+.empty{text-align:center;padding:60px 16px;color:var(--mut)}
+.more{text-align:center;padding:10px 0 8px}
+.foot{text-align:center;color:var(--mut);font-size:12px;padding:8px 0 28px}
+.grid.list{grid-template-columns:1fr}
+.grid.list .card{display:grid;grid-template-columns:minmax(180px,260px) 1fr;column-gap:16px;align-items:center}
+.grid.list .hd{grid-row:1 / span 2}
+.grid.list .tx{grid-column:2;margin:0;-webkit-line-clamp:2}
+.grid.list .desc{display:none}
+.grid.list .tps{grid-column:2}
+.grid.list .ft{grid-column:1 / -1;margin-top:4px}
+.pal{position:fixed;inset:0;z-index:80;display:none;align-items:flex-start;justify-content:center;padding:12vh 16px 16px;background:rgba(0,0,0,.45)}
+.pal.show{display:flex}
+.pbox{width:min(640px,100%);background:var(--card);border:1px solid var(--bd);border-radius:16px;box-shadow:0 24px 80px rgba(0,0,0,.28);overflow:hidden}
+.pin{display:flex;align-items:center;gap:10px;padding:0 14px;border-bottom:1px solid var(--bd)}
+.pin input{flex:1;height:52px;border:0;outline:none;background:transparent;font-size:16px}
+.pres{position:relative;max-height:min(420px,54vh);overflow:auto;padding:8px}
+.pi{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:10px;cursor:pointer}
+.pi.on{background:var(--acs)}
+.pi .t{flex:1;min-width:0}
+.pi .t b{display:block;font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pi .t .mut{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pg{font-size:12px;color:var(--mut);padding:8px 10px 4px;font-weight:600}
+.pfoot{display:flex;gap:14px;flex-wrap:wrap;padding:8px 14px;border-top:1px solid var(--bd);color:var(--mut);font-size:12px}
+.scrim{display:none}
+@media(max-width:900px){
+  .layout{grid-template-columns:1fr;padding:14px}
+  #menu{display:inline-block}
+  .stats,.kbd,.logo{display:none}
+  aside{position:fixed;top:0;left:0;bottom:0;width:290px;max-height:none;background:var(--bg);z-index:40;padding:16px;transform:translateX(-100%);transition:.25s;visibility:hidden}
+  body.open aside{transform:none;visibility:visible;box-shadow:0 0 40px rgba(0,0,0,.25)}
+  body.open .scrim{display:block;position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:30}
+  .ov{flex-wrap:nowrap;overflow-x:auto;gap:8px;margin-bottom:10px}
+  .kpi{white-space:nowrap;padding:6px 10px}
+  .kpi b{font-size:15px}
+  .tools{margin-left:0}
+  .topin{padding:10px 14px}
+  .grid.list .card{grid-template-columns:1fr}
+  .grid.list .hd,.grid.list .tx,.grid.list .tps,.grid.list .ft{grid-column:1;grid-row:auto}
+  .grid.list .tx{margin-top:8px}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="topin">
+  <button class="ib" id="menu" type="button" aria-label="筛选">☰ 筛选</button>
+  <a class="logo" href="/">⭐ <span class="t">老梅的</span> <span class="full">GitHub 星标</span></a>
+  <div class="search"><input id="q" placeholder="搜索仓库名、中文摘要、描述、话题、语言…" autocomplete="off"><button type="button" class="kbd" id="openPal" title="命令面板">⌘K</button></div>
+  <span class="stats" id="stats"></span>
+  <a class="ib" href="https://github.com/wowmarcomei?tab=stars" target="_blank" rel="noopener">GitHub</a>
+  <button class="ib" id="th" type="button" title="切换深色/浅色">🌓</button>
+</div></div>
+<div class="scrim" id="scrim"></div>
+<div class="layout">
+<aside id="side">
+  <div class="sec"><h3>分类</h3><div id="cats"></div></div>
+  <div class="sec"><h3>AI 子类</h3><div id="subs"></div></div>
+  <div class="sec"><h3>语言</h3><div id="langs"></div></div>
+</aside>
+<main>
+  <div class="ov" id="ov"></div>
+  <div class="rbar">
+    <div class="rc">找到 <b id="n">0</b> 个</div>
+    <div class="af" id="af"></div>
+    <div class="tools">
+      <select class="sort" id="s" aria-label="排序">
+        <option value="stars">星标最多</option>
+        <option value="updated">最近更新</option>
+        <option value="name">名称</option>
+      </select>
+      <div class="seg" id="seg">
+        <button type="button" data-view="grid" class="on">卡片</button>
+        <button type="button" data-view="list">列表</button>
+      </div>
+    </div>
+  </div>
+  <div class="grid" id="g"></div>
+  <div class="more"><button class="ib" id="m" type="button">加载更多</button></div>
+  <div class="foot">公开目录 · 数据来自 GitHub Stars · 无需登录</div>
+</main>
+</div>
+<div class="pal" id="pal">
+  <div class="pbox">
+    <div class="pin"><span>🔍</span><input id="pq" placeholder="跳转到仓库或分类…" autocomplete="off"><button class="ib" id="pclose" type="button">关闭</button></div>
+    <div class="pres" id="pres"></div>
+    <div class="pfoot"><span>↑↓ 选择</span><span>↵ 打开</span><span>⌘↵ 按该仓库筛选</span><span>esc 关闭</span></div>
+  </div>
+</div>
+<script>
+const AI_SUBS=["AI内容生成应用","AI聊天客户端","AI智能体/Agent平台","RAG/知识库/文档解析","Agent技能/MCP","AI编程工具","AI API代理/网关","大模型训练/推理/评测","提示词/AI资源合集"];
+const ICONS={"AI内容生成应用":"✨","AI聊天客户端":"💬","AI智能体/Agent平台":"🤖","RAG/知识库/文档解析":"📚","Agent技能/MCP":"🧩","AI编程工具":"⌨️","AI API代理/网关":"🔌","大模型训练/推理/评测":"🧪","提示词/AI资源合集":"📝","建站模板/博客主题":"🌐","学习资源/教程":"🎓","DevOps/云原生/运维":"☁️","网络代理/科学上网":"🛡️","前端/UI组件/框架":"🎨","影音/下载/录屏":"🎬","效率/笔记/写作":"📒","自托管服务":"🏠","Cloudflare/Serverless应用":"⚡","桌面/移动/系统工具":"🖥️","后端/开发库/数据库":"🗄️","开发者小工具":"🔧","数据分析/金融量化":"📈","社交媒体/爬虫采集":"🕷️","字体":"🔤","其他":"📦"};
+const LC={JavaScript:"#f1e05a",TypeScript:"#3178c6",Python:"#3572A5",Go:"#00ADD8",Rust:"#dea584",Java:"#b07219",HTML:"#e34c26",CSS:"#563d7c",Vue:"#41b883",Shell:"#89e051",Swift:"#F05138",Kotlin:"#A97BFF","C++":"#f34b7d",C:"#555555","C#":"#178600",PHP:"#4F5D95",Ruby:"#701516",Dart:"#00B4AB",Svelte:"#ff3e00",Zig:"#ec915c",Lua:"#000080",MDX:"#fcb32c"};
+const F={cat:"all",lang:null,q:""};
+let D=[],M,lim=60,view=localStorage.gsView||"grid";
+let PI=[],sel=0;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const icon=c=>ICONS[c]||"📦";
+const fmt=v=>v>=10000?((v/10000)>=10?(v/10000).toFixed(0):(v/10000).toFixed(1).replace(/\.0$/,""))+"万":Number(v||0).toLocaleString("zh-CN");
+function rel(iso){const s=(Date.now()-Date.parse(iso))/864e5;if(!Number.isFinite(s)||s<0)return (iso||"").slice(0,10);if(s<1)return"今天";if(s<30)return Math.floor(s)+" 天前";if(s<365)return Math.floor(s/30)+" 个月前";return Math.floor(s/365)+" 年前"}
+function hue(s){let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))%360;return h}
+const root=document.documentElement;
+root.dataset.theme=localStorage.th||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+$("#th").onclick=()=>{root.dataset.theme=localStorage.th=root.dataset.theme==="dark"?"light":"dark"};
+$("#menu").onclick=()=>document.body.classList.add("open");
+$("#scrim").onclick=()=>document.body.classList.remove("open");
+function qwords(){return F.q.toLowerCase().split(/\s+/).filter(Boolean)}
+function hit(x,words){return !words.length||words.every(w=>x._s.includes(w))}
+function base(skip){const words=qwords();return D.filter(x=>{
+  if(skip!=="cat"&&F.cat!=="all"&&(F.cat==="ai"?x.group!=="AI":x.category!==F.cat))return false;
+  if(skip!=="lang"&&F.lang&&(x.language||"其他")!==F.lang)return false;
+  return hit(x,words);
+})}
+function set(k,v){F[k]=v;lim=60;if(innerWidth<=900&&k!=="q")document.body.classList.remove("open");render();if(k!=="q")scrollTo({top:0})}
+function side(){
+  const L=base("cat"),cc={};L.forEach(x=>cc[x.category]=(cc[x.category]||0)+1);
+  const ai=L.filter(x=>x.group==="AI").length;
+  const rows=[["all","🗂️","全部",L.length],["ai","✦","AI 全部",ai],...M.others.map(c=>[c,icon(c),c,cc[c]||0])];
+  $("#cats").innerHTML=rows.map(c=>`<button type="button" class="cat ${F.cat===c[0]?"on":""}" data-k="${esc(c[0])}"><span class="ic">${c[1]}</span><span class="lab">${esc(c[2])}</span><span class="c">${c[3]}</span></button>`).join("");
+  $("#subs").innerHTML=AI_SUBS.filter(c=>M.cc[c]).map(c=>`<button type="button" class="cat ${F.cat===c?"on":""}" data-k="${esc(c)}"><span class="ic">${icon(c)}</span><span class="lab">${esc(c)}</span><span class="c">${cc[c]||0}</span></button>`).join("");
+  const langs=base("lang"),lc={};langs.forEach(x=>{const l=x.language||"其他";lc[l]=(lc[l]||0)+1});
+  $("#langs").innerHTML=M.langs.map(([l])=>`<button type="button" class="cat ${F.lang===l?"on":""}" data-l="${esc(l)}"><span class="ic"><i class="dot" style="background:${LC[l]||"#8b949e"}"></i></span><span class="lab">${esc(l)}</span><span class="c">${lc[l]||0}</span></button>`).join("");
+  document.querySelectorAll("#cats .cat,#subs .cat").forEach(e=>e.onclick=()=>set("cat",e.dataset.k));
+  document.querySelectorAll("#langs .cat").forEach(e=>e.onclick=()=>set("lang",F.lang===e.dataset.l?null:e.dataset.l));
+}
+function hl(t,q){let raw=esc(t);const words=[...new Set(String(q||"").trim().split(/\s+/).filter(w=>w.length>=2))];if(!words.length)return raw;const re=new RegExp(words.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|"),"gi");return raw.replace(re,m=>`<mark>${m}</mark>`)}
+function sortList(L){const s=$("#s").value,copy=L.slice();
+  if(s==="stars")copy.sort((a,b)=>b.stargazers_count-a.stargazers_count||a.full_name.localeCompare(b.full_name));
+  else if(s==="updated")copy.sort((a,b)=>(b.updated_at||"").localeCompare(a.updated_at||"")||a.full_name.localeCompare(b.full_name));
+  else copy.sort((a,b)=>a.full_name.localeCompare(b.full_name));
+  return copy}
+function av(x){const h=hue(x.owner),ini=(x.owner.replace(/[^a-z0-9]/gi,"").slice(0,2).toUpperCase()||"★");
+  return `<div class="av" style="background:linear-gradient(135deg,hsl(${h} 70% 48%),hsl(${(h+40)%360} 70% 36%))">${esc(ini)}<img alt="" loading="lazy" src="https://github.com/${encodeURIComponent(x.owner)}.png?size=80" onerror="this.remove()"></div>`}
+function card(x){const topics=(x.topics||[]).slice(0,5).map(t=>`<span class="tag tp" data-t="${esc(t)}">#${esc(t)}</span>`).join("");
+  return `<article class="card"><div class="hd">${av(x)}<div style="min-width:0"><div class="nm"><a href="${esc(x.html_url)}" target="_blank" rel="noopener">${hl(x.repo,F.q)}</a></div><div class="mut">${hl(x.owner,F.q)}${x.language?" · "+esc(x.language):""}</div></div></div>
+<div class="tx">${hl(x.summary,F.q)}</div>${x.description?`<div class="desc">${hl(x.description,F.q)}</div>`:""}${topics?`<div class="tps">${topics}</div>`:""}
+<div class="ft"><span class="tag" data-k="${esc(x.category)}">${icon(x.category)} ${esc(x.category)}</span><span>★ ${fmt(x.stargazers_count)}</span><span title="${esc((x.updated_at||"").slice(0,10))}">${rel(x.updated_at)}</span><a href="${esc(x.html_url)}" target="_blank" rel="noopener">GitHub ↗</a></div></article>`}
+function clearAll(){Object.assign(F,{cat:"all",lang:null,q:""});$("#q").value="";lim=60;render()}
+function chips(){const list=[];if(F.cat==="ai")list.push(["cat","✦ AI 全部"]);else if(F.cat!=="all")list.push(["cat",icon(F.cat)+" "+F.cat]);if(F.lang)list.push(["lang",F.lang]);if(F.q)list.push(["q","“"+F.q+"”"]);
+  $("#af").innerHTML=list.map(c=>`<span>${esc(c[1])}<button type="button" data-x="${c[0]}" title="移除">×</button></span>`).join("")+(list.length?'<button type="button" class="clr" id="clr">清除全部筛选</button>':"");
+  document.querySelectorAll("#af span button").forEach(b=>b.onclick=()=>{const x=b.dataset.x;if(x==="q")$("#q").value="";set(x,x==="cat"?"all":x==="q"?"":null)});
+  const clr=$("#clr");if(clr)clr.onclick=clearAll}
+function render(){side();const L=sortList(base());$("#n").textContent=String(L.length);chips();
+  $("#g").classList.toggle("list",view==="list");
+  document.querySelectorAll("#seg button").forEach(b=>b.classList.toggle("on",b.dataset.view===view));
+  const slice=L.slice(0,lim);
+  $("#g").innerHTML=slice.length?slice.map(card).join(""):'<div class="empty">没有符合条件的仓库，试试<button type="button" class="clr" id="clr2">清除筛选</button></div>';
+  const clr2=$("#clr2");if(clr2)clr2.onclick=clearAll;
+  $("#m").style.display=L.length>lim?"":"none";
+  document.querySelectorAll("#g .tag[data-k]").forEach(e=>e.onclick=()=>set("cat",e.dataset.k));
+  document.querySelectorAll("#g .tp").forEach(e=>e.onclick=()=>{F.q=e.dataset.t;$("#q").value=F.q;lim=60;render()});
+}
+function overview(){const top=[...D].sort((a,b)=>b.stargazers_count-a.stargazers_count)[0];
+  $("#stats").textContent=`共 ${D.length} 个 · ${M.cats} 类`;
+  $("#ov").innerHTML=`<div class="kpi"><b>${D.length}</b>个仓库</div><div class="kpi"><b>${M.cats}</b>个分类</div><div class="kpi"><b>${M.langs.length}</b>种语言</div><div class="kpi"><b>${M.ai}</b>个 AI</div><div class="kpi">累计 <b>${fmt(M.stars)}</b> Star</div><div class="kpi">最多星 <b style="font-size:14px">${esc(top.repo)}</b></div>`;
+  $("#openPal").textContent=/Mac|iPhone|iPad/.test(navigator.platform)?"⌘K":"Ctrl K"}
+async function boot(){$("#g").innerHTML='<div class="empty">加载中…</div>';
+  try{const j=await(await fetch("/api/stars")).json();if(!j.repos)throw new Error("bad");
+    D=j.repos.map(r=>{const [owner,...rest]=r.full_name.split("/");return {...r,owner,repo:rest.join("/"),topics:r.topics||[],_s:[r.full_name,r.description||"",r.summary||"",(r.topics||[]).join(" "),r.category,r.language||"",r.group].join(" ").toLowerCase()}})}
+  catch{$("#g").innerHTML='<div class="empty">目录加载失败，请刷新重试</div>';return}
+  const cc={};let stars=0,ai=0;const lang={};
+  D.forEach(x=>{cc[x.category]=(cc[x.category]||0)+1;stars+=x.stargazers_count||0;if(x.group==="AI")ai++;const l=x.language||"其他";lang[l]=(lang[l]||0)+1});
+  M={cc,ai,stars,cats:Object.keys(cc).length,others:Object.keys(cc).filter(c=>!AI_SUBS.includes(c)).sort((a,b)=>(a==="其他")-(b==="其他")||cc[b]-cc[a]),langs:Object.entries(lang).sort((a,b)=>b[1]-a[1])};
+  overview();render()}
+let qt;$("#q").oninput=e=>{clearTimeout(qt);qt=setTimeout(()=>{F.q=e.target.value.trim();lim=60;render()},150)};
+$("#s").onchange=render;$("#m").onclick=()=>{lim+=60;render()};
+$("#seg").onclick=e=>{const b=e.target.closest("button");if(!b)return;view=b.dataset.view;localStorage.gsView=view;render()};
+function palOpen(){if(!M)return;$("#pal").classList.add("show");$("#pq").value=$("#q").value;sel=0;palRender();setTimeout(()=>$("#pq").focus(),20)}
+function palClose(){$("#pal").classList.remove("show");if(document.activeElement&&document.activeElement.id==="pq")document.activeElement.blur()}
+function palRender(){const raw=$("#pq").value.trim(),q=raw.toLowerCase(),words=q.split(/\s+/).filter(Boolean);
+  const cats=[["all","全部仓库"],["ai","AI 全部"],...AI_SUBS.filter(c=>M.cc[c]).map(c=>[c,c]),...M.others.map(c=>[c,c])].filter(([,n])=>!q||n.toLowerCase().includes(q)).slice(0,q?6:5);
+  let reps=D.filter(r=>hit(r,words));
+  reps=(q?reps:[...reps].sort((a,b)=>b.stargazers_count-a.stargazers_count)).slice(0,q?12:6);
+  if(q)reps.sort((a,b)=>(b.full_name.toLowerCase().includes(q)-a.full_name.toLowerCase().includes(q))||b.stargazers_count-a.stargazers_count);
+  PI=[];let h="";
+  if(q){PI.push({t:"q",q:raw});h+=`<div class="pi" data-i="0"><div class="t"><b>筛选目录：${esc(raw)}</b><span class="mut">按这个词过滤列表</span></div></div>`}
+  if(cats.length){h+=`<div class="pg">分类</div>`;for(const [k,n] of cats){const i=PI.length;PI.push({t:"c",k});const count=k==="all"?D.length:k==="ai"?M.ai:(M.cc[k]||0);h+=`<div class="pi" data-i="${i}"><span class="ic">${k==="all"?"🗂️":k==="ai"?"✦":icon(k)}</span><div class="t"><b>${hl(n,q)}</b><span class="mut">跳到该分类</span></div><span class="mut">${count}</span></div>`}}
+  if(reps.length){h+=`<div class="pg">${q?"仓库":"星标最多"}</div>`;for(const r of reps){const i=PI.length;PI.push({t:"r",r});h+=`<div class="pi" data-i="${i}">${av(r)}<div class="t"><b>${hl(r.full_name,q)}</b><span class="mut">${hl(r.summary,q)}</span></div><span class="mut">★ ${fmt(r.stargazers_count)}</span></div>`}}
+  if(!PI.length)h='<div class="empty">没有结果</div>';
+  $("#pres").innerHTML=h;sel=Math.min(sel,Math.max(PI.length-1,0));palSel(sel);
+  document.querySelectorAll(".pi").forEach(e=>{e.onmousemove=()=>palSel(+e.dataset.i);e.onclick=()=>palGo(+e.dataset.i,false)})}
+function palSel(i){if(!PI.length)return;sel=(i%PI.length+PI.length)%PI.length;document.querySelectorAll(".pi").forEach(e=>e.classList.toggle("on",+e.dataset.i===sel));
+  const e=document.querySelector(`.pi[data-i="${sel}"]`),P=$("#pres");if(!e||!P)return;
+  if(e.offsetTop<P.scrollTop)P.scrollTop=e.offsetTop-8;else if(e.offsetTop+e.offsetHeight>P.scrollTop+P.clientHeight)P.scrollTop=e.offsetTop+e.offsetHeight-P.clientHeight+8}
+function palGo(i,alt){const it=PI[i];if(!it)return;palClose();
+  if(it.t==="q"){$("#q").value=it.q;set("q",it.q);return}
+  if(it.t==="c"){set("cat",it.k);return}
+  if(alt){$("#q").value=it.r.repo;F.q=it.r.repo;set("cat",it.r.category);return}
+  window.open(it.r.html_url,"_blank","noopener")}
+$("#pq").oninput=()=>{sel=0;palRender()};
+$("#pal").onclick=e=>{if(e.target.id==="pal")palClose()};
+$("#openPal").onclick=palOpen;$("#pclose").onclick=palClose;
+addEventListener("keydown",e=>{const open=$("#pal").classList.contains("show");
+  if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==="k"){e.preventDefault();open?palClose():palOpen();return}
+  if(open){if(e.key==="Escape")palClose();else if(e.key==="ArrowDown"){e.preventDefault();palSel(sel+1)}else if(e.key==="ArrowUp"){e.preventDefault();palSel(sel-1)}else if(e.key==="Enter"){e.preventDefault();palGo(sel,e.metaKey||e.ctrlKey)}return}
+  const tag=document.activeElement&&document.activeElement.tagName;
+  if(e.key==="/"&&!/INPUT|SELECT|TEXTAREA/.test(tag||"")){e.preventDefault();$("#q").focus()}
+  if(e.key==="Escape"&&document.activeElement===$("#q")){$("#q").value="";F.q="";lim=60;render();$("#q").blur()}});
+boot();
+</script>
+</body>
+</html>
