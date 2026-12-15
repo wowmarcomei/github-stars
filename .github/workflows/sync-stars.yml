@@ -1,0 +1,76 @@
+name: Sync GitHub stars
+
+# GitHub does not notify this repo when wowmarcomei stars or unstars
+# another repository, so this job polls the public starred list.
+# Cron is UTC: 17 0 * * * == 08:17 Asia/Shanghai (UTC+8).
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+# contents: write pushes data/stars.json to main.
+# actions: write starts the existing Deploy workflow via workflow_dispatch.
+# A push made with this job's GITHUB_TOKEN does not trigger deploy.yml's
+# push event, so the dispatch below is what publishes the catalog.
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: sync-stars
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Update catalog when the starred set changes
+        id: sync
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          python3 scripts/sync.py --only-membership | tee "$RUNNER_TEMP/sync.txt"
+          if grep -qx 'status=updated' "$RUNNER_TEMP/sync.txt"; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Test, commit, and push data/stars.json
+        id: commit
+        if: steps.sync.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          node --test scripts/catalog.test.mjs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/stars.json
+          if git diff --cached --quiet; then
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            echo "Star list changed but data/stars.json is unchanged; skip commit."
+            exit 0
+          fi
+          added=$(sed -n 's/^added //p' "$RUNNER_TEMP/sync.txt" | head -1)
+          removed=$(sed -n 's/^removed //p' "$RUNNER_TEMP/sync.txt" | head -1)
+          git commit -m "chore: sync GitHub stars" -m "added: ${added:-none}" -m "removed: ${removed:-none}"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Dispatch existing deploy workflow
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy.yml --ref main

@@ -17,7 +17,7 @@
 
 - **前端**：原生 HTML/CSS/JS（无前端构建），以文本模块打包进 Worker。公开页请求 `/api/stars` 拿到全部仓库，在浏览器里做分类、AI 子类、语言筛选，搜索和排序，支持深色/浅色、卡片/列表，以及 ⌘K / Ctrl+K 命令面板。
 - **浏览权限**：目录完全公开，不需要登录，也没有管理后台。
-- **数据**：约 500 条仓库的摘要和分类变化不频繁，每周用脚本整份替换 `data/stars.json` 再部署。D1 适合会持续改写的数据（例如 x-bookmarks 的用户和帖子）；这里一份 JSON 就够，避免空的 `database_id` 和迁移。
+- **数据**：约 500 条仓库的摘要和分类变化不频繁。每天检查公开星标名单，有仓库增减时更新 `data/stars.json` 再部署。D1 适合会持续改写的数据（例如 x-bookmarks 的用户和帖子）；这里一份 JSON 就够，避免空的 `database_id` 和迁移。
 
 页面上保留的星标字段：仓库名、中文摘要、英文描述、语言、Star 数、更新时间、分类（含 AI 子类）、话题，以及 GitHub 链接。
 
@@ -28,14 +28,15 @@ src/index.ts           Worker 入口（页面 + /api/stars）
 src/pages/index.html   公开浏览页
 data/stars.json        目录数据（提交进仓库，构建时打进 Worker）
 data/sum/              可选：按行回填摘要和分类的中间文件
-scripts/sync.py        每周同步：刷新 Star 数，合并新增/取消的星标
+scripts/sync.py        同步公开星标：刷新 Star 数，合并新增/取消的仓库
 scripts/fetch.py       sync.py --check 的兼容入口（只打印差异）
 scripts/merge.py       用 data/sum/*.txt 回写摘要和分类
 scripts/dl.py          下载 README 到 readme/（已 gitignore）
 scripts/dig.py         从 README 摘一句，方便写摘要
 scripts/catalog.test.mjs  校验条数、摘要、以及未绑定自定义域名
 wrangler.toml          Worker 名称、workers_dev = true（暂无 routes）
-.github/workflows/deploy.yml  推到 main 或手动触发时部署
+.github/workflows/deploy.yml      推到 main、手动触发，或由每日同步触发时部署
+.github/workflows/sync-stars.yml  每天检查星标名单，有增减才提交 data/stars.json 并触发部署
 ```
 
 ## 本地开发
@@ -76,7 +77,7 @@ curl -fsS http://127.0.0.1:8787/ | grep -q "GitHub 星标"
 `.github/workflows/deploy.yml` 在两类事件上运行：
 
 - **拉取请求**：只做 `npm ci`、`tsc --noEmit`、`npm test`、`npm run build`，不部署。
-- **推送到 `main`**，或在 Actions 页面手动触发（workflow_dispatch）：上面的检查通过后执行 `wrangler deploy`。
+- **推送到 `main`**，或在 Actions 页面手动触发（workflow_dispatch）：上面的检查通过后执行 `wrangler deploy`。用本仓库 `GITHUB_TOKEN` 推上来的提交不会再触发这里的 `push`；每日同步会在推送成功后改用 `workflow_dispatch` 启动这一工作流，见下文「每日同步」。
 
 部署步骤：
 
@@ -108,22 +109,28 @@ curl -fsS http://127.0.0.1:8787/ | grep -q "GitHub 星标"
 
 这个 Worker 不读 D1、不读 R2，令牌里不要为了「和其他项目一致」去加无关权限也可以。不要把令牌写进仓库。
 
-## 每周同步
+## 每日同步
 
-目录的事实来源是 `data/stars.json`。更新流程：
+目录的事实来源是 `data/stars.json`。wowmarcomei 给其他仓库加星或取消星标时，GitHub 不会向本仓库发送事件，所以 `.github/workflows/sync-stars.yml` 轮询公开星标名单。
+
+- **时间**：`17 0 * * *`。GitHub Actions 的 cron 使用 UTC，对应每天 08:17（北京时间，Asia/Shanghai，UTC+8）。也可以在 Actions 页面手动触发（`workflow_dispatch`）。
+- **比对**：`GET /users/wowmarcomei/starred` 只返回公开星标。工作流把这份名单和 `data/stars.json` 的 `full_name` 对比。
+- **名单没变**：不写文件，也不提交。Star 数的日常涨跌不单独产生提交，这样就不会每天重新部署。名单有变化时，同一次写回会带上当时的 Star 数、描述、语言、topics 和 `updated_at`。
+- **名单有增减**：跑目录测试，只提交 `data/stars.json`，推到 `main`。已有仓库保留 `summary`、`category`、`group`。取消星标的仓库从文件里删除。
+- **新星标**：摘要写「（新星标，待补充中文摘要）」，`category` 和 `group` 为「其他」。脚本不编写中文摘要。补上摘要和分类后，再提交 `data/stars.json`。
+- **如何到达线上**：作业用自带的 `GITHUB_TOKEN` 推到 `main`。这种推送不会触发 `deploy.yml` 的 `push` 事件，因此推送成功后，同步工作流再用 `workflow_dispatch` 启动已有的 Deploy to Cloudflare。检查、`wrangler deploy` 和冒烟仍只在 `deploy.yml` 里进行。同步工作流只更新目录数据。
+- **权限**：`contents: write`（把 `data/stars.json` 提交并推到 `main`），`actions: write`（触发部署工作流）。不另加 PAT。当前 `main` 没有分支保护，Actions 可以直接推送。如果以后保护规则拦住 `github-actions[bot]`，推送会失败，当天的目录就不会发布，需要在保护规则里放行这个身份。
+- **半截响应**：接口返回少于 500 条时，脚本拒绝覆盖 `data/stars.json`。
+
+本机可以手动刷新。不带 `--only-membership` 时，即使名单没变也会写回最新 Star 数：
 
 ```bash
-GITHUB_TOKEN=... python3 scripts/sync.py --check   # 只看新增和移除
-GITHUB_TOKEN=... python3 scripts/sync.py           # 写回 data/stars.json
+GITHUB_TOKEN=... python3 scripts/sync.py --check            # 只看新增和移除
+GITHUB_TOKEN=... python3 scripts/sync.py                    # 写回 data/stars.json
+GITHUB_TOKEN=... python3 scripts/sync.py --only-membership  # 与定时任务相同，名单没变则不写
 ```
 
-`GITHUB_TOKEN` 用在 GitHub API 上，避免未登录限流。脚本会：
-
-- 已有仓库：保留 `summary`、`category`、`group`，刷新 Star 数、描述、语言、topics、`updated_at`；
-- 新星标：先归到「其他」，摘要用英文描述占位（没有描述时写「待补充中文摘要」）；
-- 取消星标：从文件里删掉。
-
-新仓库补上中文摘要和分类后，提交 `data/stars.json` 并推到 `main`，Actions 会重新部署。也可以在本机 `npm run deploy`。
+`GITHUB_TOKEN` 用在 GitHub API 上，避免未登录限流。也可以在本机 `npm run deploy`。
 
 如果仍用 `data/sum/*.txt`（每行 `序号|分类代码|中文摘要`）批量回填，运行 `python3 scripts/merge.py`。分类代码和以前一样：`a1`–`a9` 是 AI 子类，`o1`–`o16` 是其余分类。`scripts/dl.py` 把 README 下载到 `readme/`，`scripts/dig.py 开始 结束` 摘一句，方便写 `data/sum`。这两步不是线上路径。
 
@@ -135,7 +142,7 @@ npm run typecheck
 npm run build
 ```
 
-`scripts/catalog.test.mjs` 检查：仓库数不少于 520、每条都有中文摘要和分类、AI 分组和子类一致、`wrangler.toml` 打开了 `workers_dev` 且没有生效的自定义域名路由、公开页有筛选和命令面板、没有登录入口。
+`scripts/catalog.test.mjs` 检查：仓库数不少于 520、每条都有中文摘要和分类、AI 分组和子类一致、`wrangler.toml` 打开了 `workers_dev` 且没有生效的自定义域名路由、公开页有筛选和命令面板、没有登录入口、每日同步只在名单变化时提交目录并交给现有部署工作流。
 
 ## 安全说明
 
