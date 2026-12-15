@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dry-run wrapper. Weekly writes go through scripts/sync.py."""
+"""Dry-run wrapper. Writes go through scripts/sync.py."""
 import subprocess
 import sys
 from pathlib import Path

@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
-"""Refresh data/stars.json from wowmarcomei's GitHub stars.
+"""Refresh data/stars.json from wowmarcomei's public GitHub stars.
 
 Existing repos keep their Chinese summary, category, and group.
 Star counts, descriptions, languages, topics, and updated_at are refreshed.
-Newly starred repos are appended with category「其他」 until a summary is written.
+Newly starred repos use the placeholder summary and category「其他」.
+This script does not invent Chinese summaries.
 Unstarred repos are removed.
 
-  GITHUB_TOKEN=... python3 scripts/sync.py           # write data/stars.json
-  GITHUB_TOKEN=... python3 scripts/sync.py --check   # print the diff only
-  python3 scripts/sync.py --user wowmarcomei
+  GITHUB_TOKEN=... python3 scripts/sync.py                 # always rewrite the file
+  GITHUB_TOKEN=... python3 scripts/sync.py --check         # print the diff only
+  GITHUB_TOKEN=... python3 scripts/sync.py --only-membership
+      # rewrite only when the set of starred repos changed
+
+A short response (under 500 repos) never overwrites data/stars.json.
 """
 from __future__ import annotations
 
@@ -21,6 +25,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 STARS = ROOT / "data" / "stars.json"
+# deploy.yml's smoke check expects at least this many public repos.
+MIN_PUBLIC_STARS = 500
+PLACEHOLDER_SUMMARY = "（新星标，待补充中文摘要）"
 
 
 def fetch_starred(user: str, token: str) -> list[dict]:
@@ -69,18 +76,30 @@ def merge_catalog(old: list[dict], fresh: list[dict]) -> list[dict]:
             row["category"] = p.get("category") or "其他"
             row["group"] = p.get("group") or "其他"
         else:
-            desc = (r.get("description") or "").strip()
-            row["summary"] = desc or "（新星标，待补充中文摘要）"
+            row["summary"] = PLACEHOLDER_SUMMARY
             row["category"] = "其他"
             row["group"] = "其他"
         merged.append(row)
     return merged
 
 
+def refuse_partial(fresh: list[dict]) -> None:
+    if len(fresh) < MIN_PUBLIC_STARS:
+        raise SystemExit(
+            f"refusing to update catalog: GitHub returned {len(fresh)} public stars "
+            f"(expected at least {MIN_PUBLIC_STARS}; a short response must not replace data/stars.json)"
+        )
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="Sync GitHub stars into data/stars.json")
     ap.add_argument("--user", default="wowmarcomei")
     ap.add_argument("--check", action="store_true", help="print added/removed only")
+    ap.add_argument(
+        "--only-membership",
+        action="store_true",
+        help="write data/stars.json only when repos were starred or unstarred",
+    )
     args = ap.parse_args()
     token = os.environ.get("GITHUB_TOKEN", "")
     old = json.loads(STARS.read_text())
@@ -95,13 +114,19 @@ def main() -> None:
         print("added", ", ".join(added))
     if removed:
         print("removed", ", ".join(removed))
-    pending = [r["full_name"] for r in merged if r["summary"].startswith("（新星标")]
+    pending = [r["full_name"] for r in merged if str(r["summary"]).startswith("（新星标")]
     if pending:
         print("need summary", ", ".join(pending))
     if args.check:
         return
+    if args.only_membership and not added and not removed:
+        print("status=unchanged")
+        return
+    refuse_partial(fresh)
     STARS.write_text(json.dumps(merged, ensure_ascii=False, indent=1) + "\n")
     print("wrote", STARS)
+    if args.only_membership:
+        print("status=updated")
 
 
 if __name__ == "__main__":
